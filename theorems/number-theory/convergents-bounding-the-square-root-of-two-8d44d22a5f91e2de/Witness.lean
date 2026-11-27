@@ -1,0 +1,25 @@
+import Std
+set_option maxRecDepth 16000
+set_option maxHeartbeats 4000000
+namespace Discovery
+abbrev Conv := Nat × Nat
+def step (z : Conv) : Conv := (z.1 + 2*z.2, z.1 + z.2)
+def square (z : Conv) : Conv := (z.1*z.1 + 2*z.2*z.2, 2*z.1*z.2)
+def reduceBit (s : Nat × Conv) (bit : Bool) : Nat × Conv :=
+  let z := square s.2
+  (2*s.1 + (if bit then 1 else 0), if bit then step z else z)
+def represented := ([true, false, false, true, true, true] : List Bool).foldl reduceBit (0, (1,0))
+def chain : List Conv :=
+  let a := represented.2
+  let b := step a
+  let c := step b
+  let d := step c
+  [a,b,c,d,step d]
+def bracket (a b : Conv) : Bool :=
+  let (l,h) := if a.1*a.1 < 2*a.2*a.2 then (a,b) else (b,a)
+  decide (0 < l.2 ∧ 0 < h.2 ∧ 2*l.2*l.2 = l.1*l.1 + 1 ∧
+          h.1*h.1 = 2*h.2*h.2 + 1 ∧ h.1*l.2 = l.1*h.2 + 1)
+
+theorem witness : represented.1 = 0x27 ∧ chain = [(0x1817f6ff077af, 0x110968e5d0049), (0x3a2ac8caa7841, 0x29215fe4d77f8), (0x8c6d889456831, 0x634c28af7f039), (0x15305d9f3548a3, 0xefb9b143d586a), (0x332793c7aff977, 0x242bf8b372a10d)] ∧ (chain.zip (chain.drop 1)).all (fun (a,b) => bracket a b) = true := by decide
+#print axioms witness
+end Discovery

@@ -2,7 +2,7 @@
 
 [Archive](../../../README.md)
 
-Page 1 · entries 1–30
+Page 1 · entries 1–31
 
 - [Congruences between evaluation coordinates · modulus 243, image size 19683](../../../theorems/number-theory/congruences-between-evaluation-coordinates-af61abfa99a7fe20/README.md) · [Lean proof](../../../theorems/number-theory/congruences-between-evaluation-coordinates-af61abfa99a7fe20/Witness.lean) · [PDF](../../../theorems/number-theory/congruences-between-evaluation-coordinates-af61abfa99a7fe20/Finding.pdf)
 - [Congruences between evaluation coordinates · modulus 81, image size 2187](../../../theorems/number-theory/congruences-between-evaluation-coordinates-4809c4e3a5dc0279/README.md) · [Lean proof](../../../theorems/number-theory/congruences-between-evaluation-coordinates-4809c4e3a5dc0279/Witness.lean) · [PDF](../../../theorems/number-theory/congruences-between-evaluation-coordinates-4809c4e3a5dc0279/Finding.pdf)
@@ -34,3 +34,4 @@ Page 1 · entries 1–30
 - [Convergents bounding the square root of two · convergent levels 36 and 37](../../../theorems/number-theory/convergents-bounding-the-square-root-of-two-5be420dcbea0facc/README.md) · [Lean proof](../../../theorems/number-theory/convergents-bounding-the-square-root-of-two-5be420dcbea0facc/Witness.lean) · [PDF](../../../theorems/number-theory/convergents-bounding-the-square-root-of-two-5be420dcbea0facc/Finding.pdf)
 - [Convergents bounding the square root of two · convergent levels 37 and 38](../../../theorems/number-theory/convergents-bounding-the-square-root-of-two-0921cdb6635bdb0e/README.md) · [Lean proof](../../../theorems/number-theory/convergents-bounding-the-square-root-of-two-0921cdb6635bdb0e/Witness.lean) · [PDF](../../../theorems/number-theory/convergents-bounding-the-square-root-of-two-0921cdb6635bdb0e/Finding.pdf)
 - [Convergents bounding the square root of two · convergent levels 38 and 39](../../../theorems/number-theory/convergents-bounding-the-square-root-of-two-eb7f7b0f34abafdc/README.md) · [Lean proof](../../../theorems/number-theory/convergents-bounding-the-square-root-of-two-eb7f7b0f34abafdc/Witness.lean) · [PDF](../../../theorems/number-theory/convergents-bounding-the-square-root-of-two-eb7f7b0f34abafdc/Finding.pdf)
+- [Convergents bounding the square root of two · convergent levels 39 and 40](../../../theorems/number-theory/convergents-bounding-the-square-root-of-two-8d44d22a5f91e2de/README.md) · [Lean proof](../../../theorems/number-theory/convergents-bounding-the-square-root-of-two-8d44d22a5f91e2de/Witness.lean) · [PDF](../../../theorems/number-theory/convergents-bounding-the-square-root-of-two-8d44d22a5f91e2de/Finding.pdf)

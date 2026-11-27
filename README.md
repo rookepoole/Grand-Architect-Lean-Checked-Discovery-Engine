@@ -1,23 +1,23 @@
 # Grand Architect — Lean-checked mathematical findings
 
-**487 verified theorems** across **43 subjects**. Of these, **95** have an indexed, explicit counterexample.
+**491 verified theorems** across **43 subjects**. Of these, **96** have an indexed, explicit counterexample.
 
 [Browse counterexamples and the claims they refute](catalog/counterexamples/README.md) · [Latest page](catalog/counterexamples/page-0002.md)
 
 Each finding has a formal statement and a Lean proof. Each counterexample links to the same theorem from both its subject and the counterexample index.
 
-**487 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/ramsey-theory/monochromatic-five-sets-in-cyclic-colorings-91d2f987baf6e381/Finding.pdf).
+**491 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/discrete-tomography/distinguishing-binary-grids-by-a-line-sum-df5b12f27c41ed89/Finding.pdf).
 
 ## Browse by subject
 
 | Subject | Theorems | Counterexamples |
 | --- | ---: | ---: |
-| [Additive number theory](catalog/subjects/additive-number-theory/README.md) | 2 | 0 |
+| [Additive number theory](catalog/subjects/additive-number-theory/README.md) | 3 | 0 |
 | [Algebraic geometry](catalog/subjects/algebraic-geometry/README.md) | 1 | 0 |
 | [Algebraic graph theory](catalog/subjects/algebraic-graph-theory/README.md) | 31 | 0 |
 | [Algebraic topology](catalog/subjects/algebraic-topology/README.md) | 16 | 16 |
 | [Category theory](catalog/subjects/category-theory/README.md) | 1 | 0 |
-| [Coding theory and inverse problems](catalog/subjects/coding-theory-and-inverse-problems/README.md) | 10 | 0 |
+| [Coding theory and inverse problems](catalog/subjects/coding-theory-and-inverse-problems/README.md) | 11 | 0 |
 | [Combinatorial design theory](catalog/subjects/combinatorial-design-theory/README.md) | 10 | 0 |
 | [Combinatorics](catalog/subjects/combinatorics/README.md) | 2 | 0 |
 | [Complex dynamics](catalog/subjects/complex-dynamics/README.md) | 15 | 0 |
@@ -26,10 +26,10 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | [Diffeology](catalog/subjects/diffeology/README.md) | 1 | 0 |
 | [Discrete dynamics](catalog/subjects/discrete-dynamics/README.md) | 32 | 0 |
 | [Discrete dynamics and probability](catalog/subjects/discrete-dynamics-and-probability/README.md) | 10 | 0 |
-| [Discrete geometry](catalog/subjects/discrete-geometry/README.md) | 40 | 0 |
+| [Discrete geometry](catalog/subjects/discrete-geometry/README.md) | 41 | 0 |
 | [Discrete metric geometry](catalog/subjects/discrete-metric-geometry/README.md) | 30 | 0 |
 | [Discrete optimization](catalog/subjects/discrete-optimization/README.md) | 16 | 16 |
-| [Discrete tomography](catalog/subjects/discrete-tomography/README.md) | 15 | 15 |
+| [Discrete tomography](catalog/subjects/discrete-tomography/README.md) | 16 | 16 |
 | [Field theory](catalog/subjects/field-theory/README.md) | 1 | 0 |
 | [Game theory](catalog/subjects/game-theory/README.md) | 16 | 0 |
 | [Geometry](catalog/subjects/geometry/README.md) | 2 | 0 |

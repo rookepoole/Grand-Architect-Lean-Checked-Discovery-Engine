@@ -1,12 +1,12 @@
 # Grand Architect — Lean-checked mathematical findings
 
-**359 verified theorems** across **42 subjects**. Of these, **80** have an indexed, explicit counterexample.
+**363 verified theorems** across **42 subjects**. Of these, **81** have an indexed, explicit counterexample.
 
 [Browse counterexamples and the claims they refute](catalog/counterexamples/README.md) · [Latest page](catalog/counterexamples/page-0002.md)
 
 Each finding has a formal statement and a Lean proof. Each counterexample links to the same theorem from both its subject and the counterexample index.
 
-**359 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/linear-algebra/binary-ranks-of-two-incidence-matrices-3e2561985ec40353/Finding.pdf).
+**363 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/spectral-graph-theory/edge-counts-and-fourth-spectral-moments-aa4308f89ef3f92b/Finding.pdf).
 
 ## Browse by subject
 
@@ -24,9 +24,9 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | [Computability](catalog/subjects/computability/README.md) | 4 | 0 |
 | [Convex geometry and analysis](catalog/subjects/convex-geometry-and-analysis/README.md) | 1 | 0 |
 | [Diffeology](catalog/subjects/diffeology/README.md) | 1 | 0 |
-| [Discrete dynamics](catalog/subjects/discrete-dynamics/README.md) | 24 | 0 |
+| [Discrete dynamics](catalog/subjects/discrete-dynamics/README.md) | 25 | 0 |
 | [Discrete dynamics and probability](catalog/subjects/discrete-dynamics-and-probability/README.md) | 7 | 0 |
-| [Discrete geometry](catalog/subjects/discrete-geometry/README.md) | 21 | 0 |
+| [Discrete geometry](catalog/subjects/discrete-geometry/README.md) | 23 | 0 |
 | [Discrete metric geometry](catalog/subjects/discrete-metric-geometry/README.md) | 14 | 0 |
 | [Discrete optimization](catalog/subjects/discrete-optimization/README.md) | 13 | 13 |
 | [Discrete tomography](catalog/subjects/discrete-tomography/README.md) | 13 | 13 |
@@ -51,7 +51,7 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | [Ramsey theory](catalog/subjects/ramsey-theory/README.md) | 12 | 0 |
 | [Recurrence relations](catalog/subjects/recurrence-relations/README.md) | 12 | 0 |
 | [Representation theory](catalog/subjects/representation-theory/README.md) | 1 | 0 |
-| [Spectral graph theory](catalog/subjects/spectral-graph-theory/README.md) | 13 | 13 |
+| [Spectral graph theory](catalog/subjects/spectral-graph-theory/README.md) | 14 | 14 |
 | [Topology](catalog/subjects/topology/README.md) | 1 | 0 |
 | [Universal algebra](catalog/subjects/universal-algebra/README.md) | 13 | 0 |
 

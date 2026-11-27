@@ -1,12 +1,12 @@
 # Grand Architect — Lean-checked mathematical findings
 
-**391 verified theorems** across **43 subjects**. Of these, **83** have an indexed, explicit counterexample.
+**394 verified theorems** across **43 subjects**. Of these, **83** have an indexed, explicit counterexample.
 
 [Browse counterexamples and the claims they refute](catalog/counterexamples/README.md) · [Latest page](catalog/counterexamples/page-0002.md)
 
 Each finding has a formal statement and a Lean proof. Each counterexample links to the same theorem from both its subject and the counterexample index.
 
-**391 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/algebraic-graph-theory/rooted-closed-walks-in-two-incidence-graphs-5fe72d51fc99e24e/Finding.pdf).
+**394 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/linear-algebra/binary-ranks-of-two-incidence-matrices-76384b695da261a0/Finding.pdf).
 
 ## Browse by subject
 
@@ -24,9 +24,9 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | [Computability](catalog/subjects/computability/README.md) | 4 | 0 |
 | [Convex geometry and analysis](catalog/subjects/convex-geometry-and-analysis/README.md) | 1 | 0 |
 | [Diffeology](catalog/subjects/diffeology/README.md) | 1 | 0 |
-| [Discrete dynamics](catalog/subjects/discrete-dynamics/README.md) | 26 | 0 |
+| [Discrete dynamics](catalog/subjects/discrete-dynamics/README.md) | 27 | 0 |
 | [Discrete dynamics and probability](catalog/subjects/discrete-dynamics-and-probability/README.md) | 8 | 0 |
-| [Discrete geometry](catalog/subjects/discrete-geometry/README.md) | 29 | 0 |
+| [Discrete geometry](catalog/subjects/discrete-geometry/README.md) | 30 | 0 |
 | [Discrete metric geometry](catalog/subjects/discrete-metric-geometry/README.md) | 16 | 0 |
 | [Discrete optimization](catalog/subjects/discrete-optimization/README.md) | 14 | 14 |
 | [Discrete tomography](catalog/subjects/discrete-tomography/README.md) | 13 | 13 |
@@ -38,7 +38,7 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | [Harmonic analysis on binary words](catalog/subjects/harmonic-analysis-on-binary-words/README.md) | 13 | 0 |
 | [Information theory](catalog/subjects/information-theory/README.md) | 2 | 0 |
 | [Lattice theory](catalog/subjects/lattice-theory/README.md) | 14 | 14 |
-| [Linear algebra](catalog/subjects/linear-algebra/README.md) | 8 | 0 |
+| [Linear algebra](catalog/subjects/linear-algebra/README.md) | 9 | 0 |
 | [Logic](catalog/subjects/logic/README.md) | 3 | 0 |
 | [Mathematical structures](catalog/subjects/mathematical-structures/README.md) | 2 | 0 |
 | [Measure theory](catalog/subjects/measure-theory/README.md) | 1 | 0 |

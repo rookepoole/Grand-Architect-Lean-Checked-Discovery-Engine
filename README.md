@@ -1,12 +1,12 @@
 # Grand Architect — Lean-checked mathematical findings
 
-**292 verified theorems** across **40 subjects**. Of these, **71** have an indexed, explicit counterexample.
+**296 verified theorems** across **40 subjects**. Of these, **72** have an indexed, explicit counterexample.
 
 [Browse counterexamples and the claims they refute](catalog/counterexamples/README.md) · [Latest page](catalog/counterexamples/page-0002.md)
 
 Each finding has a formal statement and a Lean proof. Each counterexample links to the same theorem from both its subject and the counterexample index.
 
-**292 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/linear-algebra/binary-ranks-of-two-incidence-matrices-d259ebc61566637b/Finding.pdf).
+**296 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/discrete-tomography/distinguishing-binary-grids-by-a-line-sum-ae09929341d51e46/Finding.pdf).
 
 ## Browse by subject
 
@@ -27,13 +27,13 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | [Discrete dynamics](catalog/subjects/discrete-dynamics/README.md) | 22 | 0 |
 | [Discrete dynamics and probability](catalog/subjects/discrete-dynamics-and-probability/README.md) | 6 | 0 |
 | [Discrete geometry](catalog/subjects/discrete-geometry/README.md) | 10 | 0 |
-| [Discrete metric geometry](catalog/subjects/discrete-metric-geometry/README.md) | 7 | 0 |
+| [Discrete metric geometry](catalog/subjects/discrete-metric-geometry/README.md) | 8 | 0 |
 | [Discrete optimization](catalog/subjects/discrete-optimization/README.md) | 12 | 12 |
-| [Discrete tomography](catalog/subjects/discrete-tomography/README.md) | 11 | 11 |
+| [Discrete tomography](catalog/subjects/discrete-tomography/README.md) | 12 | 12 |
 | [Game theory](catalog/subjects/game-theory/README.md) | 12 | 0 |
 | [Group theory](catalog/subjects/group-theory/README.md) | 12 | 0 |
 | [Harmonic analysis](catalog/subjects/harmonic-analysis/README.md) | 12 | 12 |
-| [Harmonic analysis on binary words](catalog/subjects/harmonic-analysis-on-binary-words/README.md) | 6 | 0 |
+| [Harmonic analysis on binary words](catalog/subjects/harmonic-analysis-on-binary-words/README.md) | 7 | 0 |
 | [Information theory](catalog/subjects/information-theory/README.md) | 2 | 0 |
 | [Lattice theory](catalog/subjects/lattice-theory/README.md) | 12 | 12 |
 | [Linear algebra](catalog/subjects/linear-algebra/README.md) | 3 | 0 |
@@ -46,7 +46,7 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | [Numerical analysis](catalog/subjects/numerical-analysis/README.md) | 11 | 0 |
 | [Order theory](catalog/subjects/order-theory/README.md) | 5 | 0 |
 | [Probability](catalog/subjects/probability/README.md) | 22 | 0 |
-| [Ramsey theory](catalog/subjects/ramsey-theory/README.md) | 9 | 0 |
+| [Ramsey theory](catalog/subjects/ramsey-theory/README.md) | 10 | 0 |
 | [Recurrence relations](catalog/subjects/recurrence-relations/README.md) | 11 | 0 |
 | [Representation theory](catalog/subjects/representation-theory/README.md) | 1 | 0 |
 | [Spectral graph theory](catalog/subjects/spectral-graph-theory/README.md) | 12 | 12 |

@@ -1,12 +1,12 @@
 # Grand Architect — Lean-checked mathematical findings
 
-**441 verified theorems** across **43 subjects**. Of these, **89** have an indexed, explicit counterexample.
+**443 verified theorems** across **43 subjects**. Of these, **89** have an indexed, explicit counterexample.
 
 [Browse counterexamples and the claims they refute](catalog/counterexamples/README.md) · [Latest page](catalog/counterexamples/page-0002.md)
 
 Each finding has a formal statement and a Lean proof. Each counterexample links to the same theorem from both its subject and the counterexample index.
 
-**441 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/ramsey-theory/monochromatic-five-sets-in-cyclic-colorings-32d09a697dfb7791/Finding.pdf).
+**443 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/discrete-dynamics/quadratic-forms-along-integer-orbits-a170315ec65eae0e/Finding.pdf).
 
 ## Browse by subject
 
@@ -24,10 +24,10 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | [Computability](catalog/subjects/computability/README.md) | 4 | 0 |
 | [Convex geometry and analysis](catalog/subjects/convex-geometry-and-analysis/README.md) | 1 | 0 |
 | [Diffeology](catalog/subjects/diffeology/README.md) | 1 | 0 |
-| [Discrete dynamics](catalog/subjects/discrete-dynamics/README.md) | 28 | 0 |
+| [Discrete dynamics](catalog/subjects/discrete-dynamics/README.md) | 29 | 0 |
 | [Discrete dynamics and probability](catalog/subjects/discrete-dynamics-and-probability/README.md) | 9 | 0 |
 | [Discrete geometry](catalog/subjects/discrete-geometry/README.md) | 36 | 0 |
-| [Discrete metric geometry](catalog/subjects/discrete-metric-geometry/README.md) | 22 | 0 |
+| [Discrete metric geometry](catalog/subjects/discrete-metric-geometry/README.md) | 23 | 0 |
 | [Discrete optimization](catalog/subjects/discrete-optimization/README.md) | 15 | 15 |
 | [Discrete tomography](catalog/subjects/discrete-tomography/README.md) | 14 | 14 |
 | [Field theory](catalog/subjects/field-theory/README.md) | 1 | 0 |

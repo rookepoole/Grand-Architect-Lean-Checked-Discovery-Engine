@@ -1,0 +1,13 @@
+# Distributivity in a finite subspace lattice
+
+Lattice theory · Lean 4.21.0
+
+dimension 4, vector encodings 15, 2, 13
+
+[Lean proof](Witness.lean)
+
+## Theorem
+
+```lean
+Discovery.witness : (sample.filter (fun t => !(agrees t))).length = 3 ∧ lhs (15,2,13) = [0,15] ∧ rhs (15,2,13) = [0] ∧ agrees (1,11,15) = true
+```

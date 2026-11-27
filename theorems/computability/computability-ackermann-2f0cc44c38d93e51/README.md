@@ -1,0 +1,16 @@
+# Computability.Ackermann
+
+Computability · Lean 4.35.0
+
+[Lean proof](Witness.lean)
+
+## Theorem
+
+```lean
+Discovery.witness : ∀ (m : ℕ),
+  ack m.succ 0 =
+    match m, 1 with
+    | 0, n => n + 1
+    | m.succ, 0 => ack m 1
+    | m.succ, n.succ => ack m (ack (m + 1) n)
+```

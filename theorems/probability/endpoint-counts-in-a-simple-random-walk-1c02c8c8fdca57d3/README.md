@@ -1,0 +1,13 @@
+# Endpoint counts in a simple random walk
+
+Probability · Lean 4.21.0
+
+12 steps, endpoint radius 1
+
+[Lean proof](Witness.lean)
+
+## Theorem
+
+```lean
+Discovery.witness : (row 12).sum = 4096 ∧ (mass 12).sum = 924
+```

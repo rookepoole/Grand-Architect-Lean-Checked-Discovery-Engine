@@ -1,0 +1,13 @@
+# Edge counts and fourth spectral moments
+
+Spectral graph theory · Lean 4.21.0
+
+3 + 3 vertices, moments 36 and 52
+
+[Lean proof](Witness.lean)
+
+## Theorem
+
+```lean
+Discovery.witness : masks.Nodup ∧ masks.all (fun x => nEdges x == 6) = true ∧ masks.map moment = [52,48,48,36,52,36,52,52,48,52] ∧ (masks.map moment).min? = some 36 ∧ (masks.map moment).max? = some 52
+```

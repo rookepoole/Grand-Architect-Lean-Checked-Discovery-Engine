@@ -1,0 +1,13 @@
+# Cyclic pair correlations and triple intersections
+
+Harmonic analysis · Lean 4.21.0
+
+cycle length 8, triple offsets (2, 5)
+
+[Lean proof](Witness.lean)
+
+## Theorem
+
+```lean
+Discovery.witness : (List.range n).map (two a) = [4,2,1,2,2,2,1,2] ∧ (List.range n).map (two b) = [4,2,1,2,2,2,1,2] ∧ orbit.any (fun s => same s b) = false ∧ three a 2 5 = 1 ∧ three b 2 5 = 0 ∧ gaps.max? = some 1
+```

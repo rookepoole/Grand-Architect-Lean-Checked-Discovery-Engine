@@ -1,0 +1,13 @@
+# Escape in a fixed-point quadratic iteration
+
+Complex dynamics · Lean 4.21.0
+
+parameter (23/64, -23/64), escape at step 24
+
+[Lean proof](Witness.lean)
+
+## Theorem
+
+```lean
+Discovery.witness : (orbit.take 24).any large = false ∧ (orbit[24]?.map large) = some true
+```

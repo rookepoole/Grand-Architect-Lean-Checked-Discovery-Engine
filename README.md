@@ -1,12 +1,12 @@
 # Grand Architect — Lean-checked mathematical findings
 
-**463 verified theorems** across **43 subjects**. Of these, **94** have an indexed, explicit counterexample.
+**467 verified theorems** across **43 subjects**. Of these, **94** have an indexed, explicit counterexample.
 
 [Browse counterexamples and the claims they refute](catalog/counterexamples/README.md) · [Latest page](catalog/counterexamples/page-0002.md)
 
 Each finding has a formal statement and a Lean proof. Each counterexample links to the same theorem from both its subject and the counterexample index.
 
-**463 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/linear-algebra/binary-ranks-of-two-incidence-matrices-d43b09084092a120/Finding.pdf).
+**467 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/group-theory/dihedral-orbits-of-binary-words-7ad971f155bcd443/Finding.pdf).
 
 ## Browse by subject
 
@@ -24,18 +24,18 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | [Computability](catalog/subjects/computability/README.md) | 4 | 0 |
 | [Convex geometry and analysis](catalog/subjects/convex-geometry-and-analysis/README.md) | 1 | 0 |
 | [Diffeology](catalog/subjects/diffeology/README.md) | 1 | 0 |
-| [Discrete dynamics](catalog/subjects/discrete-dynamics/README.md) | 29 | 0 |
+| [Discrete dynamics](catalog/subjects/discrete-dynamics/README.md) | 30 | 0 |
 | [Discrete dynamics and probability](catalog/subjects/discrete-dynamics-and-probability/README.md) | 9 | 0 |
 | [Discrete geometry](catalog/subjects/discrete-geometry/README.md) | 38 | 0 |
-| [Discrete metric geometry](catalog/subjects/discrete-metric-geometry/README.md) | 27 | 0 |
+| [Discrete metric geometry](catalog/subjects/discrete-metric-geometry/README.md) | 28 | 0 |
 | [Discrete optimization](catalog/subjects/discrete-optimization/README.md) | 15 | 15 |
 | [Discrete tomography](catalog/subjects/discrete-tomography/README.md) | 15 | 15 |
 | [Field theory](catalog/subjects/field-theory/README.md) | 1 | 0 |
 | [Game theory](catalog/subjects/game-theory/README.md) | 15 | 0 |
 | [Geometry](catalog/subjects/geometry/README.md) | 2 | 0 |
-| [Group theory](catalog/subjects/group-theory/README.md) | 15 | 0 |
+| [Group theory](catalog/subjects/group-theory/README.md) | 16 | 0 |
 | [Harmonic analysis](catalog/subjects/harmonic-analysis/README.md) | 16 | 16 |
-| [Harmonic analysis on binary words](catalog/subjects/harmonic-analysis-on-binary-words/README.md) | 21 | 0 |
+| [Harmonic analysis on binary words](catalog/subjects/harmonic-analysis-on-binary-words/README.md) | 22 | 0 |
 | [Information theory](catalog/subjects/information-theory/README.md) | 2 | 0 |
 | [Lattice theory](catalog/subjects/lattice-theory/README.md) | 16 | 16 |
 | [Linear algebra](catalog/subjects/linear-algebra/README.md) | 13 | 0 |

@@ -2,7 +2,7 @@
 
 [Archive](../../../README.md)
 
-Page 1 · entries 1–21
+Page 1 · entries 1–22
 
 - [Endpoint counts in a simple random walk · 12 steps, endpoint radius 1](../../../theorems/probability/endpoint-counts-in-a-simple-random-walk-1c02c8c8fdca57d3/README.md) · [Lean proof](../../../theorems/probability/endpoint-counts-in-a-simple-random-walk-1c02c8c8fdca57d3/Witness.lean) · [PDF](../../../theorems/probability/endpoint-counts-in-a-simple-random-walk-1c02c8c8fdca57d3/Finding.pdf)
 - [Endpoint counts in a simple random walk · 20 steps, endpoint radius 4](../../../theorems/probability/endpoint-counts-in-a-simple-random-walk-03a63bf37cc3f165/README.md) · [Lean proof](../../../theorems/probability/endpoint-counts-in-a-simple-random-walk-03a63bf37cc3f165/Witness.lean) · [PDF](../../../theorems/probability/endpoint-counts-in-a-simple-random-walk-03a63bf37cc3f165/Finding.pdf)
@@ -25,3 +25,4 @@ Page 1 · entries 1–21
 - [Tail probabilities for urn sampling · 7 red among 12, 4 draws, threshold 2](../../../theorems/probability/tail-probabilities-for-urn-sampling-ffd309c47f37148a/README.md) · [Lean proof](../../../theorems/probability/tail-probabilities-for-urn-sampling-ffd309c47f37148a/Witness.lean) · [PDF](../../../theorems/probability/tail-probabilities-for-urn-sampling-ffd309c47f37148a/Finding.pdf)
 - [Tail probabilities for urn sampling · 7 red among 14, 4 draws, threshold 2](../../../theorems/probability/tail-probabilities-for-urn-sampling-c52403f8961440cf/README.md) · [Lean proof](../../../theorems/probability/tail-probabilities-for-urn-sampling-c52403f8961440cf/Witness.lean) · [PDF](../../../theorems/probability/tail-probabilities-for-urn-sampling-c52403f8961440cf/Finding.pdf)
 - [Tail probabilities for urn sampling · 8 red among 10, 5 draws, threshold 5](../../../theorems/probability/tail-probabilities-for-urn-sampling-06ce340eb4f9fe6c/README.md) · [Lean proof](../../../theorems/probability/tail-probabilities-for-urn-sampling-06ce340eb4f9fe6c/Witness.lean) · [PDF](../../../theorems/probability/tail-probabilities-for-urn-sampling-06ce340eb4f9fe6c/Finding.pdf)
+- [Tail probabilities for urn sampling · 3 red among 15, 4 draws, threshold 1](../../../theorems/probability/tail-probabilities-for-urn-sampling-550129a7dcac865f/README.md) · [Lean proof](../../../theorems/probability/tail-probabilities-for-urn-sampling-550129a7dcac865f/Witness.lean) · [PDF](../../../theorems/probability/tail-probabilities-for-urn-sampling-550129a7dcac865f/Finding.pdf)

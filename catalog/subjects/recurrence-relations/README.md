@@ -2,7 +2,7 @@
 
 [Archive](../../../README.md)
 
-Page 1 · entries 1–11
+Page 1 · entries 1–12
 
 - [A finite sequence and its recurrence · order 10, coefficients (-2, 3, -1, -4, 8, -1, -15, 25, -19, 7)](../../../theorems/recurrence-relations/a-finite-sequence-and-its-recurrence-670236b84c908274/README.md) · [Lean proof](../../../theorems/recurrence-relations/a-finite-sequence-and-its-recurrence-670236b84c908274/Witness.lean) · [PDF](../../../theorems/recurrence-relations/a-finite-sequence-and-its-recurrence-670236b84c908274/Finding.pdf)
 - [A finite sequence and its recurrence · order 10, coefficients (-8, 12, -4, -8, 8, 10, -28, 31, -20, 7)](../../../theorems/recurrence-relations/a-finite-sequence-and-its-recurrence-cb1296625fc202c3/README.md) · [Lean proof](../../../theorems/recurrence-relations/a-finite-sequence-and-its-recurrence-cb1296625fc202c3/Witness.lean) · [PDF](../../../theorems/recurrence-relations/a-finite-sequence-and-its-recurrence-cb1296625fc202c3/Finding.pdf)
@@ -15,3 +15,4 @@ Page 1 · entries 1–11
 - [A finite sequence and its recurrence · order 5, coefficients (2, -9, 16, -14, 6)](../../../theorems/recurrence-relations/a-finite-sequence-and-its-recurrence-f28f16bb44409a65/README.md) · [Lean proof](../../../theorems/recurrence-relations/a-finite-sequence-and-its-recurrence-f28f16bb44409a65/Witness.lean) · [PDF](../../../theorems/recurrence-relations/a-finite-sequence-and-its-recurrence-f28f16bb44409a65/Finding.pdf)
 - [A finite sequence and its recurrence · order 5, coefficients (6, -5, 4, -10, 6)](../../../theorems/recurrence-relations/a-finite-sequence-and-its-recurrence-7781fdf0d33455d1/README.md) · [Lean proof](../../../theorems/recurrence-relations/a-finite-sequence-and-its-recurrence-7781fdf0d33455d1/Witness.lean) · [PDF](../../../theorems/recurrence-relations/a-finite-sequence-and-its-recurrence-7781fdf0d33455d1/Finding.pdf)
 - [A finite sequence and its recurrence · order 7, coefficients (0, 0, 4, -4, -1, -1, 3)](../../../theorems/recurrence-relations/a-finite-sequence-and-its-recurrence-165e38add410b32b/README.md) · [Lean proof](../../../theorems/recurrence-relations/a-finite-sequence-and-its-recurrence-165e38add410b32b/Witness.lean) · [PDF](../../../theorems/recurrence-relations/a-finite-sequence-and-its-recurrence-165e38add410b32b/Finding.pdf)
+- [A finite sequence and its recurrence · order 4, coefficients (-2, 7, -9, 5)](../../../theorems/recurrence-relations/a-finite-sequence-and-its-recurrence-7207bc044568f3d6/README.md) · [Lean proof](../../../theorems/recurrence-relations/a-finite-sequence-and-its-recurrence-7207bc044568f3d6/Witness.lean) · [PDF](../../../theorems/recurrence-relations/a-finite-sequence-and-its-recurrence-7207bc044568f3d6/Finding.pdf)

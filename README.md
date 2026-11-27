@@ -1,12 +1,12 @@
 # Grand Architect — Lean-checked mathematical findings
 
-**300 verified theorems** across **40 subjects**. Of these, **72** have an indexed, explicit counterexample.
+**306 verified theorems** across **40 subjects**. Of these, **73** have an indexed, explicit counterexample.
 
 [Browse counterexamples and the claims they refute](catalog/counterexamples/README.md) · [Latest page](catalog/counterexamples/page-0002.md)
 
 Each finding has a formal statement and a Lean proof. Each counterexample links to the same theorem from both its subject and the counterexample index.
 
-**300 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/linear-algebra/binary-ranks-of-two-incidence-matrices-f02934c570fc2562/Finding.pdf).
+**306 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/harmonic-analysis/cyclic-pair-correlations-and-triple-intersections-2aa73d1c0fbeccd2/Finding.pdf).
 
 ## Browse by subject
 
@@ -14,10 +14,10 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | --- | ---: | ---: |
 | [Additive number theory](catalog/subjects/additive-number-theory/README.md) | 1 | 0 |
 | [Algebraic geometry](catalog/subjects/algebraic-geometry/README.md) | 1 | 0 |
-| [Algebraic graph theory](catalog/subjects/algebraic-graph-theory/README.md) | 15 | 0 |
+| [Algebraic graph theory](catalog/subjects/algebraic-graph-theory/README.md) | 16 | 0 |
 | [Algebraic topology](catalog/subjects/algebraic-topology/README.md) | 12 | 12 |
 | [Category theory](catalog/subjects/category-theory/README.md) | 1 | 0 |
-| [Coding theory and inverse problems](catalog/subjects/coding-theory-and-inverse-problems/README.md) | 4 | 0 |
+| [Coding theory and inverse problems](catalog/subjects/coding-theory-and-inverse-problems/README.md) | 6 | 0 |
 | [Combinatorial design theory](catalog/subjects/combinatorial-design-theory/README.md) | 7 | 0 |
 | [Combinatorics](catalog/subjects/combinatorics/README.md) | 2 | 0 |
 | [Complex dynamics](catalog/subjects/complex-dynamics/README.md) | 12 | 0 |
@@ -26,13 +26,13 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | [Diffeology](catalog/subjects/diffeology/README.md) | 1 | 0 |
 | [Discrete dynamics](catalog/subjects/discrete-dynamics/README.md) | 22 | 0 |
 | [Discrete dynamics and probability](catalog/subjects/discrete-dynamics-and-probability/README.md) | 6 | 0 |
-| [Discrete geometry](catalog/subjects/discrete-geometry/README.md) | 10 | 0 |
+| [Discrete geometry](catalog/subjects/discrete-geometry/README.md) | 11 | 0 |
 | [Discrete metric geometry](catalog/subjects/discrete-metric-geometry/README.md) | 8 | 0 |
 | [Discrete optimization](catalog/subjects/discrete-optimization/README.md) | 12 | 12 |
 | [Discrete tomography](catalog/subjects/discrete-tomography/README.md) | 12 | 12 |
 | [Game theory](catalog/subjects/game-theory/README.md) | 12 | 0 |
 | [Group theory](catalog/subjects/group-theory/README.md) | 12 | 0 |
-| [Harmonic analysis](catalog/subjects/harmonic-analysis/README.md) | 12 | 12 |
+| [Harmonic analysis](catalog/subjects/harmonic-analysis/README.md) | 13 | 13 |
 | [Harmonic analysis on binary words](catalog/subjects/harmonic-analysis-on-binary-words/README.md) | 8 | 0 |
 | [Information theory](catalog/subjects/information-theory/README.md) | 2 | 0 |
 | [Lattice theory](catalog/subjects/lattice-theory/README.md) | 12 | 12 |
@@ -47,7 +47,7 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | [Order theory](catalog/subjects/order-theory/README.md) | 5 | 0 |
 | [Probability](catalog/subjects/probability/README.md) | 22 | 0 |
 | [Ramsey theory](catalog/subjects/ramsey-theory/README.md) | 10 | 0 |
-| [Recurrence relations](catalog/subjects/recurrence-relations/README.md) | 11 | 0 |
+| [Recurrence relations](catalog/subjects/recurrence-relations/README.md) | 12 | 0 |
 | [Representation theory](catalog/subjects/representation-theory/README.md) | 1 | 0 |
 | [Spectral graph theory](catalog/subjects/spectral-graph-theory/README.md) | 12 | 12 |
 | [Topology](catalog/subjects/topology/README.md) | 1 | 0 |

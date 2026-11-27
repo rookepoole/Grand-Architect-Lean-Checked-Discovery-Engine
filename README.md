@@ -1,12 +1,12 @@
 # Grand Architect — Lean-checked mathematical findings
 
-**547 verified theorems** across **44 subjects**. Of these, **105** have an indexed, explicit counterexample.
+**551 verified theorems** across **44 subjects**. Of these, **106** have an indexed, explicit counterexample.
 
 [Browse counterexamples and the claims they refute](catalog/counterexamples/README.md) · [Latest page](catalog/counterexamples/page-0003.md)
 
 Each finding has a formal statement and a Lean proof. Each counterexample links to the same theorem from both its subject and the counterexample index.
 
-**547 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/algebraic-graph-theory/common-neighbor-counts-of-cyclic-incidence-graphs-f35fb8250adb26d0/Finding.pdf).
+**551 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/algebraic-graph-theory/rooted-closed-walks-in-two-incidence-graphs-735b518473a9d379/Finding.pdf).
 
 ## Browse by subject
 
@@ -14,8 +14,8 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | --- | ---: | ---: |
 | [Additive number theory](catalog/subjects/additive-number-theory/README.md) | 3 | 0 |
 | [Algebraic geometry](catalog/subjects/algebraic-geometry/README.md) | 1 | 0 |
-| [Algebraic graph theory](catalog/subjects/algebraic-graph-theory/README.md) | 36 | 0 |
-| [Algebraic topology](catalog/subjects/algebraic-topology/README.md) | 17 | 17 |
+| [Algebraic graph theory](catalog/subjects/algebraic-graph-theory/README.md) | 37 | 0 |
+| [Algebraic topology](catalog/subjects/algebraic-topology/README.md) | 18 | 18 |
 | [Category theory](catalog/subjects/category-theory/README.md) | 1 | 0 |
 | [Coding theory and inverse problems](catalog/subjects/coding-theory-and-inverse-problems/README.md) | 15 | 0 |
 | [Combinatorial design theory](catalog/subjects/combinatorial-design-theory/README.md) | 11 | 0 |
@@ -27,7 +27,7 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | [Discrete dynamics](catalog/subjects/discrete-dynamics/README.md) | 33 | 0 |
 | [Discrete dynamics and probability](catalog/subjects/discrete-dynamics-and-probability/README.md) | 11 | 0 |
 | [Discrete geometry](catalog/subjects/discrete-geometry/README.md) | 47 | 0 |
-| [Discrete metric geometry](catalog/subjects/discrete-metric-geometry/README.md) | 35 | 0 |
+| [Discrete metric geometry](catalog/subjects/discrete-metric-geometry/README.md) | 36 | 0 |
 | [Discrete optimization](catalog/subjects/discrete-optimization/README.md) | 17 | 17 |
 | [Discrete tomography](catalog/subjects/discrete-tomography/README.md) | 17 | 17 |
 | [Field theory](catalog/subjects/field-theory/README.md) | 1 | 0 |
@@ -45,7 +45,7 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | [Model theory](catalog/subjects/model-theory/README.md) | 2 | 0 |
 | [Nonassociative algebra](catalog/subjects/nonassociative-algebra/README.md) | 1 | 0 |
 | [Number theory](catalog/subjects/number-theory/README.md) | 23 | 0 |
-| [Numerical analysis](catalog/subjects/numerical-analysis/README.md) | 16 | 0 |
+| [Numerical analysis](catalog/subjects/numerical-analysis/README.md) | 17 | 0 |
 | [Order theory](catalog/subjects/order-theory/README.md) | 8 | 0 |
 | [Probability](catalog/subjects/probability/README.md) | 32 | 0 |
 | [Ramsey theory](catalog/subjects/ramsey-theory/README.md) | 18 | 0 |

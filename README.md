@@ -1,12 +1,12 @@
 # Grand Architect — Lean-checked mathematical findings
 
-**521 verified theorems** across **44 subjects**. Of these, **101** have an indexed, explicit counterexample.
+**525 verified theorems** across **44 subjects**. Of these, **101** have an indexed, explicit counterexample.
 
 [Browse counterexamples and the claims they refute](catalog/counterexamples/README.md) · [Latest page](catalog/counterexamples/page-0003.md)
 
 Each finding has a formal statement and a Lean proof. Each counterexample links to the same theorem from both its subject and the counterexample index.
 
-**521 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/algebraic-graph-theory/rooted-closed-walks-in-two-incidence-graphs-cb6f4f81f2109dab/Finding.pdf).
+**525 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/linear-algebra/binary-ranks-of-two-incidence-matrices-9bb951a6c4c040fa/Finding.pdf).
 
 ## Browse by subject
 
@@ -24,10 +24,10 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | [Computability](catalog/subjects/computability/README.md) | 4 | 0 |
 | [Convex geometry and analysis](catalog/subjects/convex-geometry-and-analysis/README.md) | 1 | 0 |
 | [Diffeology](catalog/subjects/diffeology/README.md) | 1 | 0 |
-| [Discrete dynamics](catalog/subjects/discrete-dynamics/README.md) | 32 | 0 |
-| [Discrete dynamics and probability](catalog/subjects/discrete-dynamics-and-probability/README.md) | 10 | 0 |
+| [Discrete dynamics](catalog/subjects/discrete-dynamics/README.md) | 33 | 0 |
+| [Discrete dynamics and probability](catalog/subjects/discrete-dynamics-and-probability/README.md) | 11 | 0 |
 | [Discrete geometry](catalog/subjects/discrete-geometry/README.md) | 43 | 0 |
-| [Discrete metric geometry](catalog/subjects/discrete-metric-geometry/README.md) | 33 | 0 |
+| [Discrete metric geometry](catalog/subjects/discrete-metric-geometry/README.md) | 34 | 0 |
 | [Discrete optimization](catalog/subjects/discrete-optimization/README.md) | 17 | 17 |
 | [Discrete tomography](catalog/subjects/discrete-tomography/README.md) | 16 | 16 |
 | [Field theory](catalog/subjects/field-theory/README.md) | 1 | 0 |
@@ -38,7 +38,7 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | [Harmonic analysis on binary words](catalog/subjects/harmonic-analysis-on-binary-words/README.md) | 28 | 0 |
 | [Information theory](catalog/subjects/information-theory/README.md) | 2 | 0 |
 | [Lattice theory](catalog/subjects/lattice-theory/README.md) | 17 | 17 |
-| [Linear algebra](catalog/subjects/linear-algebra/README.md) | 16 | 0 |
+| [Linear algebra](catalog/subjects/linear-algebra/README.md) | 17 | 0 |
 | [Logic](catalog/subjects/logic/README.md) | 4 | 0 |
 | [Mathematical structures](catalog/subjects/mathematical-structures/README.md) | 2 | 0 |
 | [Measure theory](catalog/subjects/measure-theory/README.md) | 2 | 0 |

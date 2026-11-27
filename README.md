@@ -1,18 +1,19 @@
 # Grand Architect — Lean-checked mathematical findings
 
-**610 verified theorems** across **46 subjects**. Of these, **113** have an indexed, explicit counterexample.
+**613 verified theorems** across **47 subjects**. Of these, **113** have an indexed, explicit counterexample.
 
 [Browse counterexamples and the claims they refute](catalog/counterexamples/README.md) · [Latest page](catalog/counterexamples/page-0003.md)
 
 Each finding has a formal statement and a Lean proof. Each counterexample links to the same theorem from both its subject and the counterexample index.
 
-**610 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/algebraic-graph-theory/rooted-closed-walks-in-two-incidence-graphs-f53457d6ddee5a64/Finding.pdf).
+**613 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/algebra/algebra-algebra-basic-73e3d8078378d29f/Finding.pdf).
 
 ## Browse by subject
 
 | Subject | Theorems | Counterexamples |
 | --- | ---: | ---: |
 | [Additive number theory](catalog/subjects/additive-number-theory/README.md) | 4 | 0 |
+| [Algebra](catalog/subjects/algebra/README.md) | 1 | 0 |
 | [Algebraic geometry](catalog/subjects/algebraic-geometry/README.md) | 1 | 0 |
 | [Algebraic graph theory](catalog/subjects/algebraic-graph-theory/README.md) | 41 | 0 |
 | [Algebraic topology](catalog/subjects/algebraic-topology/README.md) | 19 | 19 |
@@ -28,7 +29,7 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | [Discrete dynamics](catalog/subjects/discrete-dynamics/README.md) | 37 | 0 |
 | [Discrete dynamics and probability](catalog/subjects/discrete-dynamics-and-probability/README.md) | 12 | 0 |
 | [Discrete geometry](catalog/subjects/discrete-geometry/README.md) | 50 | 0 |
-| [Discrete metric geometry](catalog/subjects/discrete-metric-geometry/README.md) | 43 | 0 |
+| [Discrete metric geometry](catalog/subjects/discrete-metric-geometry/README.md) | 44 | 0 |
 | [Discrete optimization](catalog/subjects/discrete-optimization/README.md) | 19 | 19 |
 | [Discrete tomography](catalog/subjects/discrete-tomography/README.md) | 18 | 18 |
 | [Field theory](catalog/subjects/field-theory/README.md) | 1 | 0 |
@@ -50,7 +51,7 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | [Numerical analysis](catalog/subjects/numerical-analysis/README.md) | 18 | 0 |
 | [Order theory](catalog/subjects/order-theory/README.md) | 8 | 0 |
 | [Probability](catalog/subjects/probability/README.md) | 35 | 0 |
-| [Ramsey theory](catalog/subjects/ramsey-theory/README.md) | 19 | 0 |
+| [Ramsey theory](catalog/subjects/ramsey-theory/README.md) | 20 | 0 |
 | [Recurrence relations](catalog/subjects/recurrence-relations/README.md) | 12 | 0 |
 | [Representation theory](catalog/subjects/representation-theory/README.md) | 1 | 0 |
 | [Ring theory](catalog/subjects/ring-theory/README.md) | 2 | 0 |

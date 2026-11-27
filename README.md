@@ -1,12 +1,12 @@
 # Grand Architect — Lean-checked mathematical findings
 
-**857 verified theorems** across **47 subjects**. Of these, **149** have an indexed, explicit counterexample.
+**861 verified theorems** across **47 subjects**. Of these, **149** have an indexed, explicit counterexample.
 
 [Browse counterexamples and the claims they refute](catalog/counterexamples/README.md) · [Latest page](catalog/counterexamples/page-0003.md)
 
 Each finding has a formal statement and a Lean proof. Each counterexample links to the same theorem from both its subject and the counterexample index.
 
-**857 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/linear-algebra/binary-ranks-of-two-incidence-matrices-9b8e9185b8273d0c/Finding.pdf).
+**861 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/discrete-dynamics/first-return-on-a-finite-torus-17d3300299169457/Finding.pdf).
 
 ## Browse by subject
 
@@ -19,17 +19,17 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | [Algebraic topology](catalog/subjects/algebraic-topology/README.md) | 25 | 25 |
 | [Analysis](catalog/subjects/analysis/README.md) | 1 | 0 |
 | [Category theory](catalog/subjects/category-theory/README.md) | 1 | 0 |
-| [Coding theory and inverse problems](catalog/subjects/coding-theory-and-inverse-problems/README.md) | 30 | 0 |
+| [Coding theory and inverse problems](catalog/subjects/coding-theory-and-inverse-problems/README.md) | 31 | 0 |
 | [Combinatorial design theory](catalog/subjects/combinatorial-design-theory/README.md) | 14 | 0 |
 | [Combinatorics](catalog/subjects/combinatorics/README.md) | 2 | 0 |
 | [Complex dynamics](catalog/subjects/complex-dynamics/README.md) | 23 | 0 |
 | [Computability](catalog/subjects/computability/README.md) | 7 | 0 |
 | [Convex geometry and analysis](catalog/subjects/convex-geometry-and-analysis/README.md) | 1 | 0 |
 | [Diffeology](catalog/subjects/diffeology/README.md) | 1 | 0 |
-| [Discrete dynamics](catalog/subjects/discrete-dynamics/README.md) · [Latest page](catalog/subjects/discrete-dynamics/page-0002.md) | 51 | 0 |
-| [Discrete dynamics and probability](catalog/subjects/discrete-dynamics-and-probability/README.md) | 17 | 0 |
+| [Discrete dynamics](catalog/subjects/discrete-dynamics/README.md) · [Latest page](catalog/subjects/discrete-dynamics/page-0002.md) | 52 | 0 |
+| [Discrete dynamics and probability](catalog/subjects/discrete-dynamics-and-probability/README.md) | 18 | 0 |
 | [Discrete geometry](catalog/subjects/discrete-geometry/README.md) · [Latest page](catalog/subjects/discrete-geometry/page-0002.md) | 62 | 0 |
-| [Discrete metric geometry](catalog/subjects/discrete-metric-geometry/README.md) · [Latest page](catalog/subjects/discrete-metric-geometry/page-0002.md) | 83 | 0 |
+| [Discrete metric geometry](catalog/subjects/discrete-metric-geometry/README.md) · [Latest page](catalog/subjects/discrete-metric-geometry/page-0002.md) | 84 | 0 |
 | [Discrete optimization](catalog/subjects/discrete-optimization/README.md) | 25 | 25 |
 | [Discrete tomography](catalog/subjects/discrete-tomography/README.md) | 24 | 24 |
 | [Field theory](catalog/subjects/field-theory/README.md) | 1 | 0 |

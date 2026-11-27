@@ -2,7 +2,7 @@
 
 [Archive](../../../README.md)
 
-Page 1 · entries 1–21
+Page 1 · entries 1–22
 
 - [Dihedral orbits of binary words · 6 sites, orbit sizes 6 and 12](../../../theorems/group-theory/dihedral-orbits-of-binary-words-2f47fddd67c2d0e1/README.md) · [Lean proof](../../../theorems/group-theory/dihedral-orbits-of-binary-words-2f47fddd67c2d0e1/Witness.lean) · [PDF](../../../theorems/group-theory/dihedral-orbits-of-binary-words-2f47fddd67c2d0e1/Finding.pdf)
 - [Dihedral orbits of binary words · 6 sites, orbit sizes 6 and 12](../../../theorems/group-theory/dihedral-orbits-of-binary-words-46848bc0cffdfe18/README.md) · [Lean proof](../../../theorems/group-theory/dihedral-orbits-of-binary-words-46848bc0cffdfe18/Witness.lean) · [PDF](../../../theorems/group-theory/dihedral-orbits-of-binary-words-46848bc0cffdfe18/Finding.pdf)
@@ -25,3 +25,4 @@ Page 1 · entries 1–21
 - [Dihedral orbits of binary words · 8 sites, orbit sizes 8 and 16](../../../theorems/group-theory/dihedral-orbits-of-binary-words-ad14b93d7b9174fd/README.md) · [Lean proof](../../../theorems/group-theory/dihedral-orbits-of-binary-words-ad14b93d7b9174fd/Witness.lean) · [PDF](../../../theorems/group-theory/dihedral-orbits-of-binary-words-ad14b93d7b9174fd/Finding.pdf)
 - [Dihedral orbits of binary words · 7 sites, orbit sizes 7 and 14](../../../theorems/group-theory/dihedral-orbits-of-binary-words-803ba9baa2b2d6fa/README.md) · [Lean proof](../../../theorems/group-theory/dihedral-orbits-of-binary-words-803ba9baa2b2d6fa/Witness.lean) · [PDF](../../../theorems/group-theory/dihedral-orbits-of-binary-words-803ba9baa2b2d6fa/Finding.pdf)
 - [Dihedral orbits of binary words · 8 sites, orbit sizes 8 and 16](../../../theorems/group-theory/dihedral-orbits-of-binary-words-7d96df574da1bc05/README.md) · [Lean proof](../../../theorems/group-theory/dihedral-orbits-of-binary-words-7d96df574da1bc05/Witness.lean) · [PDF](../../../theorems/group-theory/dihedral-orbits-of-binary-words-7d96df574da1bc05/Finding.pdf)
+- [Dihedral orbits of binary words · 6 sites, orbit sizes 6 and 12](../../../theorems/group-theory/dihedral-orbits-of-binary-words-de19220e4cd8e13b/README.md) · [Lean proof](../../../theorems/group-theory/dihedral-orbits-of-binary-words-de19220e4cd8e13b/Witness.lean) · [PDF](../../../theorems/group-theory/dihedral-orbits-of-binary-words-de19220e4cd8e13b/Finding.pdf)

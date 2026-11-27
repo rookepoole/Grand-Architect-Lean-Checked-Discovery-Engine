@@ -4,7 +4,7 @@ Recurrence relations · Lean 4.21.0
 
 order 5, coefficients (2, -1, 0, -4, 4)
 
-[Lean proof](Witness.lean)
+[Finding PDF](Finding.pdf) · [Lean proof](Witness.lean)
 
 ## Theorem
 

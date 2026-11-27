@@ -8,7 +8,7 @@ Spectral graph theory · Lean 4.21.0
 
 > The edge count determines the fourth adjacency spectral moment among the displayed bipartite graphs.
 
-[Lean proof](Witness.lean)
+[Finding PDF](Finding.pdf) · [Lean proof](Witness.lean)
 
 ## Theorem
 

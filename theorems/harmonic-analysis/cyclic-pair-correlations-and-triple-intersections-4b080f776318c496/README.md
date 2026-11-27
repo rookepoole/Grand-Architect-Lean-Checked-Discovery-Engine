@@ -8,7 +8,7 @@ cycle length 8, triple offsets (7, 2)
 
 > Equal cyclic pair correlations determine a marked set up to rotation and reflection.
 
-[Lean proof](Witness.lean)
+[Finding PDF](Finding.pdf) · [Lean proof](Witness.lean)
 
 ## Theorem
 

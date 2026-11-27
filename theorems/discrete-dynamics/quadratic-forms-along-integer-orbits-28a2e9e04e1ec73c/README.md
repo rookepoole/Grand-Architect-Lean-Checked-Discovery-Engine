@@ -4,7 +4,7 @@ Discrete dynamics · Lean 4.35.0
 
 matrix (13, 3; 4, 1), factor 1
 
-[Lean proof](Witness.lean)
+[Finding PDF](Finding.pdf) · [Lean proof](Witness.lean)
 
 ## Theorem
 

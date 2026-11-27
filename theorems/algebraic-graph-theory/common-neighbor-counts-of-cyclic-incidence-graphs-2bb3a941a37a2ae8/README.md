@@ -4,7 +4,7 @@ Algebraic graph theory · Lean 4.21.0
 
 order 16, 64 differing entries, 1216 closed walks
 
-[Lean proof](Witness.lean)
+[Finding PDF](Finding.pdf) · [Lean proof](Witness.lean)
 
 ## Theorem
 

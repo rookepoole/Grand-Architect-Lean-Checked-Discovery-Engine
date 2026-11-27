@@ -4,7 +4,7 @@ Discrete dynamics and probability · Lean 4.21.0
 
 20 steps, endpoint radius 2
 
-[Lean proof](Witness.lean)
+[Finding PDF](Finding.pdf) · [Lean proof](Witness.lean)
 
 ## Theorem
 

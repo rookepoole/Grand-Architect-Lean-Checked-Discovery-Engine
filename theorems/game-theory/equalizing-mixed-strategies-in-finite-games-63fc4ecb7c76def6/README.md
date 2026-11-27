@@ -4,7 +4,7 @@ Game theory · Lean 4.21.0
 
 pure bounds 3 and 12, row probability 11/21
 
-[Lean proof](Witness.lean)
+[Finding PDF](Finding.pdf) · [Lean proof](Witness.lean)
 
 ## Theorem
 

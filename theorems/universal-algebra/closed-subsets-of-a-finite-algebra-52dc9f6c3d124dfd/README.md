@@ -4,7 +4,7 @@ Universal algebra · Lean 4.21.0
 
 order 3, closed-subset masks 1, 3, 5, 7
 
-[Lean proof](Witness.lean)
+[Finding PDF](Finding.pdf) · [Lean proof](Witness.lean)
 
 ## Theorem
 

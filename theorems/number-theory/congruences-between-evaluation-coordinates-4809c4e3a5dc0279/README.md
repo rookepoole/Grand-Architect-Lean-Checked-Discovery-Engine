@@ -4,7 +4,7 @@ Number theory · Lean 4.21.0
 
 modulus 81, image size 2187
 
-[Lean proof](Witness.lean)
+[Finding PDF](Finding.pdf) · [Lean proof](Witness.lean)
 
 ## Theorem
 

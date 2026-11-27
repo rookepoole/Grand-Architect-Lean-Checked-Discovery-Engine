@@ -4,7 +4,7 @@ Group theory · Lean 4.21.0
 
 7 sites, orbit sizes 7 and 14
 
-[Lean proof](Witness.lean)
+[Finding PDF](Finding.pdf) · [Lean proof](Witness.lean)
 
 ## Theorem
 

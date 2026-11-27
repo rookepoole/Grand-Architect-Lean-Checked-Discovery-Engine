@@ -4,7 +4,7 @@ Combinatorial design theory · Lean 4.21.0
 
 order 7, block {0, 4, 5}
 
-[Lean proof](Witness.lean)
+[Finding PDF](Finding.pdf) · [Lean proof](Witness.lean)
 
 ## Theorem
 

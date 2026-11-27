@@ -4,7 +4,7 @@ Harmonic analysis on binary words · Lean 4.21.0
 
 probe width 3, counts 6 and 2
 
-[Lean proof](Witness.lean)
+[Finding PDF](Finding.pdf) · [Lean proof](Witness.lean)
 
 ## Theorem
 

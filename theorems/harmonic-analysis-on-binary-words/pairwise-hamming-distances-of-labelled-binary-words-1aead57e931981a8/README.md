@@ -4,7 +4,7 @@ Harmonic analysis on binary words · Lean 4.21.0
 
 word length 16
 
-[Lean proof](Witness.lean)
+[Finding PDF](Finding.pdf) · [Lean proof](Witness.lean)
 
 ## Theorem
 

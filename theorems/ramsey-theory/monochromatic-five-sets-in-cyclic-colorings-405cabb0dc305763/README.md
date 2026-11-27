@@ -4,7 +4,7 @@ Ramsey theory · Lean 4.21.0
 
 43 vertices, 232 of 232 colorings excluded
 
-[Lean proof](Witness.lean)
+[Finding PDF](Finding.pdf) · [Lean proof](Witness.lean)
 
 ## Theorem
 

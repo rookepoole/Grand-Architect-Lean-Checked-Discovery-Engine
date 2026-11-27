@@ -4,7 +4,7 @@ Coding theory and inverse problems · Lean 4.21.0
 
 probe width 6, counts 9 and 9
 
-[Lean proof](Witness.lean)
+[Finding PDF](Finding.pdf) · [Lean proof](Witness.lean)
 
 ## Theorem
 

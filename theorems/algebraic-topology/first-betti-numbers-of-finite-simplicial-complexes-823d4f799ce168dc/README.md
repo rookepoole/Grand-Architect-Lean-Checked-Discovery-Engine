@@ -8,7 +8,7 @@ Algebraic topology · Lean 4.21.0
 
 > A common edge set and the same number of triangular faces determine the first Betti number over the binary field.
 
-[Lean proof](Witness.lean)
+[Finding PDF](Finding.pdf) · [Lean proof](Witness.lean)
 
 ## Theorem
 

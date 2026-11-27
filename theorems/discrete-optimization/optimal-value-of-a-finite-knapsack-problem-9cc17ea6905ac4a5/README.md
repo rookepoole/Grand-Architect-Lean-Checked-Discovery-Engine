@@ -8,7 +8,7 @@ capacity 12, values 15 and 16
 
 > Choosing feasible items in decreasing value-to-weight order always maximizes the value of a 0/1 knapsack.
 
-[Lean proof](Witness.lean)
+[Finding PDF](Finding.pdf) · [Lean proof](Witness.lean)
 
 ## Theorem
 

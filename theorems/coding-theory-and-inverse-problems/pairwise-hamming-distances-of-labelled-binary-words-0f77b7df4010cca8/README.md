@@ -4,7 +4,7 @@ Coding theory and inverse problems · Lean 4.21.0
 
 word length 7
 
-[Lean proof](Witness.lean)
+[Finding PDF](Finding.pdf) · [Lean proof](Witness.lean)
 
 ## Theorem
 

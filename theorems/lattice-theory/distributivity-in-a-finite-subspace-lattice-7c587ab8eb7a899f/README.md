@@ -8,7 +8,7 @@ dimension 4, vector encodings 14, 2, 12
 
 > Intersection distributes over subspace sum for every triple of lines in the given binary vector space.
 
-[Lean proof](Witness.lean)
+[Finding PDF](Finding.pdf) · [Lean proof](Witness.lean)
 
 ## Theorem
 

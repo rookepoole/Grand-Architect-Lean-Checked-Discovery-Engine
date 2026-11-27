@@ -4,7 +4,7 @@ Probability · Lean 4.21.0
 
 3 red among 14, 4 draws, threshold 1
 
-[Lean proof](Witness.lean)
+[Finding PDF](Finding.pdf) · [Lean proof](Witness.lean)
 
 ## Theorem
 

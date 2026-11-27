@@ -4,7 +4,7 @@ Numerical analysis · Lean 4.21.0
 
 λ = 9, first expanding grid step h = 5/22
 
-[Lean proof](Witness.lean)
+[Finding PDF](Finding.pdf) · [Lean proof](Witness.lean)
 
 ## Theorem
 

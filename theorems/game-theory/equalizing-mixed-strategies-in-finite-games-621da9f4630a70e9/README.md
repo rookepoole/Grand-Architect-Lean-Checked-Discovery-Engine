@@ -4,7 +4,7 @@ Game theory · Lean 4.21.0
 
 pure bounds 1 and 13, row probability 13/25
 
-[Lean proof](Witness.lean)
+[Finding PDF](Finding.pdf) · [Lean proof](Witness.lean)
 
 ## Theorem
 

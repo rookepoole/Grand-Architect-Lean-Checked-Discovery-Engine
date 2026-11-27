@@ -2,7 +2,7 @@
 
 Logic · Lean 4.35.0
 
-[Lean proof](Witness.lean)
+[Finding PDF](Finding.pdf) · [Lean proof](Witness.lean)
 
 ## Theorem
 

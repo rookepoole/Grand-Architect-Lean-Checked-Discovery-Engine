@@ -4,7 +4,7 @@ Probability · Lean 4.21.0
 
 8 red among 10, 5 draws, threshold 5
 
-[Lean proof](Witness.lean)
+[Finding PDF](Finding.pdf) · [Lean proof](Witness.lean)
 
 ## Theorem
 

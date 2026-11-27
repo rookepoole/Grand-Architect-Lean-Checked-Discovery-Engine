@@ -4,7 +4,7 @@ Recurrence relations · Lean 4.21.0
 
 order 15, coefficients (4, -2, 8, -36, 46, -51, 104, -159, 154, -140, 158, -156, 104, -43, 10)
 
-[Lean proof](Witness.lean)
+[Finding PDF](Finding.pdf) · [Lean proof](Witness.lean)
 
 ## Theorem
 

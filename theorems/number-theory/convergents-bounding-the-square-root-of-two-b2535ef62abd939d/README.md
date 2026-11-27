@@ -4,7 +4,7 @@ Number theory · Lean 4.21.0
 
 convergent levels 22 and 23
 
-[Lean proof](Witness.lean)
+[Finding PDF](Finding.pdf) · [Lean proof](Witness.lean)
 
 ## Theorem
 

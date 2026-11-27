@@ -6,6 +6,8 @@
 
 Each finding has a formal statement and a Lean proof. Each counterexample links to the same theorem from both its subject and the counterexample index.
 
+**243 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/universal-algebra/closed-subsets-of-a-finite-algebra-cdb86b4768e440b2/Finding.pdf).
+
 ## Browse by subject
 
 | Subject | Theorems | Counterexamples |

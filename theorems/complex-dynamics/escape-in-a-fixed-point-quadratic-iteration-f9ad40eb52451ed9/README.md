@@ -4,7 +4,7 @@ Complex dynamics · Lean 4.21.0
 
 parameter (-43/64, -28/64), escape at step 25
 
-[Lean proof](Witness.lean)
+[Finding PDF](Finding.pdf) · [Lean proof](Witness.lean)
 
 ## Theorem
 

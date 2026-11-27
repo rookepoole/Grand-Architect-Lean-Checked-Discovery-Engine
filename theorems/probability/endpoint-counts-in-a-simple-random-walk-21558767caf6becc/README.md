@@ -4,7 +4,7 @@ Probability · Lean 4.21.0
 
 41 steps, endpoint radius 3
 
-[Lean proof](Witness.lean)
+[Finding PDF](Finding.pdf) · [Lean proof](Witness.lean)
 
 ## Theorem
 

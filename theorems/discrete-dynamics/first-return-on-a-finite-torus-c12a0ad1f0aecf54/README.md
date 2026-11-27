@@ -4,7 +4,7 @@ Discrete dynamics · Lean 4.21.0
 
 modulus 33, first return after 20 steps
 
-[Lean proof](Witness.lean)
+[Finding PDF](Finding.pdf) · [Lean proof](Witness.lean)
 
 ## Theorem
 

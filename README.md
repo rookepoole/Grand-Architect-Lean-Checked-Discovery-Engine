@@ -1,12 +1,12 @@
 # Grand Architect — Lean-checked mathematical findings
 
-**341 verified theorems** across **42 subjects**. Of these, **77** have an indexed, explicit counterexample.
+**345 verified theorems** across **42 subjects**. Of these, **77** have an indexed, explicit counterexample.
 
 [Browse counterexamples and the claims they refute](catalog/counterexamples/README.md) · [Latest page](catalog/counterexamples/page-0002.md)
 
 Each finding has a formal statement and a Lean proof. Each counterexample links to the same theorem from both its subject and the counterexample index.
 
-**341 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/field-theory/fieldtheory-galois-basic-6c4c464ccddeaa5d/Finding.pdf).
+**345 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/algebraic-graph-theory/rooted-closed-walks-in-two-incidence-graphs-2c7137ece1171d65/Finding.pdf).
 
 ## Browse by subject
 
@@ -14,7 +14,7 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | --- | ---: | ---: |
 | [Additive number theory](catalog/subjects/additive-number-theory/README.md) | 1 | 0 |
 | [Algebraic geometry](catalog/subjects/algebraic-geometry/README.md) | 1 | 0 |
-| [Algebraic graph theory](catalog/subjects/algebraic-graph-theory/README.md) | 18 | 0 |
+| [Algebraic graph theory](catalog/subjects/algebraic-graph-theory/README.md) | 19 | 0 |
 | [Algebraic topology](catalog/subjects/algebraic-topology/README.md) | 13 | 13 |
 | [Category theory](catalog/subjects/category-theory/README.md) | 1 | 0 |
 | [Coding theory and inverse problems](catalog/subjects/coding-theory-and-inverse-problems/README.md) | 8 | 0 |
@@ -24,9 +24,9 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | [Computability](catalog/subjects/computability/README.md) | 4 | 0 |
 | [Convex geometry and analysis](catalog/subjects/convex-geometry-and-analysis/README.md) | 1 | 0 |
 | [Diffeology](catalog/subjects/diffeology/README.md) | 1 | 0 |
-| [Discrete dynamics](catalog/subjects/discrete-dynamics/README.md) | 23 | 0 |
+| [Discrete dynamics](catalog/subjects/discrete-dynamics/README.md) | 24 | 0 |
 | [Discrete dynamics and probability](catalog/subjects/discrete-dynamics-and-probability/README.md) | 7 | 0 |
-| [Discrete geometry](catalog/subjects/discrete-geometry/README.md) | 18 | 0 |
+| [Discrete geometry](catalog/subjects/discrete-geometry/README.md) | 20 | 0 |
 | [Discrete metric geometry](catalog/subjects/discrete-metric-geometry/README.md) | 12 | 0 |
 | [Discrete optimization](catalog/subjects/discrete-optimization/README.md) | 13 | 13 |
 | [Discrete tomography](catalog/subjects/discrete-tomography/README.md) | 12 | 12 |

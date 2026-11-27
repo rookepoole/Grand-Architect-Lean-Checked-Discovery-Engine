@@ -1,12 +1,12 @@
 # Grand Architect — Lean-checked mathematical findings
 
-**435 verified theorems** across **43 subjects**. Of these, **89** have an indexed, explicit counterexample.
+**437 verified theorems** across **43 subjects**. Of these, **89** have an indexed, explicit counterexample.
 
 [Browse counterexamples and the claims they refute](catalog/counterexamples/README.md) · [Latest page](catalog/counterexamples/page-0002.md)
 
 Each finding has a formal statement and a Lean proof. Each counterexample links to the same theorem from both its subject and the counterexample index.
 
-**435 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/discrete-dynamics/first-return-on-a-finite-torus-5a31d08793fe2011/Finding.pdf).
+**437 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/linear-algebra/binary-ranks-of-two-incidence-matrices-9e7b7cc5a42121d9/Finding.pdf).
 
 ## Browse by subject
 
@@ -26,7 +26,7 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | [Diffeology](catalog/subjects/diffeology/README.md) | 1 | 0 |
 | [Discrete dynamics](catalog/subjects/discrete-dynamics/README.md) | 28 | 0 |
 | [Discrete dynamics and probability](catalog/subjects/discrete-dynamics-and-probability/README.md) | 9 | 0 |
-| [Discrete geometry](catalog/subjects/discrete-geometry/README.md) | 32 | 0 |
+| [Discrete geometry](catalog/subjects/discrete-geometry/README.md) | 33 | 0 |
 | [Discrete metric geometry](catalog/subjects/discrete-metric-geometry/README.md) | 22 | 0 |
 | [Discrete optimization](catalog/subjects/discrete-optimization/README.md) | 15 | 15 |
 | [Discrete tomography](catalog/subjects/discrete-tomography/README.md) | 14 | 14 |
@@ -38,7 +38,7 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | [Harmonic analysis on binary words](catalog/subjects/harmonic-analysis-on-binary-words/README.md) | 20 | 0 |
 | [Information theory](catalog/subjects/information-theory/README.md) | 2 | 0 |
 | [Lattice theory](catalog/subjects/lattice-theory/README.md) | 15 | 15 |
-| [Linear algebra](catalog/subjects/linear-algebra/README.md) | 11 | 0 |
+| [Linear algebra](catalog/subjects/linear-algebra/README.md) | 12 | 0 |
 | [Logic](catalog/subjects/logic/README.md) | 4 | 0 |
 | [Mathematical structures](catalog/subjects/mathematical-structures/README.md) | 2 | 0 |
 | [Measure theory](catalog/subjects/measure-theory/README.md) | 2 | 0 |

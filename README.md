@@ -1,12 +1,12 @@
 # Grand Architect — Lean-checked mathematical findings
 
-**312 verified theorems** across **41 subjects**. Of these, **75** have an indexed, explicit counterexample.
+**322 verified theorems** across **41 subjects**. Of these, **76** have an indexed, explicit counterexample.
 
 [Browse counterexamples and the claims they refute](catalog/counterexamples/README.md) · [Latest page](catalog/counterexamples/page-0002.md)
 
 Each finding has a formal statement and a Lean proof. Each counterexample links to the same theorem from both its subject and the counterexample index.
 
-**312 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/algebraic-graph-theory/rooted-closed-walks-in-two-incidence-graphs-1e03fad5be2aa1b2/Finding.pdf).
+**322 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/algebraic-graph-theory/rooted-closed-walks-in-two-incidence-graphs-d858b096b06087be/Finding.pdf).
 
 ## Browse by subject
 
@@ -14,8 +14,8 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | --- | ---: | ---: |
 | [Additive number theory](catalog/subjects/additive-number-theory/README.md) | 1 | 0 |
 | [Algebraic geometry](catalog/subjects/algebraic-geometry/README.md) | 1 | 0 |
-| [Algebraic graph theory](catalog/subjects/algebraic-graph-theory/README.md) | 17 | 0 |
-| [Algebraic topology](catalog/subjects/algebraic-topology/README.md) | 12 | 12 |
+| [Algebraic graph theory](catalog/subjects/algebraic-graph-theory/README.md) | 18 | 0 |
+| [Algebraic topology](catalog/subjects/algebraic-topology/README.md) | 13 | 13 |
 | [Category theory](catalog/subjects/category-theory/README.md) | 1 | 0 |
 | [Coding theory and inverse problems](catalog/subjects/coding-theory-and-inverse-problems/README.md) | 6 | 0 |
 | [Combinatorial design theory](catalog/subjects/combinatorial-design-theory/README.md) | 7 | 0 |
@@ -26,13 +26,13 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | [Diffeology](catalog/subjects/diffeology/README.md) | 1 | 0 |
 | [Discrete dynamics](catalog/subjects/discrete-dynamics/README.md) | 22 | 0 |
 | [Discrete dynamics and probability](catalog/subjects/discrete-dynamics-and-probability/README.md) | 6 | 0 |
-| [Discrete geometry](catalog/subjects/discrete-geometry/README.md) | 12 | 0 |
-| [Discrete metric geometry](catalog/subjects/discrete-metric-geometry/README.md) | 8 | 0 |
+| [Discrete geometry](catalog/subjects/discrete-geometry/README.md) | 14 | 0 |
+| [Discrete metric geometry](catalog/subjects/discrete-metric-geometry/README.md) | 10 | 0 |
 | [Discrete optimization](catalog/subjects/discrete-optimization/README.md) | 12 | 12 |
 | [Discrete tomography](catalog/subjects/discrete-tomography/README.md) | 12 | 12 |
 | [Game theory](catalog/subjects/game-theory/README.md) | 12 | 0 |
-| [Geometry](catalog/subjects/geometry/README.md) | 1 | 0 |
-| [Group theory](catalog/subjects/group-theory/README.md) | 12 | 0 |
+| [Geometry](catalog/subjects/geometry/README.md) | 2 | 0 |
+| [Group theory](catalog/subjects/group-theory/README.md) | 13 | 0 |
 | [Harmonic analysis](catalog/subjects/harmonic-analysis/README.md) | 13 | 13 |
 | [Harmonic analysis on binary words](catalog/subjects/harmonic-analysis-on-binary-words/README.md) | 8 | 0 |
 | [Information theory](catalog/subjects/information-theory/README.md) | 2 | 0 |
@@ -43,8 +43,8 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | [Measure theory](catalog/subjects/measure-theory/README.md) | 1 | 0 |
 | [Model theory](catalog/subjects/model-theory/README.md) | 2 | 0 |
 | [Nonassociative algebra](catalog/subjects/nonassociative-algebra/README.md) | 1 | 0 |
-| [Number theory](catalog/subjects/number-theory/README.md) | 15 | 0 |
-| [Numerical analysis](catalog/subjects/numerical-analysis/README.md) | 11 | 0 |
+| [Number theory](catalog/subjects/number-theory/README.md) | 16 | 0 |
+| [Numerical analysis](catalog/subjects/numerical-analysis/README.md) | 12 | 0 |
 | [Order theory](catalog/subjects/order-theory/README.md) | 5 | 0 |
 | [Probability](catalog/subjects/probability/README.md) | 22 | 0 |
 | [Ramsey theory](catalog/subjects/ramsey-theory/README.md) | 10 | 0 |

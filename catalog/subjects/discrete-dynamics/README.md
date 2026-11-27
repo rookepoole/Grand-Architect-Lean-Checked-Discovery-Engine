@@ -2,7 +2,7 @@
 
 [Archive](../../../README.md)
 
-Page 1 · entries 1–20
+Page 1 · entries 1–21
 
 - [First return on a finite torus · modulus 105, first return after 40 steps](../../../theorems/discrete-dynamics/first-return-on-a-finite-torus-1556553fa04445e2/README.md) · [Lean proof](../../../theorems/discrete-dynamics/first-return-on-a-finite-torus-1556553fa04445e2/Witness.lean) · [PDF](../../../theorems/discrete-dynamics/first-return-on-a-finite-torus-1556553fa04445e2/Finding.pdf)
 - [First return on a finite torus · modulus 105, first return after 40 steps](../../../theorems/discrete-dynamics/first-return-on-a-finite-torus-cdf0fe979231abe6/README.md) · [Lean proof](../../../theorems/discrete-dynamics/first-return-on-a-finite-torus-cdf0fe979231abe6/Witness.lean) · [PDF](../../../theorems/discrete-dynamics/first-return-on-a-finite-torus-cdf0fe979231abe6/Finding.pdf)
@@ -24,3 +24,4 @@ Page 1 · entries 1–20
 - [Quadratic forms along integer orbits · matrix (6, 5; 1, 1), factor 1](../../../theorems/discrete-dynamics/quadratic-forms-along-integer-orbits-b87586a79c6d25ff/README.md) · [Lean proof](../../../theorems/discrete-dynamics/quadratic-forms-along-integer-orbits-b87586a79c6d25ff/Witness.lean) · [PDF](../../../theorems/discrete-dynamics/quadratic-forms-along-integer-orbits-b87586a79c6d25ff/Finding.pdf)
 - [Quadratic forms along integer orbits · matrix (2, -1; -1, 1), factor 1](../../../theorems/discrete-dynamics/quadratic-forms-along-integer-orbits-73178898f1b59e2d/README.md) · [Lean proof](../../../theorems/discrete-dynamics/quadratic-forms-along-integer-orbits-73178898f1b59e2d/Witness.lean) · [PDF](../../../theorems/discrete-dynamics/quadratic-forms-along-integer-orbits-73178898f1b59e2d/Finding.pdf)
 - [Finite Collatz first-hit times · starting values 8 through 13, horizon 96](../../../theorems/discrete-dynamics/finite-collatz-first-hit-times-7596949fe7d681dc/README.md) · [Lean proof](../../../theorems/discrete-dynamics/finite-collatz-first-hit-times-7596949fe7d681dc/Witness.lean) · [PDF](../../../theorems/discrete-dynamics/finite-collatz-first-hit-times-7596949fe7d681dc/Finding.pdf)
+- [First return on a finite torus · modulus 105, first return after 8 steps](../../../theorems/discrete-dynamics/first-return-on-a-finite-torus-22f039399787f98a/README.md) · [Lean proof](../../../theorems/discrete-dynamics/first-return-on-a-finite-torus-22f039399787f98a/Witness.lean) · [PDF](../../../theorems/discrete-dynamics/first-return-on-a-finite-torus-22f039399787f98a/Finding.pdf)

@@ -1,12 +1,12 @@
 # Grand Architect — Lean-checked mathematical findings
 
-**455 verified theorems** across **43 subjects**. Of these, **91** have an indexed, explicit counterexample.
+**459 verified theorems** across **43 subjects**. Of these, **93** have an indexed, explicit counterexample.
 
 [Browse counterexamples and the claims they refute](catalog/counterexamples/README.md) · [Latest page](catalog/counterexamples/page-0002.md)
 
 Each finding has a formal statement and a Lean proof. Each counterexample links to the same theorem from both its subject and the counterexample index.
 
-**455 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/algebraic-graph-theory/common-neighbor-counts-of-cyclic-incidence-graphs-4477782c7c5300aa/Finding.pdf).
+**459 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/lattice-theory/distributivity-in-a-finite-subspace-lattice-482e80c574384f5c/Finding.pdf).
 
 ## Browse by subject
 
@@ -26,7 +26,7 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | [Diffeology](catalog/subjects/diffeology/README.md) | 1 | 0 |
 | [Discrete dynamics](catalog/subjects/discrete-dynamics/README.md) | 29 | 0 |
 | [Discrete dynamics and probability](catalog/subjects/discrete-dynamics-and-probability/README.md) | 9 | 0 |
-| [Discrete geometry](catalog/subjects/discrete-geometry/README.md) | 37 | 0 |
+| [Discrete geometry](catalog/subjects/discrete-geometry/README.md) | 38 | 0 |
 | [Discrete metric geometry](catalog/subjects/discrete-metric-geometry/README.md) | 26 | 0 |
 | [Discrete optimization](catalog/subjects/discrete-optimization/README.md) | 15 | 15 |
 | [Discrete tomography](catalog/subjects/discrete-tomography/README.md) | 15 | 15 |
@@ -35,9 +35,9 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | [Geometry](catalog/subjects/geometry/README.md) | 2 | 0 |
 | [Group theory](catalog/subjects/group-theory/README.md) | 15 | 0 |
 | [Harmonic analysis](catalog/subjects/harmonic-analysis/README.md) | 16 | 16 |
-| [Harmonic analysis on binary words](catalog/subjects/harmonic-analysis-on-binary-words/README.md) | 20 | 0 |
+| [Harmonic analysis on binary words](catalog/subjects/harmonic-analysis-on-binary-words/README.md) | 21 | 0 |
 | [Information theory](catalog/subjects/information-theory/README.md) | 2 | 0 |
-| [Lattice theory](catalog/subjects/lattice-theory/README.md) | 15 | 15 |
+| [Lattice theory](catalog/subjects/lattice-theory/README.md) | 16 | 16 |
 | [Linear algebra](catalog/subjects/linear-algebra/README.md) | 12 | 0 |
 | [Logic](catalog/subjects/logic/README.md) | 4 | 0 |
 | [Mathematical structures](catalog/subjects/mathematical-structures/README.md) | 2 | 0 |
@@ -52,7 +52,7 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | [Recurrence relations](catalog/subjects/recurrence-relations/README.md) | 12 | 0 |
 | [Representation theory](catalog/subjects/representation-theory/README.md) | 1 | 0 |
 | [Set theory](catalog/subjects/set-theory/README.md) | 1 | 0 |
-| [Spectral graph theory](catalog/subjects/spectral-graph-theory/README.md) | 15 | 15 |
+| [Spectral graph theory](catalog/subjects/spectral-graph-theory/README.md) | 16 | 16 |
 | [Topology](catalog/subjects/topology/README.md) | 1 | 0 |
 | [Universal algebra](catalog/subjects/universal-algebra/README.md) | 13 | 0 |
 

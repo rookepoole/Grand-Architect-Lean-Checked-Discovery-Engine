@@ -2,7 +2,7 @@
 
 [Archive](../../../README.md)
 
-Page 1 · entries 1–31
+Page 1 · entries 1–32
 
 - [First return on a finite torus · modulus 105, first return after 40 steps](../../../theorems/discrete-dynamics/first-return-on-a-finite-torus-1556553fa04445e2/README.md) · [Lean proof](../../../theorems/discrete-dynamics/first-return-on-a-finite-torus-1556553fa04445e2/Witness.lean) · [PDF](../../../theorems/discrete-dynamics/first-return-on-a-finite-torus-1556553fa04445e2/Finding.pdf)
 - [First return on a finite torus · modulus 105, first return after 40 steps](../../../theorems/discrete-dynamics/first-return-on-a-finite-torus-cdf0fe979231abe6/README.md) · [Lean proof](../../../theorems/discrete-dynamics/first-return-on-a-finite-torus-cdf0fe979231abe6/Witness.lean) · [PDF](../../../theorems/discrete-dynamics/first-return-on-a-finite-torus-cdf0fe979231abe6/Finding.pdf)
@@ -35,3 +35,4 @@ Page 1 · entries 1–31
 - [Quadratic forms along integer orbits · matrix (-2, 1; -7, 4), factor -1](../../../theorems/discrete-dynamics/quadratic-forms-along-integer-orbits-a170315ec65eae0e/README.md) · [Lean proof](../../../theorems/discrete-dynamics/quadratic-forms-along-integer-orbits-a170315ec65eae0e/Witness.lean) · [PDF](../../../theorems/discrete-dynamics/quadratic-forms-along-integer-orbits-a170315ec65eae0e/Finding.pdf)
 - [Finite Collatz first-hit times · starting values 38 through 43, horizon 96](../../../theorems/discrete-dynamics/finite-collatz-first-hit-times-25f21cb9fb303545/README.md) · [Lean proof](../../../theorems/discrete-dynamics/finite-collatz-first-hit-times-25f21cb9fb303545/Witness.lean) · [PDF](../../../theorems/discrete-dynamics/finite-collatz-first-hit-times-25f21cb9fb303545/Finding.pdf)
 - [First return on a finite torus · modulus 61, first return after 30 steps](../../../theorems/discrete-dynamics/first-return-on-a-finite-torus-cee0d010e1506f35/README.md) · [Lean proof](../../../theorems/discrete-dynamics/first-return-on-a-finite-torus-cee0d010e1506f35/Witness.lean) · [PDF](../../../theorems/discrete-dynamics/first-return-on-a-finite-torus-cee0d010e1506f35/Finding.pdf)
+- [Quadratic forms along integer orbits · matrix (13, -6; -2, 1), factor 1](../../../theorems/discrete-dynamics/quadratic-forms-along-integer-orbits-7b58ce3981ad4c00/README.md) · [Lean proof](../../../theorems/discrete-dynamics/quadratic-forms-along-integer-orbits-7b58ce3981ad4c00/Witness.lean) · [PDF](../../../theorems/discrete-dynamics/quadratic-forms-along-integer-orbits-7b58ce3981ad4c00/Finding.pdf)

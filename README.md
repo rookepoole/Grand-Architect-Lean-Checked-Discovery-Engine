@@ -1,12 +1,12 @@
 # Grand Architect — Lean-checked mathematical findings
 
-**353 verified theorems** across **42 subjects**. Of these, **78** have an indexed, explicit counterexample.
+**355 verified theorems** across **42 subjects**. Of these, **79** have an indexed, explicit counterexample.
 
 [Browse counterexamples and the claims they refute](catalog/counterexamples/README.md) · [Latest page](catalog/counterexamples/page-0002.md)
 
 Each finding has a formal statement and a Lean proof. Each counterexample links to the same theorem from both its subject and the counterexample index.
 
-**353 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/algebraic-graph-theory/rooted-closed-walks-in-two-incidence-graphs-9638d8c9c698aeb6/Finding.pdf).
+**355 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/harmonic-analysis/cyclic-pair-correlations-and-triple-intersections-89f9c77f2e398398/Finding.pdf).
 
 ## Browse by subject
 
@@ -34,8 +34,8 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | [Game theory](catalog/subjects/game-theory/README.md) | 13 | 0 |
 | [Geometry](catalog/subjects/geometry/README.md) | 2 | 0 |
 | [Group theory](catalog/subjects/group-theory/README.md) | 13 | 0 |
-| [Harmonic analysis](catalog/subjects/harmonic-analysis/README.md) | 13 | 13 |
-| [Harmonic analysis on binary words](catalog/subjects/harmonic-analysis-on-binary-words/README.md) | 8 | 0 |
+| [Harmonic analysis](catalog/subjects/harmonic-analysis/README.md) | 14 | 14 |
+| [Harmonic analysis on binary words](catalog/subjects/harmonic-analysis-on-binary-words/README.md) | 9 | 0 |
 | [Information theory](catalog/subjects/information-theory/README.md) | 2 | 0 |
 | [Lattice theory](catalog/subjects/lattice-theory/README.md) | 13 | 13 |
 | [Linear algebra](catalog/subjects/linear-algebra/README.md) | 6 | 0 |

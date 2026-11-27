@@ -1,12 +1,12 @@
 # Grand Architect — Lean-checked mathematical findings
 
-**296 verified theorems** across **40 subjects**. Of these, **72** have an indexed, explicit counterexample.
+**300 verified theorems** across **40 subjects**. Of these, **72** have an indexed, explicit counterexample.
 
 [Browse counterexamples and the claims they refute](catalog/counterexamples/README.md) · [Latest page](catalog/counterexamples/page-0002.md)
 
 Each finding has a formal statement and a Lean proof. Each counterexample links to the same theorem from both its subject and the counterexample index.
 
-**296 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/discrete-tomography/distinguishing-binary-grids-by-a-line-sum-ae09929341d51e46/Finding.pdf).
+**300 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/linear-algebra/binary-ranks-of-two-incidence-matrices-f02934c570fc2562/Finding.pdf).
 
 ## Browse by subject
 
@@ -20,8 +20,8 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | [Coding theory and inverse problems](catalog/subjects/coding-theory-and-inverse-problems/README.md) | 4 | 0 |
 | [Combinatorial design theory](catalog/subjects/combinatorial-design-theory/README.md) | 7 | 0 |
 | [Combinatorics](catalog/subjects/combinatorics/README.md) | 2 | 0 |
-| [Complex dynamics](catalog/subjects/complex-dynamics/README.md) | 11 | 0 |
-| [Computability](catalog/subjects/computability/README.md) | 2 | 0 |
+| [Complex dynamics](catalog/subjects/complex-dynamics/README.md) | 12 | 0 |
+| [Computability](catalog/subjects/computability/README.md) | 3 | 0 |
 | [Convex geometry and analysis](catalog/subjects/convex-geometry-and-analysis/README.md) | 1 | 0 |
 | [Diffeology](catalog/subjects/diffeology/README.md) | 1 | 0 |
 | [Discrete dynamics](catalog/subjects/discrete-dynamics/README.md) | 22 | 0 |
@@ -33,10 +33,10 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | [Game theory](catalog/subjects/game-theory/README.md) | 12 | 0 |
 | [Group theory](catalog/subjects/group-theory/README.md) | 12 | 0 |
 | [Harmonic analysis](catalog/subjects/harmonic-analysis/README.md) | 12 | 12 |
-| [Harmonic analysis on binary words](catalog/subjects/harmonic-analysis-on-binary-words/README.md) | 7 | 0 |
+| [Harmonic analysis on binary words](catalog/subjects/harmonic-analysis-on-binary-words/README.md) | 8 | 0 |
 | [Information theory](catalog/subjects/information-theory/README.md) | 2 | 0 |
 | [Lattice theory](catalog/subjects/lattice-theory/README.md) | 12 | 12 |
-| [Linear algebra](catalog/subjects/linear-algebra/README.md) | 3 | 0 |
+| [Linear algebra](catalog/subjects/linear-algebra/README.md) | 4 | 0 |
 | [Logic](catalog/subjects/logic/README.md) | 2 | 0 |
 | [Mathematical structures](catalog/subjects/mathematical-structures/README.md) | 1 | 0 |
 | [Measure theory](catalog/subjects/measure-theory/README.md) | 1 | 0 |

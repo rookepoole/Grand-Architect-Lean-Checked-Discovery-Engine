@@ -1,12 +1,12 @@
 # Grand Architect — Lean-checked mathematical findings
 
-**473 verified theorems** across **43 subjects**. Of these, **95** have an indexed, explicit counterexample.
+**477 verified theorems** across **43 subjects**. Of these, **95** have an indexed, explicit counterexample.
 
 [Browse counterexamples and the claims they refute](catalog/counterexamples/README.md) · [Latest page](catalog/counterexamples/page-0002.md)
 
 Each finding has a formal statement and a Lean proof. Each counterexample links to the same theorem from both its subject and the counterexample index.
 
-**473 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/probability/tail-probabilities-for-urn-sampling-49223950362c9b03/Finding.pdf).
+**477 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/algebraic-graph-theory/rooted-closed-walks-in-two-incidence-graphs-ab0c0e0e1da7cf6d/Finding.pdf).
 
 ## Browse by subject
 
@@ -14,10 +14,10 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | --- | ---: | ---: |
 | [Additive number theory](catalog/subjects/additive-number-theory/README.md) | 2 | 0 |
 | [Algebraic geometry](catalog/subjects/algebraic-geometry/README.md) | 1 | 0 |
-| [Algebraic graph theory](catalog/subjects/algebraic-graph-theory/README.md) | 29 | 0 |
+| [Algebraic graph theory](catalog/subjects/algebraic-graph-theory/README.md) | 30 | 0 |
 | [Algebraic topology](catalog/subjects/algebraic-topology/README.md) | 16 | 16 |
 | [Category theory](catalog/subjects/category-theory/README.md) | 1 | 0 |
-| [Coding theory and inverse problems](catalog/subjects/coding-theory-and-inverse-problems/README.md) | 9 | 0 |
+| [Coding theory and inverse problems](catalog/subjects/coding-theory-and-inverse-problems/README.md) | 10 | 0 |
 | [Combinatorial design theory](catalog/subjects/combinatorial-design-theory/README.md) | 10 | 0 |
 | [Combinatorics](catalog/subjects/combinatorics/README.md) | 2 | 0 |
 | [Complex dynamics](catalog/subjects/complex-dynamics/README.md) | 15 | 0 |
@@ -31,7 +31,7 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | [Discrete optimization](catalog/subjects/discrete-optimization/README.md) | 16 | 16 |
 | [Discrete tomography](catalog/subjects/discrete-tomography/README.md) | 15 | 15 |
 | [Field theory](catalog/subjects/field-theory/README.md) | 1 | 0 |
-| [Game theory](catalog/subjects/game-theory/README.md) | 15 | 0 |
+| [Game theory](catalog/subjects/game-theory/README.md) | 16 | 0 |
 | [Geometry](catalog/subjects/geometry/README.md) | 2 | 0 |
 | [Group theory](catalog/subjects/group-theory/README.md) | 16 | 0 |
 | [Harmonic analysis](catalog/subjects/harmonic-analysis/README.md) | 16 | 16 |
@@ -44,7 +44,7 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | [Measure theory](catalog/subjects/measure-theory/README.md) | 2 | 0 |
 | [Model theory](catalog/subjects/model-theory/README.md) | 2 | 0 |
 | [Nonassociative algebra](catalog/subjects/nonassociative-algebra/README.md) | 1 | 0 |
-| [Number theory](catalog/subjects/number-theory/README.md) | 20 | 0 |
+| [Number theory](catalog/subjects/number-theory/README.md) | 21 | 0 |
 | [Numerical analysis](catalog/subjects/numerical-analysis/README.md) | 15 | 0 |
 | [Order theory](catalog/subjects/order-theory/README.md) | 7 | 0 |
 | [Probability](catalog/subjects/probability/README.md) | 29 | 0 |

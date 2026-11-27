@@ -2,7 +2,7 @@
 
 [Archive](../../../README.md)
 
-Page 1 · entries 1–46
+Page 1 · entries 1–47
 
 - [Endpoint counts in a simple random walk · 12 steps, endpoint radius 1](../../../theorems/probability/endpoint-counts-in-a-simple-random-walk-1c02c8c8fdca57d3/README.md) · [Lean proof](../../../theorems/probability/endpoint-counts-in-a-simple-random-walk-1c02c8c8fdca57d3/Witness.lean) · [PDF](../../../theorems/probability/endpoint-counts-in-a-simple-random-walk-1c02c8c8fdca57d3/Finding.pdf)
 - [Endpoint counts in a simple random walk · 20 steps, endpoint radius 4](../../../theorems/probability/endpoint-counts-in-a-simple-random-walk-03a63bf37cc3f165/README.md) · [Lean proof](../../../theorems/probability/endpoint-counts-in-a-simple-random-walk-03a63bf37cc3f165/Witness.lean) · [PDF](../../../theorems/probability/endpoint-counts-in-a-simple-random-walk-03a63bf37cc3f165/Finding.pdf)
@@ -50,3 +50,4 @@ Page 1 · entries 1–46
 - [Endpoint counts in a simple random walk · 38 steps, endpoint radius 3](../../../theorems/probability/endpoint-counts-in-a-simple-random-walk-5ef97bb8c85fcbec/README.md) · [Lean proof](../../../theorems/probability/endpoint-counts-in-a-simple-random-walk-5ef97bb8c85fcbec/Witness.lean) · [PDF](../../../theorems/probability/endpoint-counts-in-a-simple-random-walk-5ef97bb8c85fcbec/Finding.pdf)
 - [Endpoint counts in a simple random walk · 15 steps, endpoint radius 1](../../../theorems/probability/endpoint-counts-in-a-simple-random-walk-99562312c90f35c6/README.md) · [Lean proof](../../../theorems/probability/endpoint-counts-in-a-simple-random-walk-99562312c90f35c6/Witness.lean) · [PDF](../../../theorems/probability/endpoint-counts-in-a-simple-random-walk-99562312c90f35c6/Finding.pdf)
 - [Tail probabilities for urn sampling · 6 red among 12, 4 draws, threshold 2](../../../theorems/probability/tail-probabilities-for-urn-sampling-c9f5a421d12107aa/README.md) · [Lean proof](../../../theorems/probability/tail-probabilities-for-urn-sampling-c9f5a421d12107aa/Witness.lean) · [PDF](../../../theorems/probability/tail-probabilities-for-urn-sampling-c9f5a421d12107aa/Finding.pdf)
+- [Endpoint counts in a simple random walk · 31 steps, endpoint radius 4](../../../theorems/probability/endpoint-counts-in-a-simple-random-walk-afd6aff373f99676/README.md) · [Lean proof](../../../theorems/probability/endpoint-counts-in-a-simple-random-walk-afd6aff373f99676/Witness.lean) · [PDF](../../../theorems/probability/endpoint-counts-in-a-simple-random-walk-afd6aff373f99676/Finding.pdf)

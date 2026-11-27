@@ -1,12 +1,12 @@
 # Grand Architect — Lean-checked mathematical findings
 
-**863 verified theorems** across **47 subjects**. Of these, **149** have an indexed, explicit counterexample.
+**865 verified theorems** across **47 subjects**. Of these, **149** have an indexed, explicit counterexample.
 
 [Browse counterexamples and the claims they refute](catalog/counterexamples/README.md) · [Latest page](catalog/counterexamples/page-0003.md)
 
 Each finding has a formal statement and a Lean proof. Each counterexample links to the same theorem from both its subject and the counterexample index.
 
-**863 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/discrete-dynamics/quadratic-forms-along-integer-orbits-9d15d344ed9d320d/Finding.pdf).
+**865 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/algebraic-graph-theory/rooted-closed-walks-in-two-incidence-graphs-4ce1cf6fdd11b9ad/Finding.pdf).
 
 ## Browse by subject
 
@@ -15,7 +15,7 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | [Additive number theory](catalog/subjects/additive-number-theory/README.md) | 7 | 0 |
 | [Algebra](catalog/subjects/algebra/README.md) | 1 | 0 |
 | [Algebraic geometry](catalog/subjects/algebraic-geometry/README.md) | 2 | 0 |
-| [Algebraic graph theory](catalog/subjects/algebraic-graph-theory/README.md) · [Latest page](catalog/subjects/algebraic-graph-theory/page-0002.md) | 62 | 0 |
+| [Algebraic graph theory](catalog/subjects/algebraic-graph-theory/README.md) · [Latest page](catalog/subjects/algebraic-graph-theory/page-0002.md) | 63 | 0 |
 | [Algebraic topology](catalog/subjects/algebraic-topology/README.md) | 25 | 25 |
 | [Analysis](catalog/subjects/analysis/README.md) | 1 | 0 |
 | [Category theory](catalog/subjects/category-theory/README.md) | 1 | 0 |
@@ -51,7 +51,7 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | [Numerical analysis](catalog/subjects/numerical-analysis/README.md) | 24 | 0 |
 | [Order theory](catalog/subjects/order-theory/README.md) | 8 | 0 |
 | [Probability](catalog/subjects/probability/README.md) | 46 | 0 |
-| [Ramsey theory](catalog/subjects/ramsey-theory/README.md) | 29 | 0 |
+| [Ramsey theory](catalog/subjects/ramsey-theory/README.md) | 30 | 0 |
 | [Recurrence relations](catalog/subjects/recurrence-relations/README.md) | 12 | 0 |
 | [Representation theory](catalog/subjects/representation-theory/README.md) | 1 | 0 |
 | [Ring theory](catalog/subjects/ring-theory/README.md) | 2 | 0 |

@@ -1,19 +1,19 @@
 # Grand Architect — Lean-checked mathematical findings
 
-**245 verified theorems** across **36 subjects**. Of these, **65** have an indexed, explicit counterexample.
+**247 verified theorems** across **36 subjects**. Of these, **65** have an indexed, explicit counterexample.
 
 [Browse counterexamples and the claims they refute](catalog/counterexamples/README.md) · [Latest page](catalog/counterexamples/page-0002.md)
 
 Each finding has a formal statement and a Lean proof. Each counterexample links to the same theorem from both its subject and the counterexample index.
 
-**245 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/discrete-dynamics/quadratic-forms-along-integer-orbits-73178898f1b59e2d/Finding.pdf).
+**247 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/algebraic-graph-theory/rooted-closed-walks-in-two-incidence-graphs-25b75f22f167e1ab/Finding.pdf).
 
 ## Browse by subject
 
 | Subject | Theorems | Counterexamples |
 | --- | ---: | ---: |
 | [Algebraic geometry](catalog/subjects/algebraic-geometry/README.md) | 1 | 0 |
-| [Algebraic graph theory](catalog/subjects/algebraic-graph-theory/README.md) | 10 | 0 |
+| [Algebraic graph theory](catalog/subjects/algebraic-graph-theory/README.md) | 11 | 0 |
 | [Algebraic topology](catalog/subjects/algebraic-topology/README.md) | 11 | 11 |
 | [Category theory](catalog/subjects/category-theory/README.md) | 1 | 0 |
 | [Coding theory and inverse problems](catalog/subjects/coding-theory-and-inverse-problems/README.md) | 4 | 0 |
@@ -43,7 +43,7 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | [Numerical analysis](catalog/subjects/numerical-analysis/README.md) | 11 | 0 |
 | [Order theory](catalog/subjects/order-theory/README.md) | 3 | 0 |
 | [Probability](catalog/subjects/probability/README.md) | 21 | 0 |
-| [Ramsey theory](catalog/subjects/ramsey-theory/README.md) | 8 | 0 |
+| [Ramsey theory](catalog/subjects/ramsey-theory/README.md) | 9 | 0 |
 | [Recurrence relations](catalog/subjects/recurrence-relations/README.md) | 11 | 0 |
 | [Spectral graph theory](catalog/subjects/spectral-graph-theory/README.md) | 11 | 11 |
 | [Topology](catalog/subjects/topology/README.md) | 1 | 0 |

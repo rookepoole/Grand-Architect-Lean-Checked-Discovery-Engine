@@ -2,8 +2,9 @@
 
 [Archive](../../../README.md)
 
-Page 1 · entries 1–3
+Page 1 · entries 1–4
 
 - [Computability.Ackermann](../../../theorems/computability/computability-ackermann-2f0cc44c38d93e51/README.md) · [Lean proof](../../../theorems/computability/computability-ackermann-2f0cc44c38d93e51/Witness.lean) · [PDF](../../../theorems/computability/computability-ackermann-2f0cc44c38d93e51/Finding.pdf)
 - [Computability.DFA](../../../theorems/computability/computability-dfa-ed3e0b8fff2c1c8c/README.md) · [Lean proof](../../../theorems/computability/computability-dfa-ed3e0b8fff2c1c8c/Witness.lean) · [PDF](../../../theorems/computability/computability-dfa-ed3e0b8fff2c1c8c/Finding.pdf)
 - [Computability.Primrec.Basic](../../../theorems/computability/computability-primrec-basic-4012a37327208892/README.md) · [Lean proof](../../../theorems/computability/computability-primrec-basic-4012a37327208892/Witness.lean) · [PDF](../../../theorems/computability/computability-primrec-basic-4012a37327208892/Finding.pdf)
+- [Computability.Primrec.Basic](../../../theorems/computability/computability-primrec-basic-a69af1411237b600/README.md) · [Lean proof](../../../theorems/computability/computability-primrec-basic-a69af1411237b600/Witness.lean) · [PDF](../../../theorems/computability/computability-primrec-basic-a69af1411237b600/Finding.pdf)

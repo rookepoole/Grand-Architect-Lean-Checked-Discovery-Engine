@@ -1,17 +1,18 @@
 # Grand Architect — Lean-checked mathematical findings
 
-**284 verified theorems** across **39 subjects**. Of these, **71** have an indexed, explicit counterexample.
+**288 verified theorems** across **40 subjects**. Of these, **71** have an indexed, explicit counterexample.
 
 [Browse counterexamples and the claims they refute](catalog/counterexamples/README.md) · [Latest page](catalog/counterexamples/page-0002.md)
 
 Each finding has a formal statement and a Lean proof. Each counterexample links to the same theorem from both its subject and the counterexample index.
 
-**284 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/algebraic-graph-theory/rooted-closed-walks-in-two-incidence-graphs-5564b30bebb98322/Finding.pdf).
+**288 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/discrete-geometry/cyclic-patterns-with-equal-lag-counts-and-unoriented-triangl-05fe931208d2673d/Finding.pdf).
 
 ## Browse by subject
 
 | Subject | Theorems | Counterexamples |
 | --- | ---: | ---: |
+| [Additive number theory](catalog/subjects/additive-number-theory/README.md) | 1 | 0 |
 | [Algebraic geometry](catalog/subjects/algebraic-geometry/README.md) | 1 | 0 |
 | [Algebraic graph theory](catalog/subjects/algebraic-graph-theory/README.md) | 15 | 0 |
 | [Algebraic topology](catalog/subjects/algebraic-topology/README.md) | 12 | 12 |
@@ -25,8 +26,8 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | [Diffeology](catalog/subjects/diffeology/README.md) | 1 | 0 |
 | [Discrete dynamics](catalog/subjects/discrete-dynamics/README.md) | 21 | 0 |
 | [Discrete dynamics and probability](catalog/subjects/discrete-dynamics-and-probability/README.md) | 6 | 0 |
-| [Discrete geometry](catalog/subjects/discrete-geometry/README.md) | 6 | 0 |
-| [Discrete metric geometry](catalog/subjects/discrete-metric-geometry/README.md) | 6 | 0 |
+| [Discrete geometry](catalog/subjects/discrete-geometry/README.md) | 8 | 0 |
+| [Discrete metric geometry](catalog/subjects/discrete-metric-geometry/README.md) | 7 | 0 |
 | [Discrete optimization](catalog/subjects/discrete-optimization/README.md) | 12 | 12 |
 | [Discrete tomography](catalog/subjects/discrete-tomography/README.md) | 11 | 11 |
 | [Game theory](catalog/subjects/game-theory/README.md) | 12 | 0 |

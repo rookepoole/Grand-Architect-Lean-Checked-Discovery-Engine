@@ -1,12 +1,12 @@
 # Grand Architect — Lean-checked mathematical findings
 
-**443 verified theorems** across **43 subjects**. Of these, **89** have an indexed, explicit counterexample.
+**445 verified theorems** across **43 subjects**. Of these, **89** have an indexed, explicit counterexample.
 
 [Browse counterexamples and the claims they refute](catalog/counterexamples/README.md) · [Latest page](catalog/counterexamples/page-0002.md)
 
 Each finding has a formal statement and a Lean proof. Each counterexample links to the same theorem from both its subject and the counterexample index.
 
-**443 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/discrete-dynamics/quadratic-forms-along-integer-orbits-a170315ec65eae0e/Finding.pdf).
+**445 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/algebraic-graph-theory/rooted-closed-walks-in-two-incidence-graphs-650f1aecac3f21c4/Finding.pdf).
 
 ## Browse by subject
 
@@ -14,7 +14,7 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | --- | ---: | ---: |
 | [Additive number theory](catalog/subjects/additive-number-theory/README.md) | 2 | 0 |
 | [Algebraic geometry](catalog/subjects/algebraic-geometry/README.md) | 1 | 0 |
-| [Algebraic graph theory](catalog/subjects/algebraic-graph-theory/README.md) | 26 | 0 |
+| [Algebraic graph theory](catalog/subjects/algebraic-graph-theory/README.md) | 27 | 0 |
 | [Algebraic topology](catalog/subjects/algebraic-topology/README.md) | 15 | 15 |
 | [Category theory](catalog/subjects/category-theory/README.md) | 1 | 0 |
 | [Coding theory and inverse problems](catalog/subjects/coding-theory-and-inverse-problems/README.md) | 8 | 0 |
@@ -48,7 +48,7 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | [Numerical analysis](catalog/subjects/numerical-analysis/README.md) | 14 | 0 |
 | [Order theory](catalog/subjects/order-theory/README.md) | 7 | 0 |
 | [Probability](catalog/subjects/probability/README.md) | 27 | 0 |
-| [Ramsey theory](catalog/subjects/ramsey-theory/README.md) | 14 | 0 |
+| [Ramsey theory](catalog/subjects/ramsey-theory/README.md) | 15 | 0 |
 | [Recurrence relations](catalog/subjects/recurrence-relations/README.md) | 12 | 0 |
 | [Representation theory](catalog/subjects/representation-theory/README.md) | 1 | 0 |
 | [Set theory](catalog/subjects/set-theory/README.md) | 1 | 0 |

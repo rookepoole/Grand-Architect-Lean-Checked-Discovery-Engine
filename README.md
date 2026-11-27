@@ -1,12 +1,12 @@
 # Grand Architect — Lean-checked mathematical findings
 
-**590 verified theorems** across **46 subjects**. Of these, **110** have an indexed, explicit counterexample.
+**595 verified theorems** across **46 subjects**. Of these, **112** have an indexed, explicit counterexample.
 
 [Browse counterexamples and the claims they refute](catalog/counterexamples/README.md) · [Latest page](catalog/counterexamples/page-0003.md)
 
 Each finding has a formal statement and a Lean proof. Each counterexample links to the same theorem from both its subject and the counterexample index.
 
-**590 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/additive-number-theory/prime-pair-counts-across-even-integers-bef4b1da924313b0/Finding.pdf).
+**595 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/linear-algebra/binary-ranks-of-two-incidence-matrices-b517d068e097cf7f/Finding.pdf).
 
 ## Browse by subject
 
@@ -15,7 +15,7 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | [Additive number theory](catalog/subjects/additive-number-theory/README.md) | 4 | 0 |
 | [Algebraic geometry](catalog/subjects/algebraic-geometry/README.md) | 1 | 0 |
 | [Algebraic graph theory](catalog/subjects/algebraic-graph-theory/README.md) | 40 | 0 |
-| [Algebraic topology](catalog/subjects/algebraic-topology/README.md) | 18 | 18 |
+| [Algebraic topology](catalog/subjects/algebraic-topology/README.md) | 19 | 19 |
 | [Analysis](catalog/subjects/analysis/README.md) | 1 | 0 |
 | [Category theory](catalog/subjects/category-theory/README.md) | 1 | 0 |
 | [Coding theory and inverse problems](catalog/subjects/coding-theory-and-inverse-problems/README.md) | 20 | 0 |
@@ -27,7 +27,7 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | [Diffeology](catalog/subjects/diffeology/README.md) | 1 | 0 |
 | [Discrete dynamics](catalog/subjects/discrete-dynamics/README.md) | 36 | 0 |
 | [Discrete dynamics and probability](catalog/subjects/discrete-dynamics-and-probability/README.md) | 12 | 0 |
-| [Discrete geometry](catalog/subjects/discrete-geometry/README.md) | 49 | 0 |
+| [Discrete geometry](catalog/subjects/discrete-geometry/README.md) | 50 | 0 |
 | [Discrete metric geometry](catalog/subjects/discrete-metric-geometry/README.md) | 40 | 0 |
 | [Discrete optimization](catalog/subjects/discrete-optimization/README.md) | 18 | 18 |
 | [Discrete tomography](catalog/subjects/discrete-tomography/README.md) | 18 | 18 |
@@ -40,7 +40,7 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | [Harmonic analysis on binary words](catalog/subjects/harmonic-analysis-on-binary-words/README.md) | 34 | 0 |
 | [Information theory](catalog/subjects/information-theory/README.md) | 2 | 0 |
 | [Lattice theory](catalog/subjects/lattice-theory/README.md) | 19 | 19 |
-| [Linear algebra](catalog/subjects/linear-algebra/README.md) | 20 | 0 |
+| [Linear algebra](catalog/subjects/linear-algebra/README.md) | 21 | 0 |
 | [Logic](catalog/subjects/logic/README.md) | 4 | 0 |
 | [Mathematical structures](catalog/subjects/mathematical-structures/README.md) | 2 | 0 |
 | [Measure theory](catalog/subjects/measure-theory/README.md) | 2 | 0 |
@@ -53,9 +53,9 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | [Ramsey theory](catalog/subjects/ramsey-theory/README.md) | 19 | 0 |
 | [Recurrence relations](catalog/subjects/recurrence-relations/README.md) | 12 | 0 |
 | [Representation theory](catalog/subjects/representation-theory/README.md) | 1 | 0 |
-| [Ring theory](catalog/subjects/ring-theory/README.md) | 1 | 0 |
+| [Ring theory](catalog/subjects/ring-theory/README.md) | 2 | 0 |
 | [Set theory](catalog/subjects/set-theory/README.md) | 1 | 0 |
-| [Spectral graph theory](catalog/subjects/spectral-graph-theory/README.md) | 18 | 18 |
+| [Spectral graph theory](catalog/subjects/spectral-graph-theory/README.md) | 19 | 19 |
 | [Topology](catalog/subjects/topology/README.md) | 1 | 0 |
 | [Universal algebra](catalog/subjects/universal-algebra/README.md) | 13 | 0 |
 

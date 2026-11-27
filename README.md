@@ -1,12 +1,12 @@
 # Grand Architect — Lean-checked mathematical findings
 
-**822 verified theorems** across **47 subjects**. Of these, **143** have an indexed, explicit counterexample.
+**823 verified theorems** across **47 subjects**. Of these, **143** have an indexed, explicit counterexample.
 
 [Browse counterexamples and the claims they refute](catalog/counterexamples/README.md) · [Latest page](catalog/counterexamples/page-0003.md)
 
 Each finding has a formal statement and a Lean proof. Each counterexample links to the same theorem from both its subject and the counterexample index.
 
-**822 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/discrete-dynamics/quadratic-forms-along-integer-orbits-0881595eaf925e8c/Finding.pdf).
+**823 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/ramsey-theory/monochromatic-five-sets-in-cyclic-colorings-dea4127ada4c450f/Finding.pdf).
 
 ## Browse by subject
 
@@ -51,7 +51,7 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | [Numerical analysis](catalog/subjects/numerical-analysis/README.md) | 23 | 0 |
 | [Order theory](catalog/subjects/order-theory/README.md) | 8 | 0 |
 | [Probability](catalog/subjects/probability/README.md) | 44 | 0 |
-| [Ramsey theory](catalog/subjects/ramsey-theory/README.md) | 27 | 0 |
+| [Ramsey theory](catalog/subjects/ramsey-theory/README.md) | 28 | 0 |
 | [Recurrence relations](catalog/subjects/recurrence-relations/README.md) | 12 | 0 |
 | [Representation theory](catalog/subjects/representation-theory/README.md) | 1 | 0 |
 | [Ring theory](catalog/subjects/ring-theory/README.md) | 2 | 0 |

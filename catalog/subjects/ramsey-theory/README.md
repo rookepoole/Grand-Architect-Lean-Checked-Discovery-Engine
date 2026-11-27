@@ -2,7 +2,7 @@
 
 [Archive](../../../README.md)
 
-Page 1 · entries 1–27
+Page 1 · entries 1–28
 
 - [Monochromatic five-sets in cyclic colorings · 43 vertices, 232 of 232 colorings excluded](../../../theorems/ramsey-theory/monochromatic-five-sets-in-cyclic-colorings-03378bca4bce52ae/README.md) · [Lean proof](../../../theorems/ramsey-theory/monochromatic-five-sets-in-cyclic-colorings-03378bca4bce52ae/Witness.lean) · [PDF](../../../theorems/ramsey-theory/monochromatic-five-sets-in-cyclic-colorings-03378bca4bce52ae/Finding.pdf)
 - [Monochromatic five-sets in cyclic colorings · 43 vertices, 232 of 232 colorings excluded](../../../theorems/ramsey-theory/monochromatic-five-sets-in-cyclic-colorings-286051ae8ca07bc9/README.md) · [Lean proof](../../../theorems/ramsey-theory/monochromatic-five-sets-in-cyclic-colorings-286051ae8ca07bc9/Witness.lean) · [PDF](../../../theorems/ramsey-theory/monochromatic-five-sets-in-cyclic-colorings-286051ae8ca07bc9/Finding.pdf)
@@ -31,3 +31,4 @@ Page 1 · entries 1–27
 - [Monochromatic five-sets in cyclic colorings · 43 vertices, 232 of 232 colorings excluded](../../../theorems/ramsey-theory/monochromatic-five-sets-in-cyclic-colorings-88c10456652c3d91/README.md) · [Lean proof](../../../theorems/ramsey-theory/monochromatic-five-sets-in-cyclic-colorings-88c10456652c3d91/Witness.lean) · [PDF](../../../theorems/ramsey-theory/monochromatic-five-sets-in-cyclic-colorings-88c10456652c3d91/Finding.pdf)
 - [Monochromatic five-sets in cyclic colorings · 43 vertices, 232 of 232 colorings excluded](../../../theorems/ramsey-theory/monochromatic-five-sets-in-cyclic-colorings-2250867a9d64b0e8/README.md) · [Lean proof](../../../theorems/ramsey-theory/monochromatic-five-sets-in-cyclic-colorings-2250867a9d64b0e8/Witness.lean) · [PDF](../../../theorems/ramsey-theory/monochromatic-five-sets-in-cyclic-colorings-2250867a9d64b0e8/Finding.pdf)
 - [Monochromatic five-sets in cyclic colorings · 43 vertices, 232 of 232 colorings excluded](../../../theorems/ramsey-theory/monochromatic-five-sets-in-cyclic-colorings-094acf7f553e3a62/README.md) · [Lean proof](../../../theorems/ramsey-theory/monochromatic-five-sets-in-cyclic-colorings-094acf7f553e3a62/Witness.lean) · [PDF](../../../theorems/ramsey-theory/monochromatic-five-sets-in-cyclic-colorings-094acf7f553e3a62/Finding.pdf)
+- [Monochromatic five-sets in cyclic colorings · 43 vertices, 232 of 232 colorings excluded](../../../theorems/ramsey-theory/monochromatic-five-sets-in-cyclic-colorings-dea4127ada4c450f/README.md) · [Lean proof](../../../theorems/ramsey-theory/monochromatic-five-sets-in-cyclic-colorings-dea4127ada4c450f/Witness.lean) · [PDF](../../../theorems/ramsey-theory/monochromatic-five-sets-in-cyclic-colorings-dea4127ada4c450f/Finding.pdf)

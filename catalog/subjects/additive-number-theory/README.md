@@ -2,7 +2,7 @@
 
 [Archive](../../../README.md)
 
-Page 1 · entries 1–7
+Page 1 · entries 1–8
 
 - [Prime-pair counts across even integers · even integers 28 through 38](../../../theorems/additive-number-theory/prime-pair-counts-across-even-integers-c3cc150a12c7a07d/README.md) · [Lean proof](../../../theorems/additive-number-theory/prime-pair-counts-across-even-integers-c3cc150a12c7a07d/Witness.lean) · [PDF](../../../theorems/additive-number-theory/prime-pair-counts-across-even-integers-c3cc150a12c7a07d/Finding.pdf)
 - [Prime-pair counts across even integers · even integers 64 through 74](../../../theorems/additive-number-theory/prime-pair-counts-across-even-integers-387b0b7231975b65/README.md) · [Lean proof](../../../theorems/additive-number-theory/prime-pair-counts-across-even-integers-387b0b7231975b65/Witness.lean) · [PDF](../../../theorems/additive-number-theory/prime-pair-counts-across-even-integers-387b0b7231975b65/Finding.pdf)
@@ -11,3 +11,4 @@ Page 1 · entries 1–7
 - [Prime-pair counts across even integers · even integers 148 through 158](../../../theorems/additive-number-theory/prime-pair-counts-across-even-integers-a91ecafa793047ad/README.md) · [Lean proof](../../../theorems/additive-number-theory/prime-pair-counts-across-even-integers-a91ecafa793047ad/Witness.lean) · [PDF](../../../theorems/additive-number-theory/prime-pair-counts-across-even-integers-a91ecafa793047ad/Finding.pdf)
 - [Prime-pair counts across even integers · even integers 208 through 218](../../../theorems/additive-number-theory/prime-pair-counts-across-even-integers-b33c2d9b46fbd770/README.md) · [Lean proof](../../../theorems/additive-number-theory/prime-pair-counts-across-even-integers-b33c2d9b46fbd770/Witness.lean) · [PDF](../../../theorems/additive-number-theory/prime-pair-counts-across-even-integers-b33c2d9b46fbd770/Finding.pdf)
 - [Prime-pair counts across even integers · even integers 244 through 254](../../../theorems/additive-number-theory/prime-pair-counts-across-even-integers-873e6bf6980acab9/README.md) · [Lean proof](../../../theorems/additive-number-theory/prime-pair-counts-across-even-integers-873e6bf6980acab9/Witness.lean) · [PDF](../../../theorems/additive-number-theory/prime-pair-counts-across-even-integers-873e6bf6980acab9/Finding.pdf)
+- [Prime-pair counts across even integers · even integers 268 through 278](../../../theorems/additive-number-theory/prime-pair-counts-across-even-integers-08dd4c9c13587f96/README.md) · [Lean proof](../../../theorems/additive-number-theory/prime-pair-counts-across-even-integers-08dd4c9c13587f96/Witness.lean) · [PDF](../../../theorems/additive-number-theory/prime-pair-counts-across-even-integers-08dd4c9c13587f96/Finding.pdf)

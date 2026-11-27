@@ -1,12 +1,12 @@
 # Grand Architect — Lean-checked mathematical findings
 
-**525 verified theorems** across **44 subjects**. Of these, **101** have an indexed, explicit counterexample.
+**527 verified theorems** across **44 subjects**. Of these, **101** have an indexed, explicit counterexample.
 
 [Browse counterexamples and the claims they refute](catalog/counterexamples/README.md) · [Latest page](catalog/counterexamples/page-0003.md)
 
 Each finding has a formal statement and a Lean proof. Each counterexample links to the same theorem from both its subject and the counterexample index.
 
-**525 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/linear-algebra/binary-ranks-of-two-incidence-matrices-9bb951a6c4c040fa/Finding.pdf).
+**527 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/discrete-geometry/cyclic-patterns-with-equal-lag-counts-and-unoriented-triangl-55482492e462fcdf/Finding.pdf).
 
 ## Browse by subject
 
@@ -26,7 +26,7 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | [Diffeology](catalog/subjects/diffeology/README.md) | 1 | 0 |
 | [Discrete dynamics](catalog/subjects/discrete-dynamics/README.md) | 33 | 0 |
 | [Discrete dynamics and probability](catalog/subjects/discrete-dynamics-and-probability/README.md) | 11 | 0 |
-| [Discrete geometry](catalog/subjects/discrete-geometry/README.md) | 43 | 0 |
+| [Discrete geometry](catalog/subjects/discrete-geometry/README.md) | 45 | 0 |
 | [Discrete metric geometry](catalog/subjects/discrete-metric-geometry/README.md) | 34 | 0 |
 | [Discrete optimization](catalog/subjects/discrete-optimization/README.md) | 17 | 17 |
 | [Discrete tomography](catalog/subjects/discrete-tomography/README.md) | 16 | 16 |

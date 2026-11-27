@@ -1,12 +1,12 @@
 # Grand Architect — Lean-checked mathematical findings
 
-**394 verified theorems** across **43 subjects**. Of these, **83** have an indexed, explicit counterexample.
+**396 verified theorems** across **43 subjects**. Of these, **83** have an indexed, explicit counterexample.
 
 [Browse counterexamples and the claims they refute](catalog/counterexamples/README.md) · [Latest page](catalog/counterexamples/page-0002.md)
 
 Each finding has a formal statement and a Lean proof. Each counterexample links to the same theorem from both its subject and the counterexample index.
 
-**394 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/linear-algebra/binary-ranks-of-two-incidence-matrices-76384b695da261a0/Finding.pdf).
+**396 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/ramsey-theory/monochromatic-five-sets-in-cyclic-colorings-7435253d8eeff76d/Finding.pdf).
 
 ## Browse by subject
 
@@ -26,7 +26,7 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | [Diffeology](catalog/subjects/diffeology/README.md) | 1 | 0 |
 | [Discrete dynamics](catalog/subjects/discrete-dynamics/README.md) | 27 | 0 |
 | [Discrete dynamics and probability](catalog/subjects/discrete-dynamics-and-probability/README.md) | 8 | 0 |
-| [Discrete geometry](catalog/subjects/discrete-geometry/README.md) | 30 | 0 |
+| [Discrete geometry](catalog/subjects/discrete-geometry/README.md) | 31 | 0 |
 | [Discrete metric geometry](catalog/subjects/discrete-metric-geometry/README.md) | 16 | 0 |
 | [Discrete optimization](catalog/subjects/discrete-optimization/README.md) | 14 | 14 |
 | [Discrete tomography](catalog/subjects/discrete-tomography/README.md) | 13 | 13 |
@@ -48,7 +48,7 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | [Numerical analysis](catalog/subjects/numerical-analysis/README.md) | 13 | 0 |
 | [Order theory](catalog/subjects/order-theory/README.md) | 5 | 0 |
 | [Probability](catalog/subjects/probability/README.md) | 25 | 0 |
-| [Ramsey theory](catalog/subjects/ramsey-theory/README.md) | 12 | 0 |
+| [Ramsey theory](catalog/subjects/ramsey-theory/README.md) | 13 | 0 |
 | [Recurrence relations](catalog/subjects/recurrence-relations/README.md) | 12 | 0 |
 | [Representation theory](catalog/subjects/representation-theory/README.md) | 1 | 0 |
 | [Set theory](catalog/subjects/set-theory/README.md) | 1 | 0 |

@@ -1,12 +1,12 @@
 # Grand Architect — Lean-checked mathematical findings
 
-**467 verified theorems** across **43 subjects**. Of these, **94** have an indexed, explicit counterexample.
+**469 verified theorems** across **43 subjects**. Of these, **94** have an indexed, explicit counterexample.
 
 [Browse counterexamples and the claims they refute](catalog/counterexamples/README.md) · [Latest page](catalog/counterexamples/page-0002.md)
 
 Each finding has a formal statement and a Lean proof. Each counterexample links to the same theorem from both its subject and the counterexample index.
 
-**467 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/group-theory/dihedral-orbits-of-binary-words-7ad971f155bcd443/Finding.pdf).
+**469 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/linear-algebra/binary-ranks-of-two-incidence-matrices-2d73ab55daf778fa/Finding.pdf).
 
 ## Browse by subject
 
@@ -18,7 +18,7 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | [Algebraic topology](catalog/subjects/algebraic-topology/README.md) | 16 | 16 |
 | [Category theory](catalog/subjects/category-theory/README.md) | 1 | 0 |
 | [Coding theory and inverse problems](catalog/subjects/coding-theory-and-inverse-problems/README.md) | 8 | 0 |
-| [Combinatorial design theory](catalog/subjects/combinatorial-design-theory/README.md) | 9 | 0 |
+| [Combinatorial design theory](catalog/subjects/combinatorial-design-theory/README.md) | 10 | 0 |
 | [Combinatorics](catalog/subjects/combinatorics/README.md) | 2 | 0 |
 | [Complex dynamics](catalog/subjects/complex-dynamics/README.md) | 15 | 0 |
 | [Computability](catalog/subjects/computability/README.md) | 4 | 0 |
@@ -38,7 +38,7 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | [Harmonic analysis on binary words](catalog/subjects/harmonic-analysis-on-binary-words/README.md) | 22 | 0 |
 | [Information theory](catalog/subjects/information-theory/README.md) | 2 | 0 |
 | [Lattice theory](catalog/subjects/lattice-theory/README.md) | 16 | 16 |
-| [Linear algebra](catalog/subjects/linear-algebra/README.md) | 13 | 0 |
+| [Linear algebra](catalog/subjects/linear-algebra/README.md) | 14 | 0 |
 | [Logic](catalog/subjects/logic/README.md) | 4 | 0 |
 | [Mathematical structures](catalog/subjects/mathematical-structures/README.md) | 2 | 0 |
 | [Measure theory](catalog/subjects/measure-theory/README.md) | 2 | 0 |

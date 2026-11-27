@@ -2,7 +2,7 @@
 
 [Archive](../../../README.md)
 
-Page 1 · entries 1–18
+Page 1 · entries 1–19
 
 - [First return on a finite torus · modulus 105, first return after 40 steps](../../../theorems/discrete-dynamics/first-return-on-a-finite-torus-1556553fa04445e2/README.md) · [Lean proof](../../../theorems/discrete-dynamics/first-return-on-a-finite-torus-1556553fa04445e2/Witness.lean) · [PDF](../../../theorems/discrete-dynamics/first-return-on-a-finite-torus-1556553fa04445e2/Finding.pdf)
 - [First return on a finite torus · modulus 105, first return after 40 steps](../../../theorems/discrete-dynamics/first-return-on-a-finite-torus-cdf0fe979231abe6/README.md) · [Lean proof](../../../theorems/discrete-dynamics/first-return-on-a-finite-torus-cdf0fe979231abe6/Witness.lean) · [PDF](../../../theorems/discrete-dynamics/first-return-on-a-finite-torus-cdf0fe979231abe6/Finding.pdf)
@@ -22,3 +22,4 @@ Page 1 · entries 1–18
 - [Quadratic forms along integer orbits · matrix (2, 1; -9, -5), factor -1](../../../theorems/discrete-dynamics/quadratic-forms-along-integer-orbits-64bc39f5cb68a13b/README.md) · [Lean proof](../../../theorems/discrete-dynamics/quadratic-forms-along-integer-orbits-64bc39f5cb68a13b/Witness.lean) · [PDF](../../../theorems/discrete-dynamics/quadratic-forms-along-integer-orbits-64bc39f5cb68a13b/Finding.pdf)
 - [Quadratic forms along integer orbits · matrix (3, -2; -1, 1), factor 1](../../../theorems/discrete-dynamics/quadratic-forms-along-integer-orbits-e4e2ddd888954ce0/README.md) · [Lean proof](../../../theorems/discrete-dynamics/quadratic-forms-along-integer-orbits-e4e2ddd888954ce0/Witness.lean) · [PDF](../../../theorems/discrete-dynamics/quadratic-forms-along-integer-orbits-e4e2ddd888954ce0/Finding.pdf)
 - [Quadratic forms along integer orbits · matrix (6, 5; 1, 1), factor 1](../../../theorems/discrete-dynamics/quadratic-forms-along-integer-orbits-b87586a79c6d25ff/README.md) · [Lean proof](../../../theorems/discrete-dynamics/quadratic-forms-along-integer-orbits-b87586a79c6d25ff/Witness.lean) · [PDF](../../../theorems/discrete-dynamics/quadratic-forms-along-integer-orbits-b87586a79c6d25ff/Finding.pdf)
+- [Quadratic forms along integer orbits · matrix (2, -1; -1, 1), factor 1](../../../theorems/discrete-dynamics/quadratic-forms-along-integer-orbits-73178898f1b59e2d/README.md) · [Lean proof](../../../theorems/discrete-dynamics/quadratic-forms-along-integer-orbits-73178898f1b59e2d/Witness.lean) · [PDF](../../../theorems/discrete-dynamics/quadratic-forms-along-integer-orbits-73178898f1b59e2d/Finding.pdf)

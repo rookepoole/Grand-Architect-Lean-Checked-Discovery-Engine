@@ -1,12 +1,12 @@
 # Grand Architect — Lean-checked mathematical findings
 
-**641 verified theorems** across **47 subjects**. Of these, **119** have an indexed, explicit counterexample.
+**644 verified theorems** across **47 subjects**. Of these, **119** have an indexed, explicit counterexample.
 
 [Browse counterexamples and the claims they refute](catalog/counterexamples/README.md) · [Latest page](catalog/counterexamples/page-0003.md)
 
 Each finding has a formal statement and a Lean proof. Each counterexample links to the same theorem from both its subject and the counterexample index.
 
-**641 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/algebraic-graph-theory/rooted-closed-walks-in-two-incidence-graphs-4e4fe428953eae35/Finding.pdf).
+**644 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/probability/tail-probabilities-for-urn-sampling-3b11d6ab00abc265/Finding.pdf).
 
 ## Browse by subject
 
@@ -38,7 +38,7 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | [Geometry](catalog/subjects/geometry/README.md) | 2 | 0 |
 | [Group theory](catalog/subjects/group-theory/README.md) | 20 | 0 |
 | [Harmonic analysis](catalog/subjects/harmonic-analysis/README.md) | 20 | 20 |
-| [Harmonic analysis on binary words](catalog/subjects/harmonic-analysis-on-binary-words/README.md) | 42 | 0 |
+| [Harmonic analysis on binary words](catalog/subjects/harmonic-analysis-on-binary-words/README.md) | 44 | 0 |
 | [Information theory](catalog/subjects/information-theory/README.md) | 2 | 0 |
 | [Lattice theory](catalog/subjects/lattice-theory/README.md) | 20 | 20 |
 | [Linear algebra](catalog/subjects/linear-algebra/README.md) | 24 | 0 |
@@ -50,7 +50,7 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | [Number theory](catalog/subjects/number-theory/README.md) | 25 | 0 |
 | [Numerical analysis](catalog/subjects/numerical-analysis/README.md) | 19 | 0 |
 | [Order theory](catalog/subjects/order-theory/README.md) | 8 | 0 |
-| [Probability](catalog/subjects/probability/README.md) | 36 | 0 |
+| [Probability](catalog/subjects/probability/README.md) | 37 | 0 |
 | [Ramsey theory](catalog/subjects/ramsey-theory/README.md) | 21 | 0 |
 | [Recurrence relations](catalog/subjects/recurrence-relations/README.md) | 12 | 0 |
 | [Representation theory](catalog/subjects/representation-theory/README.md) | 1 | 0 |

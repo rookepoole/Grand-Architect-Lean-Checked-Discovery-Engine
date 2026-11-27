@@ -1,12 +1,12 @@
 # Grand Architect — Lean-checked mathematical findings
 
-**623 verified theorems** across **47 subjects**. Of these, **114** have an indexed, explicit counterexample.
+**625 verified theorems** across **47 subjects**. Of these, **115** have an indexed, explicit counterexample.
 
 [Browse counterexamples and the claims they refute](catalog/counterexamples/README.md) · [Latest page](catalog/counterexamples/page-0003.md)
 
 Each finding has a formal statement and a Lean proof. Each counterexample links to the same theorem from both its subject and the counterexample index.
 
-**623 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/complex-dynamics/escape-in-a-fixed-point-quadratic-iteration-f3ee77d45c98ba7a/Finding.pdf).
+**625 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/linear-algebra/binary-ranks-of-two-incidence-matrices-ca129eeb2028d58e/Finding.pdf).
 
 ## Browse by subject
 
@@ -37,11 +37,11 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | [Game theory](catalog/subjects/game-theory/README.md) | 19 | 0 |
 | [Geometry](catalog/subjects/geometry/README.md) | 2 | 0 |
 | [Group theory](catalog/subjects/group-theory/README.md) | 19 | 0 |
-| [Harmonic analysis](catalog/subjects/harmonic-analysis/README.md) | 19 | 19 |
+| [Harmonic analysis](catalog/subjects/harmonic-analysis/README.md) | 20 | 20 |
 | [Harmonic analysis on binary words](catalog/subjects/harmonic-analysis-on-binary-words/README.md) | 38 | 0 |
 | [Information theory](catalog/subjects/information-theory/README.md) | 2 | 0 |
 | [Lattice theory](catalog/subjects/lattice-theory/README.md) | 19 | 19 |
-| [Linear algebra](catalog/subjects/linear-algebra/README.md) | 22 | 0 |
+| [Linear algebra](catalog/subjects/linear-algebra/README.md) | 23 | 0 |
 | [Logic](catalog/subjects/logic/README.md) | 4 | 0 |
 | [Mathematical structures](catalog/subjects/mathematical-structures/README.md) | 2 | 0 |
 | [Measure theory](catalog/subjects/measure-theory/README.md) | 2 | 0 |

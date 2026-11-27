@@ -1,12 +1,12 @@
 # Grand Architect — Lean-checked mathematical findings
 
-**826 verified theorems** across **47 subjects**. Of these, **144** have an indexed, explicit counterexample.
+**828 verified theorems** across **47 subjects**. Of these, **144** have an indexed, explicit counterexample.
 
 [Browse counterexamples and the claims they refute](catalog/counterexamples/README.md) · [Latest page](catalog/counterexamples/page-0003.md)
 
 Each finding has a formal statement and a Lean proof. Each counterexample links to the same theorem from both its subject and the counterexample index.
 
-**826 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/linear-algebra/binary-ranks-of-two-incidence-matrices-f4a8c40dbf6765cf/Finding.pdf).
+**828 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/probability/endpoint-counts-in-a-simple-random-walk-99562312c90f35c6/Finding.pdf).
 
 ## Browse by subject
 
@@ -19,7 +19,7 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | [Algebraic topology](catalog/subjects/algebraic-topology/README.md) | 24 | 24 |
 | [Analysis](catalog/subjects/analysis/README.md) | 1 | 0 |
 | [Category theory](catalog/subjects/category-theory/README.md) | 1 | 0 |
-| [Coding theory and inverse problems](catalog/subjects/coding-theory-and-inverse-problems/README.md) | 27 | 0 |
+| [Coding theory and inverse problems](catalog/subjects/coding-theory-and-inverse-problems/README.md) | 28 | 0 |
 | [Combinatorial design theory](catalog/subjects/combinatorial-design-theory/README.md) | 14 | 0 |
 | [Combinatorics](catalog/subjects/combinatorics/README.md) | 2 | 0 |
 | [Complex dynamics](catalog/subjects/complex-dynamics/README.md) | 22 | 0 |
@@ -50,7 +50,7 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | [Number theory](catalog/subjects/number-theory/README.md) | 30 | 0 |
 | [Numerical analysis](catalog/subjects/numerical-analysis/README.md) | 23 | 0 |
 | [Order theory](catalog/subjects/order-theory/README.md) | 8 | 0 |
-| [Probability](catalog/subjects/probability/README.md) | 44 | 0 |
+| [Probability](catalog/subjects/probability/README.md) | 45 | 0 |
 | [Ramsey theory](catalog/subjects/ramsey-theory/README.md) | 28 | 0 |
 | [Recurrence relations](catalog/subjects/recurrence-relations/README.md) | 12 | 0 |
 | [Representation theory](catalog/subjects/representation-theory/README.md) | 1 | 0 |

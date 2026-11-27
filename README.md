@@ -1,12 +1,12 @@
 # Grand Architect — Lean-checked mathematical findings
 
-**415 verified theorems** across **43 subjects**. Of these, **88** have an indexed, explicit counterexample.
+**417 verified theorems** across **43 subjects**. Of these, **88** have an indexed, explicit counterexample.
 
 [Browse counterexamples and the claims they refute](catalog/counterexamples/README.md) · [Latest page](catalog/counterexamples/page-0002.md)
 
 Each finding has a formal statement and a Lean proof. Each counterexample links to the same theorem from both its subject and the counterexample index.
 
-**415 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/algebraic-graph-theory/rooted-closed-walks-in-two-incidence-graphs-54a63e774f8975ea/Finding.pdf).
+**417 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/measure-theory/measuretheory-covering-besicovitch-d38a9c05498454c2/Finding.pdf).
 
 ## Browse by subject
 
@@ -27,7 +27,7 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | [Discrete dynamics](catalog/subjects/discrete-dynamics/README.md) | 27 | 0 |
 | [Discrete dynamics and probability](catalog/subjects/discrete-dynamics-and-probability/README.md) | 8 | 0 |
 | [Discrete geometry](catalog/subjects/discrete-geometry/README.md) | 32 | 0 |
-| [Discrete metric geometry](catalog/subjects/discrete-metric-geometry/README.md) | 20 | 0 |
+| [Discrete metric geometry](catalog/subjects/discrete-metric-geometry/README.md) | 21 | 0 |
 | [Discrete optimization](catalog/subjects/discrete-optimization/README.md) | 14 | 14 |
 | [Discrete tomography](catalog/subjects/discrete-tomography/README.md) | 14 | 14 |
 | [Field theory](catalog/subjects/field-theory/README.md) | 1 | 0 |
@@ -41,7 +41,7 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | [Linear algebra](catalog/subjects/linear-algebra/README.md) | 10 | 0 |
 | [Logic](catalog/subjects/logic/README.md) | 3 | 0 |
 | [Mathematical structures](catalog/subjects/mathematical-structures/README.md) | 2 | 0 |
-| [Measure theory](catalog/subjects/measure-theory/README.md) | 1 | 0 |
+| [Measure theory](catalog/subjects/measure-theory/README.md) | 2 | 0 |
 | [Model theory](catalog/subjects/model-theory/README.md) | 2 | 0 |
 | [Nonassociative algebra](catalog/subjects/nonassociative-algebra/README.md) | 1 | 0 |
 | [Number theory](catalog/subjects/number-theory/README.md) | 19 | 0 |

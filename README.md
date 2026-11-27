@@ -1,12 +1,12 @@
 # Grand Architect — Lean-checked mathematical findings
 
-**427 verified theorems** across **43 subjects**. Of these, **89** have an indexed, explicit counterexample.
+**431 verified theorems** across **43 subjects**. Of these, **89** have an indexed, explicit counterexample.
 
 [Browse counterexamples and the claims they refute](catalog/counterexamples/README.md) · [Latest page](catalog/counterexamples/page-0002.md)
 
 Each finding has a formal statement and a Lean proof. Each counterexample links to the same theorem from both its subject and the counterexample index.
 
-**427 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/probability/tail-probabilities-for-urn-sampling-e4557beee7a0a463/Finding.pdf).
+**431 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/linear-algebra/binary-ranks-of-two-incidence-matrices-e4e3ca718900add8/Finding.pdf).
 
 ## Browse by subject
 
@@ -31,20 +31,20 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | [Discrete optimization](catalog/subjects/discrete-optimization/README.md) | 15 | 15 |
 | [Discrete tomography](catalog/subjects/discrete-tomography/README.md) | 14 | 14 |
 | [Field theory](catalog/subjects/field-theory/README.md) | 1 | 0 |
-| [Game theory](catalog/subjects/game-theory/README.md) | 14 | 0 |
+| [Game theory](catalog/subjects/game-theory/README.md) | 15 | 0 |
 | [Geometry](catalog/subjects/geometry/README.md) | 2 | 0 |
 | [Group theory](catalog/subjects/group-theory/README.md) | 15 | 0 |
 | [Harmonic analysis](catalog/subjects/harmonic-analysis/README.md) | 15 | 15 |
-| [Harmonic analysis on binary words](catalog/subjects/harmonic-analysis-on-binary-words/README.md) | 18 | 0 |
+| [Harmonic analysis on binary words](catalog/subjects/harmonic-analysis-on-binary-words/README.md) | 19 | 0 |
 | [Information theory](catalog/subjects/information-theory/README.md) | 2 | 0 |
 | [Lattice theory](catalog/subjects/lattice-theory/README.md) | 15 | 15 |
-| [Linear algebra](catalog/subjects/linear-algebra/README.md) | 10 | 0 |
+| [Linear algebra](catalog/subjects/linear-algebra/README.md) | 11 | 0 |
 | [Logic](catalog/subjects/logic/README.md) | 4 | 0 |
 | [Mathematical structures](catalog/subjects/mathematical-structures/README.md) | 2 | 0 |
 | [Measure theory](catalog/subjects/measure-theory/README.md) | 2 | 0 |
 | [Model theory](catalog/subjects/model-theory/README.md) | 2 | 0 |
 | [Nonassociative algebra](catalog/subjects/nonassociative-algebra/README.md) | 1 | 0 |
-| [Number theory](catalog/subjects/number-theory/README.md) | 19 | 0 |
+| [Number theory](catalog/subjects/number-theory/README.md) | 20 | 0 |
 | [Numerical analysis](catalog/subjects/numerical-analysis/README.md) | 14 | 0 |
 | [Order theory](catalog/subjects/order-theory/README.md) | 7 | 0 |
 | [Probability](catalog/subjects/probability/README.md) | 27 | 0 |

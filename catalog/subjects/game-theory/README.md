@@ -1,0 +1,17 @@
+# Game theory
+
+[Archive](../../../README.md)
+
+Page 1 · entries 1–11
+
+- [Equalizing mixed strategies in finite games · pure bounds 0 and 11, row probability 11/25](../../../theorems/game-theory/equalizing-mixed-strategies-in-finite-games-50dbafb1b03738ec/README.md) · [Lean proof](../../../theorems/game-theory/equalizing-mixed-strategies-in-finite-games-50dbafb1b03738ec/Witness.lean)
+- [Equalizing mixed strategies in finite games · pure bounds 1 and 12, row probability 11/24](../../../theorems/game-theory/equalizing-mixed-strategies-in-finite-games-28aa8f144f575d1b/README.md) · [Lean proof](../../../theorems/game-theory/equalizing-mixed-strategies-in-finite-games-28aa8f144f575d1b/Witness.lean)
+- [Equalizing mixed strategies in finite games · pure bounds 1 and 13, row probability 12/25](../../../theorems/game-theory/equalizing-mixed-strategies-in-finite-games-d9d8a4e940dc6139/README.md) · [Lean proof](../../../theorems/game-theory/equalizing-mixed-strategies-in-finite-games-d9d8a4e940dc6139/Witness.lean)
+- [Equalizing mixed strategies in finite games · pure bounds 1 and 13, row probability 13/25](../../../theorems/game-theory/equalizing-mixed-strategies-in-finite-games-621da9f4630a70e9/README.md) · [Lean proof](../../../theorems/game-theory/equalizing-mixed-strategies-in-finite-games-621da9f4630a70e9/Witness.lean)
+- [Equalizing mixed strategies in finite games · pure bounds 2 and 12, row probability 13/25](../../../theorems/game-theory/equalizing-mixed-strategies-in-finite-games-2004f0c3c07bb4b9/README.md) · [Lean proof](../../../theorems/game-theory/equalizing-mixed-strategies-in-finite-games-2004f0c3c07bb4b9/Witness.lean)
+- [Equalizing mixed strategies in finite games · pure bounds 2 and 9, row probability 14/21](../../../theorems/game-theory/equalizing-mixed-strategies-in-finite-games-d5588a9fe398a36c/README.md) · [Lean proof](../../../theorems/game-theory/equalizing-mixed-strategies-in-finite-games-d5588a9fe398a36c/Witness.lean)
+- [Equalizing mixed strategies in finite games · pure bounds 3 and 12, row probability 10/20](../../../theorems/game-theory/equalizing-mixed-strategies-in-finite-games-957377f5eacddec0/README.md) · [Lean proof](../../../theorems/game-theory/equalizing-mixed-strategies-in-finite-games-957377f5eacddec0/Witness.lean)
+- [Equalizing mixed strategies in finite games · pure bounds 3 and 12, row probability 11/21](../../../theorems/game-theory/equalizing-mixed-strategies-in-finite-games-63fc4ecb7c76def6/README.md) · [Lean proof](../../../theorems/game-theory/equalizing-mixed-strategies-in-finite-games-63fc4ecb7c76def6/Witness.lean)
+- [Equalizing mixed strategies in finite games · pure bounds 3 and 14, row probability 12/25](../../../theorems/game-theory/equalizing-mixed-strategies-in-finite-games-9b3b86cf31f6c7eb/README.md) · [Lean proof](../../../theorems/game-theory/equalizing-mixed-strategies-in-finite-games-9b3b86cf31f6c7eb/Witness.lean)
+- [Equalizing mixed strategies in finite games · pure bounds 4 and 11, row probability 11/18](../../../theorems/game-theory/equalizing-mixed-strategies-in-finite-games-b93a713bd395254e/README.md) · [Lean proof](../../../theorems/game-theory/equalizing-mixed-strategies-in-finite-games-b93a713bd395254e/Witness.lean)
+- [Equalizing mixed strategies in finite games · pure bounds 5 and 14, row probability 14/23](../../../theorems/game-theory/equalizing-mixed-strategies-in-finite-games-cbf852746e2d85a1/README.md) · [Lean proof](../../../theorems/game-theory/equalizing-mixed-strategies-in-finite-games-cbf852746e2d85a1/Witness.lean)

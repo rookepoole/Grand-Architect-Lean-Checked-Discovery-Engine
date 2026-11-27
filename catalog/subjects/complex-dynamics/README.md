@@ -1,0 +1,16 @@
+# Complex dynamics
+
+[Archive](../../../README.md)
+
+Page 1 · entries 1–10
+
+- [Escape in a fixed-point quadratic iteration · parameter (-3/64, -42/64), escape at step 23](../../../theorems/complex-dynamics/escape-in-a-fixed-point-quadratic-iteration-c832bb34c0da7ed6/README.md) · [Lean proof](../../../theorems/complex-dynamics/escape-in-a-fixed-point-quadratic-iteration-c832bb34c0da7ed6/Witness.lean)
+- [Escape in a fixed-point quadratic iteration · parameter (-43/64, -28/64), escape at step 25](../../../theorems/complex-dynamics/escape-in-a-fixed-point-quadratic-iteration-f9ad40eb52451ed9/README.md) · [Lean proof](../../../theorems/complex-dynamics/escape-in-a-fixed-point-quadratic-iteration-f9ad40eb52451ed9/Witness.lean)
+- [Escape in a fixed-point quadratic iteration · parameter (-48/64, 9/64), escape at step 24](../../../theorems/complex-dynamics/escape-in-a-fixed-point-quadratic-iteration-81b491fa004d9d8b/README.md) · [Lean proof](../../../theorems/complex-dynamics/escape-in-a-fixed-point-quadratic-iteration-81b491fa004d9d8b/Witness.lean)
+- [Escape in a fixed-point quadratic iteration · parameter (-75/64, -20/64), escape at step 22](../../../theorems/complex-dynamics/escape-in-a-fixed-point-quadratic-iteration-e32dc688f31bc71f/README.md) · [Lean proof](../../../theorems/complex-dynamics/escape-in-a-fixed-point-quadratic-iteration-e32dc688f31bc71f/Witness.lean)
+- [Escape in a fixed-point quadratic iteration · parameter (-8/64, 59/64), escape at step 23](../../../theorems/complex-dynamics/escape-in-a-fixed-point-quadratic-iteration-9860ea135431b82f/README.md) · [Lean proof](../../../theorems/complex-dynamics/escape-in-a-fixed-point-quadratic-iteration-9860ea135431b82f/Witness.lean)
+- [Escape in a fixed-point quadratic iteration · parameter (-80/64, 10/64), escape at step 17](../../../theorems/complex-dynamics/escape-in-a-fixed-point-quadratic-iteration-58cfe673fe04cae6/README.md) · [Lean proof](../../../theorems/complex-dynamics/escape-in-a-fixed-point-quadratic-iteration-58cfe673fe04cae6/Witness.lean)
+- [Escape in a fixed-point quadratic iteration · parameter (23/64, -23/64), escape at step 24](../../../theorems/complex-dynamics/escape-in-a-fixed-point-quadratic-iteration-39d8a1ec5941851e/README.md) · [Lean proof](../../../theorems/complex-dynamics/escape-in-a-fixed-point-quadratic-iteration-39d8a1ec5941851e/Witness.lean)
+- [Escape in a fixed-point quadratic iteration · parameter (24/64, -24/64), escape at step 15](../../../theorems/complex-dynamics/escape-in-a-fixed-point-quadratic-iteration-9f181a61fd6900b1/README.md) · [Lean proof](../../../theorems/complex-dynamics/escape-in-a-fixed-point-quadratic-iteration-9f181a61fd6900b1/Witness.lean)
+- [Escape in a fixed-point quadratic iteration · parameter (24/64, -38/64), escape at step 19](../../../theorems/complex-dynamics/escape-in-a-fixed-point-quadratic-iteration-348f6bbb0d7169d4/README.md) · [Lean proof](../../../theorems/complex-dynamics/escape-in-a-fixed-point-quadratic-iteration-348f6bbb0d7169d4/Witness.lean)
+- [Escape in a fixed-point quadratic iteration · parameter (28/64, -21/64), escape at step 26](../../../theorems/complex-dynamics/escape-in-a-fixed-point-quadratic-iteration-81dc0996bf91033e/README.md) · [Lean proof](../../../theorems/complex-dynamics/escape-in-a-fixed-point-quadratic-iteration-81dc0996bf91033e/Witness.lean)

@@ -4,6 +4,10 @@ Discrete optimization · Lean 4.21.0
 
 capacity 17, values 22 and 24
 
+**Claim refuted by this witness**
+
+> Choosing feasible items in decreasing value-to-weight order always maximizes the value of a 0/1 knapsack.
+
 [Lean proof](Witness.lean)
 
 ## Theorem

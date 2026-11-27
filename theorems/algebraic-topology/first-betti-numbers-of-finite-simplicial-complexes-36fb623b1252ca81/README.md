@@ -4,6 +4,10 @@ Algebraic topology · Lean 4.21.0
 
 6 vertices, β₁ = 6 and 7
 
+**Claim refuted by this witness**
+
+> A common edge set and the same number of triangular faces determine the first Betti number over the binary field.
+
 [Lean proof](Witness.lean)
 
 ## Theorem

@@ -4,6 +4,10 @@ Spectral graph theory · Lean 4.21.0
 
 3 + 3 vertices, moments 16 and 24
 
+**Claim refuted by this witness**
+
+> The edge count determines the fourth adjacency spectral moment among the displayed bipartite graphs.
+
 [Lean proof](Witness.lean)
 
 ## Theorem

@@ -4,6 +4,10 @@ Lattice theory · Lean 4.21.0
 
 dimension 4, vector encodings 14, 10, 4
 
+**Claim refuted by this witness**
+
+> Intersection distributes over subspace sum for every triple of lines in the given binary vector space.
+
 [Lean proof](Witness.lean)
 
 ## Theorem

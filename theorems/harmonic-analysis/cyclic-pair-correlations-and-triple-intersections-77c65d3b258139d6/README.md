@@ -4,6 +4,10 @@ Harmonic analysis · Lean 4.21.0
 
 cycle length 16, triple offsets (10, 12)
 
+**Claim refuted by this witness**
+
+> Equal cyclic pair correlations determine a marked set up to rotation and reflection.
+
 [Lean proof](Witness.lean)
 
 ## Theorem

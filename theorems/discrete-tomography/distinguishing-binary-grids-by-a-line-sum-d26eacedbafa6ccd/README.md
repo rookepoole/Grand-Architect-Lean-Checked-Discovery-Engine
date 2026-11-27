@@ -4,6 +4,10 @@ Discrete tomography · Lean 4.21.0
 
 6 × 6, r + 4c = 24, hits 0 and 1
 
+**Claim refuted by this witness**
+
+> Equal row, column and diagonal line sums determine the displayed angled line sum.
+
 [Lean proof](Witness.lean)
 
 ## Theorem

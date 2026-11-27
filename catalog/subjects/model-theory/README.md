@@ -1,0 +1,8 @@
+# Model theory
+
+[Archive](../../../README.md)
+
+Page 1 · entries 1–2
+
+- [ModelTheory.Substructures](../../../theorems/model-theory/modeltheory-substructures-1b1ab06fa8fa53aa/README.md) · [Lean proof](../../../theorems/model-theory/modeltheory-substructures-1b1ab06fa8fa53aa/Witness.lean)
+- [ModelTheory.Substructures](../../../theorems/model-theory/modeltheory-substructures-c598321a4a9b9e0b/README.md) · [Lean proof](../../../theorems/model-theory/modeltheory-substructures-c598321a4a9b9e0b/Witness.lean)

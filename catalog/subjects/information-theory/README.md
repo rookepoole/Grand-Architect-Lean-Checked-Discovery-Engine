@@ -1,0 +1,8 @@
+# Information theory
+
+[Archive](../../../README.md)
+
+Page 1 · entries 1–2
+
+- [InformationTheory.Hamming](../../../theorems/information-theory/informationtheory-hamming-71069f592702bc7c/README.md) · [Lean proof](../../../theorems/information-theory/informationtheory-hamming-71069f592702bc7c/Witness.lean)
+- [InformationTheory.Hamming](../../../theorems/information-theory/informationtheory-hamming-bd808543079880b5/README.md) · [Lean proof](../../../theorems/information-theory/informationtheory-hamming-bd808543079880b5/Witness.lean)

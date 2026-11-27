@@ -1,12 +1,12 @@
 # Grand Architect — Lean-checked mathematical findings
 
-**409 verified theorems** across **43 subjects**. Of these, **86** have an indexed, explicit counterexample.
+**415 verified theorems** across **43 subjects**. Of these, **88** have an indexed, explicit counterexample.
 
 [Browse counterexamples and the claims they refute](catalog/counterexamples/README.md) · [Latest page](catalog/counterexamples/page-0002.md)
 
 Each finding has a formal statement and a Lean proof. Each counterexample links to the same theorem from both its subject and the counterexample index.
 
-**409 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/order-theory/order-boundedorder-basic-5b3f455301fbc598/Finding.pdf).
+**415 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/algebraic-graph-theory/rooted-closed-walks-in-two-incidence-graphs-54a63e774f8975ea/Finding.pdf).
 
 ## Browse by subject
 
@@ -14,8 +14,8 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | --- | ---: | ---: |
 | [Additive number theory](catalog/subjects/additive-number-theory/README.md) | 2 | 0 |
 | [Algebraic geometry](catalog/subjects/algebraic-geometry/README.md) | 1 | 0 |
-| [Algebraic graph theory](catalog/subjects/algebraic-graph-theory/README.md) | 24 | 0 |
-| [Algebraic topology](catalog/subjects/algebraic-topology/README.md) | 14 | 14 |
+| [Algebraic graph theory](catalog/subjects/algebraic-graph-theory/README.md) | 25 | 0 |
+| [Algebraic topology](catalog/subjects/algebraic-topology/README.md) | 15 | 15 |
 | [Category theory](catalog/subjects/category-theory/README.md) | 1 | 0 |
 | [Coding theory and inverse problems](catalog/subjects/coding-theory-and-inverse-problems/README.md) | 8 | 0 |
 | [Combinatorial design theory](catalog/subjects/combinatorial-design-theory/README.md) | 9 | 0 |
@@ -35,7 +35,7 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | [Geometry](catalog/subjects/geometry/README.md) | 2 | 0 |
 | [Group theory](catalog/subjects/group-theory/README.md) | 14 | 0 |
 | [Harmonic analysis](catalog/subjects/harmonic-analysis/README.md) | 15 | 15 |
-| [Harmonic analysis on binary words](catalog/subjects/harmonic-analysis-on-binary-words/README.md) | 13 | 0 |
+| [Harmonic analysis on binary words](catalog/subjects/harmonic-analysis-on-binary-words/README.md) | 14 | 0 |
 | [Information theory](catalog/subjects/information-theory/README.md) | 2 | 0 |
 | [Lattice theory](catalog/subjects/lattice-theory/README.md) | 15 | 15 |
 | [Linear algebra](catalog/subjects/linear-algebra/README.md) | 10 | 0 |
@@ -44,15 +44,15 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | [Measure theory](catalog/subjects/measure-theory/README.md) | 1 | 0 |
 | [Model theory](catalog/subjects/model-theory/README.md) | 2 | 0 |
 | [Nonassociative algebra](catalog/subjects/nonassociative-algebra/README.md) | 1 | 0 |
-| [Number theory](catalog/subjects/number-theory/README.md) | 18 | 0 |
+| [Number theory](catalog/subjects/number-theory/README.md) | 19 | 0 |
 | [Numerical analysis](catalog/subjects/numerical-analysis/README.md) | 13 | 0 |
-| [Order theory](catalog/subjects/order-theory/README.md) | 6 | 0 |
+| [Order theory](catalog/subjects/order-theory/README.md) | 7 | 0 |
 | [Probability](catalog/subjects/probability/README.md) | 26 | 0 |
 | [Ramsey theory](catalog/subjects/ramsey-theory/README.md) | 13 | 0 |
 | [Recurrence relations](catalog/subjects/recurrence-relations/README.md) | 12 | 0 |
 | [Representation theory](catalog/subjects/representation-theory/README.md) | 1 | 0 |
 | [Set theory](catalog/subjects/set-theory/README.md) | 1 | 0 |
-| [Spectral graph theory](catalog/subjects/spectral-graph-theory/README.md) | 14 | 14 |
+| [Spectral graph theory](catalog/subjects/spectral-graph-theory/README.md) | 15 | 15 |
 | [Topology](catalog/subjects/topology/README.md) | 1 | 0 |
 | [Universal algebra](catalog/subjects/universal-algebra/README.md) | 13 | 0 |
 

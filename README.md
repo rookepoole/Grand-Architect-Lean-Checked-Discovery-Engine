@@ -1,12 +1,12 @@
 # Grand Architect — Lean-checked mathematical findings
 
-**345 verified theorems** across **42 subjects**. Of these, **77** have an indexed, explicit counterexample.
+**349 verified theorems** across **42 subjects**. Of these, **78** have an indexed, explicit counterexample.
 
 [Browse counterexamples and the claims they refute](catalog/counterexamples/README.md) · [Latest page](catalog/counterexamples/page-0002.md)
 
 Each finding has a formal statement and a Lean proof. Each counterexample links to the same theorem from both its subject and the counterexample index.
 
-**345 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/algebraic-graph-theory/rooted-closed-walks-in-two-incidence-graphs-2c7137ece1171d65/Finding.pdf).
+**349 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/ramsey-theory/monochromatic-five-sets-in-cyclic-colorings-a80de840559bd313/Finding.pdf).
 
 ## Browse by subject
 
@@ -27,9 +27,9 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | [Discrete dynamics](catalog/subjects/discrete-dynamics/README.md) | 24 | 0 |
 | [Discrete dynamics and probability](catalog/subjects/discrete-dynamics-and-probability/README.md) | 7 | 0 |
 | [Discrete geometry](catalog/subjects/discrete-geometry/README.md) | 20 | 0 |
-| [Discrete metric geometry](catalog/subjects/discrete-metric-geometry/README.md) | 12 | 0 |
+| [Discrete metric geometry](catalog/subjects/discrete-metric-geometry/README.md) | 14 | 0 |
 | [Discrete optimization](catalog/subjects/discrete-optimization/README.md) | 13 | 13 |
-| [Discrete tomography](catalog/subjects/discrete-tomography/README.md) | 12 | 12 |
+| [Discrete tomography](catalog/subjects/discrete-tomography/README.md) | 13 | 13 |
 | [Field theory](catalog/subjects/field-theory/README.md) | 1 | 0 |
 | [Game theory](catalog/subjects/game-theory/README.md) | 13 | 0 |
 | [Geometry](catalog/subjects/geometry/README.md) | 2 | 0 |
@@ -48,7 +48,7 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | [Numerical analysis](catalog/subjects/numerical-analysis/README.md) | 12 | 0 |
 | [Order theory](catalog/subjects/order-theory/README.md) | 5 | 0 |
 | [Probability](catalog/subjects/probability/README.md) | 23 | 0 |
-| [Ramsey theory](catalog/subjects/ramsey-theory/README.md) | 11 | 0 |
+| [Ramsey theory](catalog/subjects/ramsey-theory/README.md) | 12 | 0 |
 | [Recurrence relations](catalog/subjects/recurrence-relations/README.md) | 12 | 0 |
 | [Representation theory](catalog/subjects/representation-theory/README.md) | 1 | 0 |
 | [Spectral graph theory](catalog/subjects/spectral-graph-theory/README.md) | 13 | 13 |

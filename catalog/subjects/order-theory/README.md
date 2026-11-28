@@ -2,7 +2,7 @@
 
 [Archive](../../../README.md)
 
-Page 1 · entries 1–20
+Page 1 · entries 1–21
 
 - [Order.Basic](../../../theorems/order-theory/order-basic-f43a549304fb723d/README.md) · [Lean proof](../../../theorems/order-theory/order-basic-f43a549304fb723d/Witness.lean) · [PDF](../../../theorems/order-theory/order-basic-f43a549304fb723d/Finding.pdf)
 - [Order.Filter.Basic](../../../theorems/order-theory/order-filter-basic-98a15356b2d47398/README.md) · [Lean proof](../../../theorems/order-theory/order-filter-basic-98a15356b2d47398/Witness.lean) · [PDF](../../../theorems/order-theory/order-filter-basic-98a15356b2d47398/Finding.pdf)
@@ -24,3 +24,4 @@ Page 1 · entries 1–20
 - [Order.Interval.Basic](../../../theorems/order-theory/order-interval-basic-9482fa6f376bc257/README.md) · [Lean proof](../../../theorems/order-theory/order-interval-basic-9482fa6f376bc257/Witness.lean) · [PDF](../../../theorems/order-theory/order-interval-basic-9482fa6f376bc257/Finding.pdf)
 - [Order.Partition.Basic](../../../theorems/order-theory/order-partition-basic-e0b976cf782a05ae/README.md) · [Lean proof](../../../theorems/order-theory/order-partition-basic-e0b976cf782a05ae/Witness.lean) · [PDF](../../../theorems/order-theory/order-partition-basic-e0b976cf782a05ae/Finding.pdf)
 - [Order.Partition.Basic](../../../theorems/order-theory/order-partition-basic-37b9cfbc4ce40057/README.md) · [Lean proof](../../../theorems/order-theory/order-partition-basic-37b9cfbc4ce40057/Witness.lean) · [PDF](../../../theorems/order-theory/order-partition-basic-37b9cfbc4ce40057/Finding.pdf)
+- [Order.Setoid.Basic](../../../theorems/order-theory/order-setoid-basic-a19119b546c6eed0/README.md) · [Lean proof](../../../theorems/order-theory/order-setoid-basic-a19119b546c6eed0/Witness.lean) · [PDF](../../../theorems/order-theory/order-setoid-basic-a19119b546c6eed0/Finding.pdf)

@@ -1,12 +1,12 @@
 # Grand Architect — Lean-checked mathematical findings
 
-**5422 verified theorems** across **65 subjects**. Of these, **835** have an indexed, explicit counterexample.
+**5423 verified theorems** across **65 subjects**. Of these, **835** have an indexed, explicit counterexample.
 
 [Browse counterexamples and the claims they refute](catalog/counterexamples/README.md) · [Latest page](catalog/counterexamples/page-0017.md)
 
 Each finding has a formal statement and a Lean proof. Each counterexample links to the same theorem from both its subject and the counterexample index.
 
-**5422 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/discrete-dynamics/finite-collatz-first-hit-times-ae565cfc9bd92c03/Finding.pdf).
+**5423 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/special-functions/analysis-specialfunctions-arithmeticgeometricmean-5d5a91567a35edd5/Finding.pdf).
 
 ## Browse by subject
 
@@ -71,7 +71,7 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | [Representation theory](catalog/subjects/representation-theory/README.md) | 6 | 0 |
 | [Ring theory](catalog/subjects/ring-theory/README.md) | 14 | 0 |
 | [Set theory](catalog/subjects/set-theory/README.md) | 12 | 0 |
-| [Special functions](catalog/subjects/special-functions/README.md) | 1 | 0 |
+| [Special functions](catalog/subjects/special-functions/README.md) | 2 | 0 |
 | [Spectral graph theory](catalog/subjects/spectral-graph-theory/README.md) · [Latest page](catalog/subjects/spectral-graph-theory/page-0003.md) | 141 | 141 |
 | [Theorems and reductions](catalog/subjects/theorems-and-reductions/README.md) · [Latest page](catalog/subjects/theorems-and-reductions/page-0002.md) | 70 | 0 |
 | [Topology](catalog/subjects/topology/README.md) | 14 | 0 |

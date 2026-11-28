@@ -2,7 +2,7 @@
 
 [Archive](../../../README.md)
 
-Page 1 · entries 1–14
+Page 1 · entries 1–15
 
 - [Combinatorics.Colex](../../../theorems/combinatorics/combinatorics-colex-b541cc414a0ec5bf/README.md) · [Lean proof](../../../theorems/combinatorics/combinatorics-colex-b541cc414a0ec5bf/Witness.lean) · [PDF](../../../theorems/combinatorics/combinatorics-colex-b541cc414a0ec5bf/Finding.pdf)
 - [Combinatorics.SimpleGraph.Basic](../../../theorems/combinatorics/combinatorics-simplegraph-basic-c0815c88f6749f77/README.md) · [Lean proof](../../../theorems/combinatorics/combinatorics-simplegraph-basic-c0815c88f6749f77/Witness.lean) · [PDF](../../../theorems/combinatorics/combinatorics-simplegraph-basic-c0815c88f6749f77/Finding.pdf)
@@ -18,3 +18,4 @@ Page 1 · entries 1–14
 - [Combinatorics.Enumerative.DyckWord](../../../theorems/combinatorics/combinatorics-enumerative-dyckword-059ab6ee57a1afa3/README.md) · [Lean proof](../../../theorems/combinatorics/combinatorics-enumerative-dyckword-059ab6ee57a1afa3/Witness.lean) · [PDF](../../../theorems/combinatorics/combinatorics-enumerative-dyckword-059ab6ee57a1afa3/Finding.pdf)
 - [Combinatorics.SimpleGraph.Regularity.Bound](../../../theorems/combinatorics/combinatorics-simplegraph-regularity-bound-d71256f9b5ffd58a/README.md) · [Lean proof](../../../theorems/combinatorics/combinatorics-simplegraph-regularity-bound-d71256f9b5ffd58a/Witness.lean) · [PDF](../../../theorems/combinatorics/combinatorics-simplegraph-regularity-bound-d71256f9b5ffd58a/Finding.pdf)
 - [Combinatorics.SetFamily.FourFunctions](../../../theorems/combinatorics/combinatorics-setfamily-fourfunctions-0cdf79cbc2e25ed8/README.md) · [Lean proof](../../../theorems/combinatorics/combinatorics-setfamily-fourfunctions-0cdf79cbc2e25ed8/Witness.lean) · [PDF](../../../theorems/combinatorics/combinatorics-setfamily-fourfunctions-0cdf79cbc2e25ed8/Finding.pdf)
+- [Combinatorics.SetFamily.FourFunctions](../../../theorems/combinatorics/combinatorics-setfamily-fourfunctions-8bb7aeb8547af2cb/README.md) · [Lean proof](../../../theorems/combinatorics/combinatorics-setfamily-fourfunctions-8bb7aeb8547af2cb/Witness.lean) · [PDF](../../../theorems/combinatorics/combinatorics-setfamily-fourfunctions-8bb7aeb8547af2cb/Finding.pdf)

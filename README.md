@@ -1,12 +1,12 @@
 # Grand Architect — Lean-checked mathematical findings
 
-**1424 verified theorems** across **50 subjects**. Of these, **232** have an indexed, explicit counterexample.
+**1430 verified theorems** across **50 subjects**. Of these, **232** have an indexed, explicit counterexample.
 
 [Browse counterexamples and the claims they refute](catalog/counterexamples/README.md) · [Latest page](catalog/counterexamples/page-0005.md)
 
 Each finding has a formal statement and a Lean proof. Each counterexample links to the same theorem from both its subject and the counterexample index.
 
-**1424 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/computability/computability-turingmachine-postturingmachine-bf7422607b161f9d/Finding.pdf).
+**1430 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/algebraic-graph-theory/rooted-closed-walks-in-two-incidence-graphs-27f3d7d69d8d98d7/Finding.pdf).
 
 ## Browse by subject
 
@@ -15,12 +15,12 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | [Additive number theory](catalog/subjects/additive-number-theory/README.md) | 12 | 0 |
 | [Algebra](catalog/subjects/algebra/README.md) | 1 | 0 |
 | [Algebraic geometry](catalog/subjects/algebraic-geometry/README.md) | 2 | 0 |
-| [Algebraic graph theory](catalog/subjects/algebraic-graph-theory/README.md) · [Latest page](catalog/subjects/algebraic-graph-theory/page-0003.md) | 111 | 0 |
+| [Algebraic graph theory](catalog/subjects/algebraic-graph-theory/README.md) · [Latest page](catalog/subjects/algebraic-graph-theory/page-0003.md) | 112 | 0 |
 | [Algebraic topology](catalog/subjects/algebraic-topology/README.md) | 40 | 39 |
 | [Analysis](catalog/subjects/analysis/README.md) | 1 | 0 |
 | [Category theory](catalog/subjects/category-theory/README.md) | 3 | 0 |
 | [Coding theory and inverse problems](catalog/subjects/coding-theory-and-inverse-problems/README.md) · [Latest page](catalog/subjects/coding-theory-and-inverse-problems/page-0002.md) | 53 | 0 |
-| [Combinatorial design theory](catalog/subjects/combinatorial-design-theory/README.md) | 18 | 0 |
+| [Combinatorial design theory](catalog/subjects/combinatorial-design-theory/README.md) | 19 | 0 |
 | [Combinatorics](catalog/subjects/combinatorics/README.md) | 5 | 0 |
 | [Complex analysis](catalog/subjects/complex-analysis/README.md) | 1 | 0 |
 | [Complex dynamics](catalog/subjects/complex-dynamics/README.md) | 37 | 0 |
@@ -38,9 +38,9 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | [Fourier analysis](catalog/subjects/fourier-analysis/README.md) | 1 | 0 |
 | [Game theory](catalog/subjects/game-theory/README.md) | 38 | 0 |
 | [Geometry](catalog/subjects/geometry/README.md) | 2 | 0 |
-| [Group theory](catalog/subjects/group-theory/README.md) | 40 | 0 |
+| [Group theory](catalog/subjects/group-theory/README.md) | 41 | 0 |
 | [Harmonic analysis](catalog/subjects/harmonic-analysis/README.md) | 39 | 39 |
-| [Harmonic analysis on binary words](catalog/subjects/harmonic-analysis-on-binary-words/README.md) · [Latest page](catalog/subjects/harmonic-analysis-on-binary-words/page-0003.md) | 133 | 0 |
+| [Harmonic analysis on binary words](catalog/subjects/harmonic-analysis-on-binary-words/README.md) · [Latest page](catalog/subjects/harmonic-analysis-on-binary-words/page-0003.md) | 135 | 0 |
 | [Information theory](catalog/subjects/information-theory/README.md) | 2 | 0 |
 | [Lattice theory](catalog/subjects/lattice-theory/README.md) | 39 | 39 |
 | [Linear algebra](catalog/subjects/linear-algebra/README.md) · [Latest page](catalog/subjects/linear-algebra/page-0002.md) | 74 | 0 |
@@ -51,7 +51,7 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | [Model theory](catalog/subjects/model-theory/README.md) | 3 | 0 |
 | [Nonassociative algebra](catalog/subjects/nonassociative-algebra/README.md) | 1 | 0 |
 | [Number theory](catalog/subjects/number-theory/README.md) | 44 | 0 |
-| [Numerical analysis](catalog/subjects/numerical-analysis/README.md) | 34 | 0 |
+| [Numerical analysis](catalog/subjects/numerical-analysis/README.md) | 35 | 0 |
 | [Order theory](catalog/subjects/order-theory/README.md) | 12 | 0 |
 | [Probability](catalog/subjects/probability/README.md) · [Latest page](catalog/subjects/probability/page-0002.md) | 73 | 0 |
 | [Ramsey theory](catalog/subjects/ramsey-theory/README.md) · [Latest page](catalog/subjects/ramsey-theory/page-0002.md) | 52 | 0 |

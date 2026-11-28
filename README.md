@@ -1,12 +1,12 @@
 # Grand Architect — Lean-checked mathematical findings
 
-**5279 verified theorems** across **63 subjects**. Of these, **828** have an indexed, explicit counterexample.
+**5280 verified theorems** across **63 subjects**. Of these, **828** have an indexed, explicit counterexample.
 
 [Browse counterexamples and the claims they refute](catalog/counterexamples/README.md) · [Latest page](catalog/counterexamples/page-0017.md)
 
 Each finding has a formal statement and a Lean proof. Each counterexample links to the same theorem from both its subject and the counterexample index.
 
-**5279 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/ramsey-theory/monochromatic-five-sets-in-cyclic-colorings-ad42721beba04063/Finding.pdf).
+**5280 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/topology/topology-compactness-compact-a47213a595b6fd28/Finding.pdf).
 
 ## Browse by subject
 
@@ -73,7 +73,7 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | [Special functions](catalog/subjects/special-functions/README.md) | 1 | 0 |
 | [Spectral graph theory](catalog/subjects/spectral-graph-theory/README.md) · [Latest page](catalog/subjects/spectral-graph-theory/page-0003.md) | 140 | 140 |
 | [Theorems and reductions](catalog/subjects/theorems-and-reductions/README.md) · [Latest page](catalog/subjects/theorems-and-reductions/page-0002.md) | 57 | 0 |
-| [Topology](catalog/subjects/topology/README.md) | 11 | 0 |
+| [Topology](catalog/subjects/topology/README.md) | 12 | 0 |
 | [Universal algebra](catalog/subjects/universal-algebra/README.md) | 13 | 0 |
 
 ## Checking a proof

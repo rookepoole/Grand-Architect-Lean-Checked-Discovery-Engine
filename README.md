@@ -1,12 +1,12 @@
 # Grand Architect — Lean-checked mathematical findings
 
-**1006 verified theorems** across **47 subjects**. Of these, **172** have an indexed, explicit counterexample.
+**1008 verified theorems** across **47 subjects**. Of these, **172** have an indexed, explicit counterexample.
 
 [Browse counterexamples and the claims they refute](catalog/counterexamples/README.md) · [Latest page](catalog/counterexamples/page-0004.md)
 
 Each finding has a formal statement and a Lean proof. Each counterexample links to the same theorem from both its subject and the counterexample index.
 
-**1006 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/linear-algebra/binary-ranks-of-two-incidence-matrices-8263196ab5cc6579/Finding.pdf).
+**1008 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/combinatorial-design-theory/difference-multiplicities-of-cyclic-blocks-8709cda006914525/Finding.pdf).
 
 ## Browse by subject
 
@@ -20,7 +20,7 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | [Analysis](catalog/subjects/analysis/README.md) | 1 | 0 |
 | [Category theory](catalog/subjects/category-theory/README.md) | 1 | 0 |
 | [Coding theory and inverse problems](catalog/subjects/coding-theory-and-inverse-problems/README.md) | 37 | 0 |
-| [Combinatorial design theory](catalog/subjects/combinatorial-design-theory/README.md) | 15 | 0 |
+| [Combinatorial design theory](catalog/subjects/combinatorial-design-theory/README.md) | 16 | 0 |
 | [Combinatorics](catalog/subjects/combinatorics/README.md) | 2 | 0 |
 | [Complex dynamics](catalog/subjects/complex-dynamics/README.md) | 27 | 0 |
 | [Computability](catalog/subjects/computability/README.md) | 7 | 0 |
@@ -38,7 +38,7 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | [Geometry](catalog/subjects/geometry/README.md) | 2 | 0 |
 | [Group theory](catalog/subjects/group-theory/README.md) | 29 | 0 |
 | [Harmonic analysis](catalog/subjects/harmonic-analysis/README.md) | 29 | 29 |
-| [Harmonic analysis on binary words](catalog/subjects/harmonic-analysis-on-binary-words/README.md) · [Latest page](catalog/subjects/harmonic-analysis-on-binary-words/page-0002.md) | 83 | 0 |
+| [Harmonic analysis on binary words](catalog/subjects/harmonic-analysis-on-binary-words/README.md) · [Latest page](catalog/subjects/harmonic-analysis-on-binary-words/page-0002.md) | 84 | 0 |
 | [Information theory](catalog/subjects/information-theory/README.md) | 2 | 0 |
 | [Lattice theory](catalog/subjects/lattice-theory/README.md) | 29 | 29 |
 | [Linear algebra](catalog/subjects/linear-algebra/README.md) | 48 | 0 |

@@ -2,7 +2,7 @@
 
 [Archive](../../../README.md)
 
-Page 1 · entries 1–14
+Page 1 · entries 1–15
 
 - [Algebra.Algebra.Basic](../../../theorems/algebra/algebra-algebra-basic-73e3d8078378d29f/README.md) · [Lean proof](../../../theorems/algebra/algebra-algebra-basic-73e3d8078378d29f/Witness.lean) · [PDF](../../../theorems/algebra/algebra-algebra-basic-73e3d8078378d29f/Finding.pdf)
 - [Algebra.DirectSum.Basic](../../../theorems/algebra/algebra-directsum-basic-5631319160cd3e3b/README.md) · [Lean proof](../../../theorems/algebra/algebra-directsum-basic-5631319160cd3e3b/Witness.lean) · [PDF](../../../theorems/algebra/algebra-directsum-basic-5631319160cd3e3b/Finding.pdf)
@@ -18,3 +18,4 @@ Page 1 · entries 1–14
 - [Algebra.Notation.Pi.Basic](../../../theorems/algebra/algebra-notation-pi-basic-25e1333c37ebb2fb/README.md) · [Lean proof](../../../theorems/algebra/algebra-notation-pi-basic-25e1333c37ebb2fb/Witness.lean) · [PDF](../../../theorems/algebra/algebra-notation-pi-basic-25e1333c37ebb2fb/Finding.pdf)
 - [Algebra.Order.AbsoluteValue.Basic](../../../theorems/algebra/algebra-order-absolutevalue-basic-ecd468db0f0f17c6/README.md) · [Lean proof](../../../theorems/algebra/algebra-order-absolutevalue-basic-ecd468db0f0f17c6/Witness.lean) · [PDF](../../../theorems/algebra/algebra-order-absolutevalue-basic-ecd468db0f0f17c6/Finding.pdf)
 - [Algebra.QuadraticAlgebra.Basic](../../../theorems/algebra/algebra-quadraticalgebra-basic-9af3febe894dcad9/README.md) · [Lean proof](../../../theorems/algebra/algebra-quadraticalgebra-basic-9af3febe894dcad9/Witness.lean) · [PDF](../../../theorems/algebra/algebra-quadraticalgebra-basic-9af3febe894dcad9/Finding.pdf)
+- [Algebra.Group.Even](../../../theorems/algebra/algebra-group-even-e4e143d043d7c9cd/README.md) · [Lean proof](../../../theorems/algebra/algebra-group-even-e4e143d043d7c9cd/Witness.lean) · [PDF](../../../theorems/algebra/algebra-group-even-e4e143d043d7c9cd/Finding.pdf)

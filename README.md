@@ -1,12 +1,12 @@
 # Grand Architect — Lean-checked mathematical findings
 
-**5180 verified theorems** across **62 subjects**. Of these, **823** have an indexed, explicit counterexample.
+**5181 verified theorems** across **62 subjects**. Of these, **823** have an indexed, explicit counterexample.
 
 [Browse counterexamples and the claims they refute](catalog/counterexamples/README.md) · [Latest page](catalog/counterexamples/page-0017.md)
 
 Each finding has a formal statement and a Lean proof. Each counterexample links to the same theorem from both its subject and the counterexample index.
 
-**5180 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/order-theory/order-booleanalgebra-set-74bc01d713b0f960/Finding.pdf).
+**5181 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/order-theory/order-booleanalgebra-set-4340c6a7ff728a75/Finding.pdf).
 
 ## Browse by subject
 
@@ -62,7 +62,7 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | [Nonassociative algebra](catalog/subjects/nonassociative-algebra/README.md) | 1 | 0 |
 | [Number theory](catalog/subjects/number-theory/README.md) · [Latest page](catalog/subjects/number-theory/page-0004.md) | 153 | 0 |
 | [Numerical analysis](catalog/subjects/numerical-analysis/README.md) · [Latest page](catalog/subjects/numerical-analysis/page-0002.md) | 89 | 0 |
-| [Order theory](catalog/subjects/order-theory/README.md) | 25 | 0 |
+| [Order theory](catalog/subjects/order-theory/README.md) | 26 | 0 |
 | [Probability](catalog/subjects/probability/README.md) · [Latest page](catalog/subjects/probability/page-0005.md) | 215 | 0 |
 | [Ramsey theory](catalog/subjects/ramsey-theory/README.md) · [Latest page](catalog/subjects/ramsey-theory/page-0004.md) | 161 | 0 |
 | [Recurrence relations](catalog/subjects/recurrence-relations/README.md) | 12 | 0 |

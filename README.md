@@ -1,12 +1,12 @@
 # Grand Architect — Lean-checked mathematical findings
 
-**5513 verified theorems** across **66 subjects**. Of these, **841** have an indexed, explicit counterexample.
+**5515 verified theorems** across **66 subjects**. Of these, **841** have an indexed, explicit counterexample.
 
 [Browse counterexamples and the claims they refute](catalog/counterexamples/README.md) · [Latest page](catalog/counterexamples/page-0017.md)
 
 Each finding has a formal statement and a Lean proof. Each counterexample links to the same theorem from both its subject and the counterexample index.
 
-**5513 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/additive-number-theory/explicit-prime-decompositions-of-even-integers-6583b5d4914ba755/Finding.pdf).
+**5515 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/complex-dynamics/escape-in-a-fixed-point-quadratic-iteration-8a322e2ff76fef3d/Finding.pdf).
 
 ## Browse by subject
 
@@ -25,7 +25,7 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | [Combinatorial design theory](catalog/subjects/combinatorial-design-theory/README.md) | 22 | 0 |
 | [Combinatorics](catalog/subjects/combinatorics/README.md) | 16 | 0 |
 | [Complex analysis](catalog/subjects/complex-analysis/README.md) | 7 | 0 |
-| [Complex dynamics](catalog/subjects/complex-dynamics/README.md) · [Latest page](catalog/subjects/complex-dynamics/page-0003.md) | 111 | 0 |
+| [Complex dynamics](catalog/subjects/complex-dynamics/README.md) · [Latest page](catalog/subjects/complex-dynamics/page-0003.md) | 112 | 0 |
 | [Computability](catalog/subjects/computability/README.md) | 21 | 0 |
 | [Convex geometry](catalog/subjects/convex-geometry/README.md) | 6 | 0 |
 | [Convex geometry and analysis](catalog/subjects/convex-geometry-and-analysis/README.md) | 6 | 0 |
@@ -33,7 +33,7 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | [Discrete dynamics](catalog/subjects/discrete-dynamics/README.md) · [Latest page](catalog/subjects/discrete-dynamics/page-0006.md) | 296 | 0 |
 | [Discrete dynamics and probability](catalog/subjects/discrete-dynamics-and-probability/README.md) · [Latest page](catalog/subjects/discrete-dynamics-and-probability/page-0003.md) | 113 | 0 |
 | [Discrete geometry](catalog/subjects/discrete-geometry/README.md) · [Latest page](catalog/subjects/discrete-geometry/page-0004.md) | 194 | 0 |
-| [Discrete metric geometry](catalog/subjects/discrete-metric-geometry/README.md) · [Latest page](catalog/subjects/discrete-metric-geometry/page-0019.md) | 943 | 0 |
+| [Discrete metric geometry](catalog/subjects/discrete-metric-geometry/README.md) · [Latest page](catalog/subjects/discrete-metric-geometry/page-0019.md) | 944 | 0 |
 | [Discrete optimization](catalog/subjects/discrete-optimization/README.md) · [Latest page](catalog/subjects/discrete-optimization/page-0003.md) | 142 | 142 |
 | [Discrete tomography](catalog/subjects/discrete-tomography/README.md) · [Latest page](catalog/subjects/discrete-tomography/page-0003.md) | 132 | 132 |
 | [Dynamics](catalog/subjects/dynamics/README.md) | 10 | 0 |

@@ -2,7 +2,7 @@
 
 [Archive](../../../README.md)
 
-Page 1 · entries 1–22
+Page 1 · entries 1–23
 
 - [Analysis.Asymptotics.Basic](../../../theorems/analysis/analysis-asymptotics-basic-a0271bc73ea995cc/README.md) · [Lean proof](../../../theorems/analysis/analysis-asymptotics-basic-a0271bc73ea995cc/Witness.lean) · [PDF](../../../theorems/analysis/analysis-asymptotics-basic-a0271bc73ea995cc/Finding.pdf)
 - [Analysis.RCLike.Basic](../../../theorems/analysis/analysis-rclike-basic-5c1230ff92adc385/README.md) · [Lean proof](../../../theorems/analysis/analysis-rclike-basic-5c1230ff92adc385/Witness.lean) · [PDF](../../../theorems/analysis/analysis-rclike-basic-5c1230ff92adc385/Finding.pdf)
@@ -26,3 +26,4 @@ Page 1 · entries 1–22
 - [Analysis.Calculus.BumpFunction.FiniteDimension](../../../theorems/analysis/analysis-calculus-bumpfunction-finitedimension-8fe336ac466be68f/README.md) · [Lean proof](../../../theorems/analysis/analysis-calculus-bumpfunction-finitedimension-8fe336ac466be68f/Witness.lean) · [PDF](../../../theorems/analysis/analysis-calculus-bumpfunction-finitedimension-8fe336ac466be68f/Finding.pdf)
 - [Analysis.Real.Pi.Bounds](../../../theorems/analysis/analysis-real-pi-bounds-46d8150d3a411650/README.md) · [Lean proof](../../../theorems/analysis/analysis-real-pi-bounds-46d8150d3a411650/Witness.lean) · [PDF](../../../theorems/analysis/analysis-real-pi-bounds-46d8150d3a411650/Finding.pdf)
 - [Analysis.Analytic.ChangeOrigin](../../../theorems/analysis/analysis-analytic-changeorigin-6e95c0bef5b64527/README.md) · [Lean proof](../../../theorems/analysis/analysis-analytic-changeorigin-6e95c0bef5b64527/Witness.lean) · [PDF](../../../theorems/analysis/analysis-analytic-changeorigin-6e95c0bef5b64527/Finding.pdf)
+- [Analysis.Asymptotics.ExpGrowth](../../../theorems/analysis/analysis-asymptotics-expgrowth-5ea35226fe2ff172/README.md) · [Lean proof](../../../theorems/analysis/analysis-asymptotics-expgrowth-5ea35226fe2ff172/Witness.lean) · [PDF](../../../theorems/analysis/analysis-asymptotics-expgrowth-5ea35226fe2ff172/Finding.pdf)

@@ -1,0 +1,38 @@
+import OMAStatements.S_oeis_a288229
+
+namespace Discovery
+open OMA.S_oeis_a288229 PowerSeries Finset
+
+noncomputable abbrev seq := a (Real.pi / 2)
+noncomputable abbrev den := denominator (Real.pi / 2)
+noncomputable abbrev wt := weight (Real.pi / 2)
+
+theorem weight_zero : wt 0 = 1 := by
+  have h : ⌊Real.pi / 2⌋ = (1 : ℤ) := Int.floor_eq_iff.mpr
+    ⟨by push_cast; linarith [Real.pi_gt_three], by push_cast; linarith [Real.pi_lt_four]⟩
+  norm_num [wt, weight, h]
+
+theorem den_unit : constantCoeff den = 1 := by
+  rw [← coeff_zero_eq_constantCoeff_apply]
+  simpa only [den, denominator, coeff_mk, pow_zero, one_mul] using weight_zero
+
+theorem initial : seq 0 = 1 := by
+  change coeff 0 den⁻¹ = 1
+  rw [coeff_zero_eq_constantCoeff_apply, constantCoeff_inv, den_unit, inv_one]
+
+theorem reciprocal_recurrence (n : ℕ) :
+    seq (n+1) = -∑ j ∈ range (n+1), seq j * ((-1 : ℚ)^(n+1-j) * wt (n+1-j)) := by
+  have h := congrArg (coeff (R := ℚ) (n+1)) (show den⁻¹ * den = 1 by
+    rw [mul_comm, PowerSeries.mul_inv_cancel den (by rw [den_unit]; norm_num)])
+  rw [coeff_mul, Finset.Nat.sum_antidiagonal_eq_sum_range_succ_mk, sum_range_succ] at h
+  simp only [Nat.sub_self, coeff_one, Nat.succ_ne_zero, if_false] at h
+  change (∑ j ∈ range (n+1), seq j * coeff (n+1-j) den) + seq (n+1) * coeff 0 den = 0 at h
+  rw [coeff_zero_eq_constantCoeff_apply, den_unit, mul_one] at h
+  rw [eq_neg_iff_add_eq_zero, add_comm]
+  simpa only [den, denominator, coeff_mk, wt] using h
+
+theorem witness (n : ℕ) :
+    seq (n+1) = -∑ j ∈ range (n+1), seq j * ((-1 : ℚ)^(n+1-j) * wt (n+1-j)) := by
+  exact reciprocal_recurrence n
+
+end Discovery

@@ -1,12 +1,12 @@
 # Grand Architect — Lean-checked mathematical findings
 
-**5291 verified theorems** across **63 subjects**. Of these, **828** have an indexed, explicit counterexample.
+**5293 verified theorems** across **63 subjects**. Of these, **828** have an indexed, explicit counterexample.
 
 [Browse counterexamples and the claims they refute](catalog/counterexamples/README.md) · [Latest page](catalog/counterexamples/page-0017.md)
 
 Each finding has a formal statement and a Lean proof. Each counterexample links to the same theorem from both its subject and the counterexample index.
 
-**5291 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/theorems-and-reductions/reduction-induction-by-halving-alspachconjecture-alspach-con-cfaf0c9d67426f4b/Finding.pdf).
+**5293 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/number-theory/convergents-bounding-the-square-root-of-two-fb9071fb5a2b438c/Finding.pdf).
 
 ## Browse by subject
 
@@ -46,7 +46,7 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | [Geometry](catalog/subjects/geometry/README.md) | 3 | 0 |
 | [Group theory](catalog/subjects/group-theory/README.md) · [Latest page](catalog/subjects/group-theory/page-0003.md) | 149 | 0 |
 | [Harmonic analysis](catalog/subjects/harmonic-analysis/README.md) · [Latest page](catalog/subjects/harmonic-analysis/page-0003.md) | 139 | 139 |
-| [Harmonic analysis on binary words](catalog/subjects/harmonic-analysis-on-binary-words/README.md) · [Latest page](catalog/subjects/harmonic-analysis-on-binary-words/page-0014.md) | 654 | 0 |
+| [Harmonic analysis on binary words](catalog/subjects/harmonic-analysis-on-binary-words/README.md) · [Latest page](catalog/subjects/harmonic-analysis-on-binary-words/page-0014.md) | 655 | 0 |
 | [Information theory](catalog/subjects/information-theory/README.md) | 2 | 0 |
 | [Inner product spaces](catalog/subjects/inner-product-spaces/README.md) | 4 | 0 |
 | [L-functions](catalog/subjects/l-functions/README.md) | 1 | 0 |
@@ -61,7 +61,7 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | [Metric topology](catalog/subjects/metric-topology/README.md) | 1 | 0 |
 | [Model theory](catalog/subjects/model-theory/README.md) | 11 | 0 |
 | [Nonassociative algebra](catalog/subjects/nonassociative-algebra/README.md) | 1 | 0 |
-| [Number theory](catalog/subjects/number-theory/README.md) · [Latest page](catalog/subjects/number-theory/page-0004.md) | 160 | 0 |
+| [Number theory](catalog/subjects/number-theory/README.md) · [Latest page](catalog/subjects/number-theory/page-0004.md) | 161 | 0 |
 | [Numerical analysis](catalog/subjects/numerical-analysis/README.md) · [Latest page](catalog/subjects/numerical-analysis/page-0002.md) | 89 | 0 |
 | [Order theory](catalog/subjects/order-theory/README.md) | 29 | 0 |
 | [Probability](catalog/subjects/probability/README.md) · [Latest page](catalog/subjects/probability/page-0005.md) | 216 | 0 |

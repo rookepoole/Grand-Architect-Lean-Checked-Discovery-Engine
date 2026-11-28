@@ -1,12 +1,12 @@
 # Grand Architect — Lean-checked mathematical findings
 
-**1599 verified theorems** across **51 subjects**. Of these, **256** have an indexed, explicit counterexample.
+**1602 verified theorems** across **51 subjects**. Of these, **257** have an indexed, explicit counterexample.
 
 [Browse counterexamples and the claims they refute](catalog/counterexamples/README.md) · [Latest page](catalog/counterexamples/page-0006.md)
 
 Each finding has a formal statement and a Lean proof. Each counterexample links to the same theorem from both its subject and the counterexample index.
 
-**1599 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/group-theory/dihedral-orbits-of-binary-words-75ab6b0f0b00d5b5/Finding.pdf).
+**1602 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/linear-algebra/binary-ranks-of-two-incidence-matrices-84934292bf465ac3/Finding.pdf).
 
 ## Browse by subject
 
@@ -33,7 +33,7 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | [Discrete dynamics and probability](catalog/subjects/discrete-dynamics-and-probability/README.md) | 31 | 0 |
 | [Discrete geometry](catalog/subjects/discrete-geometry/README.md) · [Latest page](catalog/subjects/discrete-geometry/page-0002.md) | 84 | 0 |
 | [Discrete metric geometry](catalog/subjects/discrete-metric-geometry/README.md) · [Latest page](catalog/subjects/discrete-metric-geometry/page-0005.md) | 209 | 0 |
-| [Discrete optimization](catalog/subjects/discrete-optimization/README.md) | 42 | 42 |
+| [Discrete optimization](catalog/subjects/discrete-optimization/README.md) | 43 | 43 |
 | [Discrete tomography](catalog/subjects/discrete-tomography/README.md) | 42 | 42 |
 | [Field theory](catalog/subjects/field-theory/README.md) | 2 | 0 |
 | [Fourier analysis](catalog/subjects/fourier-analysis/README.md) | 1 | 0 |
@@ -41,10 +41,10 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | [Geometry](catalog/subjects/geometry/README.md) | 2 | 0 |
 | [Group theory](catalog/subjects/group-theory/README.md) | 47 | 0 |
 | [Harmonic analysis](catalog/subjects/harmonic-analysis/README.md) | 43 | 43 |
-| [Harmonic analysis on binary words](catalog/subjects/harmonic-analysis-on-binary-words/README.md) · [Latest page](catalog/subjects/harmonic-analysis-on-binary-words/page-0004.md) | 166 | 0 |
+| [Harmonic analysis on binary words](catalog/subjects/harmonic-analysis-on-binary-words/README.md) · [Latest page](catalog/subjects/harmonic-analysis-on-binary-words/page-0004.md) | 167 | 0 |
 | [Information theory](catalog/subjects/information-theory/README.md) | 2 | 0 |
 | [Lattice theory](catalog/subjects/lattice-theory/README.md) | 43 | 43 |
-| [Linear algebra](catalog/subjects/linear-algebra/README.md) · [Latest page](catalog/subjects/linear-algebra/page-0002.md) | 84 | 0 |
+| [Linear algebra](catalog/subjects/linear-algebra/README.md) · [Latest page](catalog/subjects/linear-algebra/page-0002.md) | 85 | 0 |
 | [Logic](catalog/subjects/logic/README.md) | 4 | 0 |
 | [Mathematical structures](catalog/subjects/mathematical-structures/README.md) | 5 | 0 |
 | [Matroid theory](catalog/subjects/matroid-theory/README.md) | 1 | 0 |

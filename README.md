@@ -1,12 +1,12 @@
 # Grand Architect — Lean-checked mathematical findings
 
-**5310 verified theorems** across **63 subjects**. Of these, **828** have an indexed, explicit counterexample.
+**5312 verified theorems** across **63 subjects**. Of these, **829** have an indexed, explicit counterexample.
 
 [Browse counterexamples and the claims they refute](catalog/counterexamples/README.md) · [Latest page](catalog/counterexamples/page-0017.md)
 
 Each finding has a formal statement and a Lean proof. Each counterexample links to the same theorem from both its subject and the counterexample index.
 
-**5310 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/additive-number-theory/explicit-prime-decompositions-of-even-integers-e19a4985a93692df/Finding.pdf).
+**5312 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/discrete-tomography/distinguishing-binary-grids-by-a-line-sum-7d39aaa0628700a7/Finding.pdf).
 
 ## Browse by subject
 
@@ -32,9 +32,9 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | [Discrete dynamics](catalog/subjects/discrete-dynamics/README.md) · [Latest page](catalog/subjects/discrete-dynamics/page-0006.md) | 282 | 0 |
 | [Discrete dynamics and probability](catalog/subjects/discrete-dynamics-and-probability/README.md) · [Latest page](catalog/subjects/discrete-dynamics-and-probability/page-0003.md) | 111 | 0 |
 | [Discrete geometry](catalog/subjects/discrete-geometry/README.md) · [Latest page](catalog/subjects/discrete-geometry/page-0004.md) | 193 | 0 |
-| [Discrete metric geometry](catalog/subjects/discrete-metric-geometry/README.md) · [Latest page](catalog/subjects/discrete-metric-geometry/page-0019.md) | 929 | 0 |
+| [Discrete metric geometry](catalog/subjects/discrete-metric-geometry/README.md) · [Latest page](catalog/subjects/discrete-metric-geometry/page-0019.md) | 930 | 0 |
 | [Discrete optimization](catalog/subjects/discrete-optimization/README.md) · [Latest page](catalog/subjects/discrete-optimization/page-0003.md) | 140 | 140 |
-| [Discrete tomography](catalog/subjects/discrete-tomography/README.md) · [Latest page](catalog/subjects/discrete-tomography/page-0003.md) | 129 | 129 |
+| [Discrete tomography](catalog/subjects/discrete-tomography/README.md) · [Latest page](catalog/subjects/discrete-tomography/page-0003.md) | 130 | 130 |
 | [Dynamics](catalog/subjects/dynamics/README.md) | 10 | 0 |
 | [Field theory](catalog/subjects/field-theory/README.md) | 3 | 0 |
 | [Formalized conjectures](catalog/subjects/formalized-conjectures/README.md) | 1 | 0 |

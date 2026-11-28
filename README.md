@@ -1,12 +1,12 @@
 # Grand Architect — Lean-checked mathematical findings
 
-**5343 verified theorems** across **64 subjects**. Of these, **831** have an indexed, explicit counterexample.
+**5344 verified theorems** across **64 subjects**. Of these, **831** have an indexed, explicit counterexample.
 
 [Browse counterexamples and the claims they refute](catalog/counterexamples/README.md) · [Latest page](catalog/counterexamples/page-0017.md)
 
 Each finding has a formal statement and a Lean proof. Each counterexample links to the same theorem from both its subject and the counterexample index.
 
-**5343 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/ramsey-theory/monochromatic-five-sets-in-cyclic-colorings-0ad15eb519b6f9eb/Finding.pdf).
+**5344 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/category-theory/categorytheory-objectproperty-basic-a0be82bdf306631f/Finding.pdf).
 
 ## Browse by subject
 
@@ -19,7 +19,7 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | [Algebraic topology](catalog/subjects/algebraic-topology/README.md) · [Latest page](catalog/subjects/algebraic-topology/page-0003.md) | 143 | 140 |
 | [Analysis](catalog/subjects/analysis/README.md) | 14 | 0 |
 | [Analysis on manifolds](catalog/subjects/analysis-on-manifolds/README.md) | 3 | 0 |
-| [Category theory](catalog/subjects/category-theory/README.md) | 9 | 0 |
+| [Category theory](catalog/subjects/category-theory/README.md) | 10 | 0 |
 | [Coding theory and inverse problems](catalog/subjects/coding-theory-and-inverse-problems/README.md) · [Latest page](catalog/subjects/coding-theory-and-inverse-problems/page-0005.md) | 201 | 0 |
 | [Combinatorial design theory](catalog/subjects/combinatorial-design-theory/README.md) | 22 | 0 |
 | [Combinatorics](catalog/subjects/combinatorics/README.md) | 16 | 0 |

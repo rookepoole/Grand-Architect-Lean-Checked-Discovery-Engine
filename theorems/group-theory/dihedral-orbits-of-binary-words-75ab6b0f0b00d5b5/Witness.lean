@@ -1,0 +1,17 @@
+import Std
+set_option maxRecDepth 16000
+set_option maxHeartbeats 4000000
+namespace Discovery
+abbrev Word := List Nat
+def words : List Word := [[0,1,0,1,0,1],[0,1,1,0,1,0],[1,1,0,0,0,1],[0,0,1,1,1,0],[1,0,0,0,1,1],[1,0,1,1,0,0],[1,0,1,0,0,1],[0,0,0,1,1,1],[1,0,0,1,0,1],[1,1,1,0,0,0]]
+def rots (w : Word) := (List.range w.length).map fun k => w.drop k ++ w.take k
+def acts (w : Word) := rots w ++ rots w.reverse
+def cs (w : Word) := (rots w).eraseDups.length
+def ds (w : Word) := (acts w).eraseDups.length
+def gain (w : Word) := ds w - cs w
+def chosen : Word := [0,1,1,0,1,0]
+def stabilizer := ((acts chosen).filter (· == chosen)).length
+
+theorem witness : words.map cs = [2,6,6,6,6,6,6,6,6,6] ∧ words.map ds = [2,12,6,6,6,12,12,6,12,6] ∧ (words.map gain).max? = some 6 ∧ gain [0,1,0,1,0,1] = 0 ∧ stabilizer = 1 ∧ stabilizer * ds chosen = 2*6 := by decide
+#print axioms witness
+end Discovery

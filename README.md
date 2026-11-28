@@ -1,12 +1,12 @@
 # Grand Architect — Lean-checked mathematical findings
 
-**5353 verified theorems** across **64 subjects**. Of these, **833** have an indexed, explicit counterexample.
+**5354 verified theorems** across **64 subjects**. Of these, **833** have an indexed, explicit counterexample.
 
 [Browse counterexamples and the claims they refute](catalog/counterexamples/README.md) · [Latest page](catalog/counterexamples/page-0017.md)
 
 Each finding has a formal statement and a Lean proof. Each counterexample links to the same theorem from both its subject and the counterexample index.
 
-**5353 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/additive-number-theory/explicit-prime-decompositions-of-even-integers-0011c9799a57e7a3/Finding.pdf).
+**5354 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/information-theory/informationtheory-hamming-121b8d39a1c21db2/Finding.pdf).
 
 ## Browse by subject
 
@@ -47,7 +47,7 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | [Group theory](catalog/subjects/group-theory/README.md) · [Latest page](catalog/subjects/group-theory/page-0003.md) | 150 | 0 |
 | [Harmonic analysis](catalog/subjects/harmonic-analysis/README.md) · [Latest page](catalog/subjects/harmonic-analysis/page-0003.md) | 140 | 140 |
 | [Harmonic analysis on binary words](catalog/subjects/harmonic-analysis-on-binary-words/README.md) · [Latest page](catalog/subjects/harmonic-analysis-on-binary-words/page-0014.md) | 658 | 0 |
-| [Information theory](catalog/subjects/information-theory/README.md) | 2 | 0 |
+| [Information theory](catalog/subjects/information-theory/README.md) | 3 | 0 |
 | [Inner product spaces](catalog/subjects/inner-product-spaces/README.md) | 4 | 0 |
 | [L-functions](catalog/subjects/l-functions/README.md) | 1 | 0 |
 | [Lattice theory](catalog/subjects/lattice-theory/README.md) · [Latest page](catalog/subjects/lattice-theory/page-0003.md) | 141 | 141 |

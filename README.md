@@ -1,12 +1,12 @@
 # Grand Architect — Lean-checked mathematical findings
 
-**5449 verified theorems** across **65 subjects**. Of these, **839** have an indexed, explicit counterexample.
+**5450 verified theorems** across **65 subjects**. Of these, **839** have an indexed, explicit counterexample.
 
 [Browse counterexamples and the claims they refute](catalog/counterexamples/README.md) · [Latest page](catalog/counterexamples/page-0017.md)
 
 Each finding has a formal statement and a Lean proof. Each counterexample links to the same theorem from both its subject and the counterexample index.
 
-**5449 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/number-theory/explicit-primes-between-consecutive-squares-16cd3659a367ca76/Finding.pdf).
+**5450 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/ring-theory/ringtheory-powerseries-basic-9ba281a595c4e040/Finding.pdf).
 
 ## Browse by subject
 
@@ -69,7 +69,7 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | [Ramsey theory](catalog/subjects/ramsey-theory/README.md) · [Latest page](catalog/subjects/ramsey-theory/page-0004.md) | 177 | 0 |
 | [Recurrence relations](catalog/subjects/recurrence-relations/README.md) | 12 | 0 |
 | [Representation theory](catalog/subjects/representation-theory/README.md) | 6 | 0 |
-| [Ring theory](catalog/subjects/ring-theory/README.md) | 14 | 0 |
+| [Ring theory](catalog/subjects/ring-theory/README.md) | 15 | 0 |
 | [Set theory](catalog/subjects/set-theory/README.md) | 12 | 0 |
 | [Special functions](catalog/subjects/special-functions/README.md) | 2 | 0 |
 | [Spectral graph theory](catalog/subjects/spectral-graph-theory/README.md) · [Latest page](catalog/subjects/spectral-graph-theory/page-0003.md) | 142 | 142 |

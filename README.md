@@ -1,12 +1,12 @@
 # Grand Architect — Lean-checked mathematical findings
 
-**5483 verified theorems** across **65 subjects**. Of these, **840** have an indexed, explicit counterexample.
+**5484 verified theorems** across **65 subjects**. Of these, **840** have an indexed, explicit counterexample.
 
 [Browse counterexamples and the claims they refute](catalog/counterexamples/README.md) · [Latest page](catalog/counterexamples/page-0017.md)
 
 Each finding has a formal statement and a Lean proof. Each counterexample links to the same theorem from both its subject and the counterexample index.
 
-**5483 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/inner-product-spaces/analysis-innerproductspace-euclideandist-05719a2dc109102e/Finding.pdf).
+**5484 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/p-adic-numbers/numbertheory-padics-padicintegers-e64b7eb252bfcb50/Finding.pdf).
 
 ## Browse by subject
 
@@ -76,7 +76,7 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | [Theorems and reductions](catalog/subjects/theorems-and-reductions/README.md) · [Latest page](catalog/subjects/theorems-and-reductions/page-0002.md) | 72 | 0 |
 | [Topology](catalog/subjects/topology/README.md) | 15 | 0 |
 | [Universal algebra](catalog/subjects/universal-algebra/README.md) | 13 | 0 |
-| [p-adic numbers](catalog/subjects/p-adic-numbers/README.md) | 1 | 0 |
+| [p-adic numbers](catalog/subjects/p-adic-numbers/README.md) | 2 | 0 |
 
 ## Checking a proof
 

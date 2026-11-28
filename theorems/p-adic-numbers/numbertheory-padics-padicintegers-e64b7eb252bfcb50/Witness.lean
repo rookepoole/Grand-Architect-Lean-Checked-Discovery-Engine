@@ -1,0 +1,51 @@
+import Mathlib.NumberTheory.Padics.PadicIntegers
+
+theorem Discovery.witness : ∀ {p : Nat} [hp : Fact (Nat.Prime p)] {z : @PadicInt p hp},
+  Iff
+    (@Membership.mem.{0, 0} (@PadicInt p hp) (Set.{0} (@PadicInt p hp)) (@Set.instMembership.{0} (@PadicInt p hp))
+      (@nonunits.{0} (@PadicInt p hp)
+        (@Semiring.toMonoid.{0} (@PadicInt p hp)
+          (@CommSemiring.toSemiring.{0} (@PadicInt p hp)
+            (@CommRing.toCommSemiring.{0} (@PadicInt p hp) (@instCommRingPadicInt p hp)))))
+      z)
+    (@Dvd.dvd.{0} (@PadicInt p hp)
+      (@semigroupDvd.{0} (@PadicInt p hp)
+        (@SemigroupWithZero.toSemigroup.{0} (@PadicInt p hp)
+          (@NonUnitalSemiring.toSemigroupWithZero.{0} (@PadicInt p hp)
+            (@NonUnitalCommSemiring.toNonUnitalSemiring.{0} (@PadicInt p hp)
+              (@NonUnitalCommRing.toNonUnitalCommSemiring.{0} (@PadicInt p hp)
+                (@CommRing.toNonUnitalCommRing.{0} (@PadicInt p hp) (@instCommRingPadicInt p hp)))))))
+      (@Nat.cast.{0} (@PadicInt p hp)
+        (@AddMonoidWithOne.toNatCast.{0} (@PadicInt p hp)
+          (@AddGroupWithOne.toAddMonoidWithOne.{0} (@PadicInt p hp)
+            (@Ring.toAddGroupWithOne.{0} (@PadicInt p hp)
+              (@CommRing.toRing.{0} (@PadicInt p hp) (@instCommRingPadicInt p hp)))))
+        p)
+      z) :=
+fun {p : Nat} [hp : Fact (Nat.Prime p)] {z : @PadicInt p hp} =>
+  @Iff.trans
+    (@Membership.mem.{0, 0} (@PadicInt p hp) (Set.{0} (@PadicInt p hp)) (@Set.instMembership.{0} (@PadicInt p hp))
+      (@nonunits.{0} (@PadicInt p hp)
+        (@Semiring.toMonoid.{0} (@PadicInt p hp)
+          (@CommSemiring.toSemiring.{0} (@PadicInt p hp)
+            (@CommRing.toCommSemiring.{0} (@PadicInt p hp) (@instCommRingPadicInt p hp)))))
+      z)
+    (@LT.lt.{0} Real Real.instLT (@Norm.norm.{0} (@PadicInt p hp) (@PadicInt.instNorm p hp) z)
+      (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne)))
+    (@Dvd.dvd.{0} (@PadicInt p hp)
+      (@semigroupDvd.{0} (@PadicInt p hp)
+        (@SemigroupWithZero.toSemigroup.{0} (@PadicInt p hp)
+          (@NonUnitalSemiring.toSemigroupWithZero.{0} (@PadicInt p hp)
+            (@NonUnitalCommSemiring.toNonUnitalSemiring.{0} (@PadicInt p hp)
+              (@NonUnitalCommRing.toNonUnitalCommSemiring.{0} (@PadicInt p hp)
+                (@CommRing.toNonUnitalCommRing.{0} (@PadicInt p hp) (@instCommRingPadicInt p hp)))))))
+      (@Nat.cast.{0} (@PadicInt p hp)
+        (@AddMonoidWithOne.toNatCast.{0} (@PadicInt p hp)
+          (@AddGroupWithOne.toAddMonoidWithOne.{0} (@PadicInt p hp)
+            (@Ring.toAddGroupWithOne.{0} (@PadicInt p hp)
+              (@CommRing.toRing.{0} (@PadicInt p hp) (@instCommRingPadicInt p hp)))))
+        p)
+      z)
+    (@PadicInt.mem_nonunits p hp z) (@PadicInt.norm_lt_one_iff_dvd p hp z)
+
+#print axioms Discovery.witness

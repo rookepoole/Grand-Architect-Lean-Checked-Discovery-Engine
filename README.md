@@ -1,12 +1,12 @@
 # Grand Architect — Lean-checked mathematical findings
 
-**5280 verified theorems** across **63 subjects**. Of these, **828** have an indexed, explicit counterexample.
+**5281 verified theorems** across **63 subjects**. Of these, **828** have an indexed, explicit counterexample.
 
 [Browse counterexamples and the claims they refute](catalog/counterexamples/README.md) · [Latest page](catalog/counterexamples/page-0017.md)
 
 Each finding has a formal statement and a Lean proof. Each counterexample links to the same theorem from both its subject and the counterexample index.
 
-**5280 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/topology/topology-compactness-compact-a47213a595b6fd28/Finding.pdf).
+**5281 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/harmonic-analysis-on-binary-words/pairwise-hamming-distances-of-labelled-binary-words-0b24ca8f40fc38e3/Finding.pdf).
 
 ## Browse by subject
 
@@ -46,7 +46,7 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | [Geometry](catalog/subjects/geometry/README.md) | 3 | 0 |
 | [Group theory](catalog/subjects/group-theory/README.md) · [Latest page](catalog/subjects/group-theory/page-0003.md) | 149 | 0 |
 | [Harmonic analysis](catalog/subjects/harmonic-analysis/README.md) · [Latest page](catalog/subjects/harmonic-analysis/page-0003.md) | 139 | 139 |
-| [Harmonic analysis on binary words](catalog/subjects/harmonic-analysis-on-binary-words/README.md) · [Latest page](catalog/subjects/harmonic-analysis-on-binary-words/page-0014.md) | 652 | 0 |
+| [Harmonic analysis on binary words](catalog/subjects/harmonic-analysis-on-binary-words/README.md) · [Latest page](catalog/subjects/harmonic-analysis-on-binary-words/page-0014.md) | 653 | 0 |
 | [Information theory](catalog/subjects/information-theory/README.md) | 2 | 0 |
 | [Inner product spaces](catalog/subjects/inner-product-spaces/README.md) | 4 | 0 |
 | [L-functions](catalog/subjects/l-functions/README.md) | 1 | 0 |

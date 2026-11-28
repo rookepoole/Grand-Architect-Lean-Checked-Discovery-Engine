@@ -1,12 +1,12 @@
 # Grand Architect — Lean-checked mathematical findings
 
-**5240 verified theorems** across **63 subjects**. Of these, **824** have an indexed, explicit counterexample.
+**5241 verified theorems** across **63 subjects**. Of these, **824** have an indexed, explicit counterexample.
 
 [Browse counterexamples and the claims they refute](catalog/counterexamples/README.md) · [Latest page](catalog/counterexamples/page-0017.md)
 
 Each finding has a formal statement and a Lean proof. Each counterexample links to the same theorem from both its subject and the counterexample index.
 
-**5240 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/number-theory/numbertheory-primecounting-9cb75d8921f3b752/Finding.pdf).
+**5241 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/number-theory/explicit-primes-between-consecutive-squares-5f94fd6df6d69f82/Finding.pdf).
 
 ## Browse by subject
 
@@ -61,7 +61,7 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | [Metric topology](catalog/subjects/metric-topology/README.md) | 1 | 0 |
 | [Model theory](catalog/subjects/model-theory/README.md) | 11 | 0 |
 | [Nonassociative algebra](catalog/subjects/nonassociative-algebra/README.md) | 1 | 0 |
-| [Number theory](catalog/subjects/number-theory/README.md) · [Latest page](catalog/subjects/number-theory/page-0004.md) | 157 | 0 |
+| [Number theory](catalog/subjects/number-theory/README.md) · [Latest page](catalog/subjects/number-theory/page-0004.md) | 158 | 0 |
 | [Numerical analysis](catalog/subjects/numerical-analysis/README.md) · [Latest page](catalog/subjects/numerical-analysis/page-0002.md) | 89 | 0 |
 | [Order theory](catalog/subjects/order-theory/README.md) | 28 | 0 |
 | [Probability](catalog/subjects/probability/README.md) · [Latest page](catalog/subjects/probability/page-0005.md) | 216 | 0 |

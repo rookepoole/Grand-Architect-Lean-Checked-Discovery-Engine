@@ -2,7 +2,7 @@
 
 [Archive](../../../README.md)
 
-Page 1 · entries 1–40
+Page 1 · entries 1–41
 
 - [Expansion for the explicit midpoint rule · λ = 11, first expanding grid step h = 2/10](../../../theorems/numerical-analysis/expansion-for-the-explicit-midpoint-rule-a61d138f0acd663e/README.md) · [Lean proof](../../../theorems/numerical-analysis/expansion-for-the-explicit-midpoint-rule-a61d138f0acd663e/Witness.lean) · [PDF](../../../theorems/numerical-analysis/expansion-for-the-explicit-midpoint-rule-a61d138f0acd663e/Finding.pdf)
 - [Expansion for the explicit midpoint rule · λ = 11, first expanding grid step h = 3/11](../../../theorems/numerical-analysis/expansion-for-the-explicit-midpoint-rule-06d6bdf956f62bb5/README.md) · [Lean proof](../../../theorems/numerical-analysis/expansion-for-the-explicit-midpoint-rule-06d6bdf956f62bb5/Witness.lean) · [PDF](../../../theorems/numerical-analysis/expansion-for-the-explicit-midpoint-rule-06d6bdf956f62bb5/Finding.pdf)
@@ -44,3 +44,4 @@ Page 1 · entries 1–40
 - [Expansion for the explicit midpoint rule · λ = 4, first expanding grid step h = 8/14](../../../theorems/numerical-analysis/expansion-for-the-explicit-midpoint-rule-66e03a898dbbe2df/README.md) · [Lean proof](../../../theorems/numerical-analysis/expansion-for-the-explicit-midpoint-rule-66e03a898dbbe2df/Witness.lean) · [PDF](../../../theorems/numerical-analysis/expansion-for-the-explicit-midpoint-rule-66e03a898dbbe2df/Finding.pdf)
 - [Expansion for the explicit midpoint rule · λ = 6, first expanding grid step h = 8/23](../../../theorems/numerical-analysis/expansion-for-the-explicit-midpoint-rule-fa08185a83f0ef52/README.md) · [Lean proof](../../../theorems/numerical-analysis/expansion-for-the-explicit-midpoint-rule-fa08185a83f0ef52/Witness.lean) · [PDF](../../../theorems/numerical-analysis/expansion-for-the-explicit-midpoint-rule-fa08185a83f0ef52/Finding.pdf)
 - [Expansion for the explicit midpoint rule · λ = 2, first expanding grid step h = 12/11](../../../theorems/numerical-analysis/expansion-for-the-explicit-midpoint-rule-ad96bc4f785453ce/README.md) · [Lean proof](../../../theorems/numerical-analysis/expansion-for-the-explicit-midpoint-rule-ad96bc4f785453ce/Witness.lean) · [PDF](../../../theorems/numerical-analysis/expansion-for-the-explicit-midpoint-rule-ad96bc4f785453ce/Finding.pdf)
+- [Expansion for the explicit midpoint rule · λ = 8, first expanding grid step h = 4/15](../../../theorems/numerical-analysis/expansion-for-the-explicit-midpoint-rule-4c1aeda048e4fb18/README.md) · [Lean proof](../../../theorems/numerical-analysis/expansion-for-the-explicit-midpoint-rule-4c1aeda048e4fb18/Witness.lean) · [PDF](../../../theorems/numerical-analysis/expansion-for-the-explicit-midpoint-rule-4c1aeda048e4fb18/Finding.pdf)

@@ -1,12 +1,12 @@
 # Grand Architect — Lean-checked mathematical findings
 
-**5100 verified theorems** across **60 subjects**. Of these, **820** have an indexed, explicit counterexample.
+**5103 verified theorems** across **60 subjects**. Of these, **820** have an indexed, explicit counterexample.
 
 [Browse counterexamples and the claims they refute](catalog/counterexamples/README.md) · [Latest page](catalog/counterexamples/page-0017.md)
 
 Each finding has a formal statement and a Lean proof. Each counterexample links to the same theorem from both its subject and the counterexample index.
 
-**5100 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/linear-algebra/linearalgebra-freeproduct-basic-800ab5ad67459b9b/Finding.pdf).
+**5103 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/theorems-and-reductions/intermediate-lemma-oma-s-oeis-a103528-main-definitional-equa-1685dd43934ea2b7/Finding.pdf).
 
 ## Browse by subject
 
@@ -69,7 +69,7 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | [Set theory](catalog/subjects/set-theory/README.md) | 11 | 0 |
 | [Special functions](catalog/subjects/special-functions/README.md) | 1 | 0 |
 | [Spectral graph theory](catalog/subjects/spectral-graph-theory/README.md) · [Latest page](catalog/subjects/spectral-graph-theory/page-0003.md) | 138 | 138 |
-| [Theorems and reductions](catalog/subjects/theorems-and-reductions/README.md) | 3 | 0 |
+| [Theorems and reductions](catalog/subjects/theorems-and-reductions/README.md) | 6 | 0 |
 | [Topology](catalog/subjects/topology/README.md) | 6 | 0 |
 | [Universal algebra](catalog/subjects/universal-algebra/README.md) | 13 | 0 |
 

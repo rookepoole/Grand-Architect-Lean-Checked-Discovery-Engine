@@ -1,12 +1,12 @@
 # Grand Architect — Lean-checked mathematical findings
 
-**2279 verified theorems** across **56 subjects**. Of these, **361** have an indexed, explicit counterexample.
+**2286 verified theorems** across **56 subjects**. Of these, **363** have an indexed, explicit counterexample.
 
 [Browse counterexamples and the claims they refute](catalog/counterexamples/README.md) · [Latest page](catalog/counterexamples/page-0008.md)
 
 Each finding has a formal statement and a Lean proof. Each counterexample links to the same theorem from both its subject and the counterexample index.
 
-**2279 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/linear-algebra/binary-ranks-of-two-incidence-matrices-5b6d3706da30aad4/Finding.pdf).
+**2286 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/linear-algebra/binary-ranks-of-two-incidence-matrices-97b22b3f107bdb95/Finding.pdf).
 
 ## Browse by subject
 
@@ -16,7 +16,7 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | [Algebra](catalog/subjects/algebra/README.md) | 5 | 0 |
 | [Algebraic geometry](catalog/subjects/algebraic-geometry/README.md) | 2 | 0 |
 | [Algebraic graph theory](catalog/subjects/algebraic-graph-theory/README.md) · [Latest page](catalog/subjects/algebraic-graph-theory/page-0004.md) | 178 | 0 |
-| [Algebraic topology](catalog/subjects/algebraic-topology/README.md) · [Latest page](catalog/subjects/algebraic-topology/page-0002.md) | 61 | 60 |
+| [Algebraic topology](catalog/subjects/algebraic-topology/README.md) · [Latest page](catalog/subjects/algebraic-topology/page-0002.md) | 62 | 61 |
 | [Analysis](catalog/subjects/analysis/README.md) | 1 | 0 |
 | [Analysis on manifolds](catalog/subjects/analysis-on-manifolds/README.md) | 2 | 0 |
 | [Category theory](catalog/subjects/category-theory/README.md) | 3 | 0 |
@@ -40,14 +40,14 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | [Fourier analysis](catalog/subjects/fourier-analysis/README.md) | 1 | 0 |
 | [Game theory](catalog/subjects/game-theory/README.md) · [Latest page](catalog/subjects/game-theory/page-0002.md) | 60 | 0 |
 | [Geometry](catalog/subjects/geometry/README.md) | 2 | 0 |
-| [Group theory](catalog/subjects/group-theory/README.md) · [Latest page](catalog/subjects/group-theory/page-0002.md) | 66 | 0 |
+| [Group theory](catalog/subjects/group-theory/README.md) · [Latest page](catalog/subjects/group-theory/page-0002.md) | 67 | 0 |
 | [Harmonic analysis](catalog/subjects/harmonic-analysis/README.md) · [Latest page](catalog/subjects/harmonic-analysis/page-0002.md) | 61 | 61 |
-| [Harmonic analysis on binary words](catalog/subjects/harmonic-analysis-on-binary-words/README.md) · [Latest page](catalog/subjects/harmonic-analysis-on-binary-words/page-0006.md) | 254 | 0 |
+| [Harmonic analysis on binary words](catalog/subjects/harmonic-analysis-on-binary-words/README.md) · [Latest page](catalog/subjects/harmonic-analysis-on-binary-words/page-0006.md) | 257 | 0 |
 | [Information theory](catalog/subjects/information-theory/README.md) | 2 | 0 |
 | [Inner product spaces](catalog/subjects/inner-product-spaces/README.md) | 1 | 0 |
 | [L-functions](catalog/subjects/l-functions/README.md) | 1 | 0 |
 | [Lattice theory](catalog/subjects/lattice-theory/README.md) · [Latest page](catalog/subjects/lattice-theory/page-0002.md) | 61 | 61 |
-| [Linear algebra](catalog/subjects/linear-algebra/README.md) · [Latest page](catalog/subjects/linear-algebra/page-0003.md) | 124 | 0 |
+| [Linear algebra](catalog/subjects/linear-algebra/README.md) · [Latest page](catalog/subjects/linear-algebra/page-0003.md) | 125 | 0 |
 | [Locally convex spaces](catalog/subjects/locally-convex-spaces/README.md) | 1 | 0 |
 | [Logic](catalog/subjects/logic/README.md) | 4 | 0 |
 | [Mathematical structures](catalog/subjects/mathematical-structures/README.md) | 10 | 0 |
@@ -65,7 +65,7 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | [Representation theory](catalog/subjects/representation-theory/README.md) | 2 | 0 |
 | [Ring theory](catalog/subjects/ring-theory/README.md) | 7 | 0 |
 | [Set theory](catalog/subjects/set-theory/README.md) | 5 | 0 |
-| [Spectral graph theory](catalog/subjects/spectral-graph-theory/README.md) · [Latest page](catalog/subjects/spectral-graph-theory/page-0002.md) | 60 | 60 |
+| [Spectral graph theory](catalog/subjects/spectral-graph-theory/README.md) · [Latest page](catalog/subjects/spectral-graph-theory/page-0002.md) | 61 | 61 |
 | [Topology](catalog/subjects/topology/README.md) | 3 | 0 |
 | [Universal algebra](catalog/subjects/universal-algebra/README.md) | 13 | 0 |
 

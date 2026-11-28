@@ -1,12 +1,12 @@
 # Grand Architect — Lean-checked mathematical findings
 
-**5508 verified theorems** across **65 subjects**. Of these, **841** have an indexed, explicit counterexample.
+**5509 verified theorems** across **66 subjects**. Of these, **841** have an indexed, explicit counterexample.
 
 [Browse counterexamples and the claims they refute](catalog/counterexamples/README.md) · [Latest page](catalog/counterexamples/page-0017.md)
 
 Each finding has a formal statement and a Lean proof. Each counterexample links to the same theorem from both its subject and the counterexample index.
 
-**5508 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/discrete-tomography/distinguishing-binary-grids-by-a-line-sum-97e2902723d81b8c/Finding.pdf).
+**5509 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/probability-kernels/probability-kernel-ionescutulcea-partialtraj-ccb951c243c9c7a6/Finding.pdf).
 
 ## Browse by subject
 
@@ -66,6 +66,7 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | [Numerical analysis](catalog/subjects/numerical-analysis/README.md) · [Latest page](catalog/subjects/numerical-analysis/page-0002.md) | 89 | 0 |
 | [Order theory](catalog/subjects/order-theory/README.md) | 30 | 0 |
 | [Probability](catalog/subjects/probability/README.md) · [Latest page](catalog/subjects/probability/page-0005.md) | 223 | 0 |
+| [Probability kernels](catalog/subjects/probability-kernels/README.md) | 1 | 0 |
 | [Ramsey theory](catalog/subjects/ramsey-theory/README.md) · [Latest page](catalog/subjects/ramsey-theory/page-0004.md) | 181 | 0 |
 | [Recurrence relations](catalog/subjects/recurrence-relations/README.md) | 12 | 0 |
 | [Representation theory](catalog/subjects/representation-theory/README.md) | 6 | 0 |

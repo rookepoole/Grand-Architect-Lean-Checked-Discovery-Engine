@@ -2,7 +2,7 @@
 
 [Archive](../../../README.md)
 
-Page 1 · entries 1–12
+Page 1 · entries 1–13
 
 - [Analysis.Asymptotics.Basic](../../../theorems/analysis/analysis-asymptotics-basic-a0271bc73ea995cc/README.md) · [Lean proof](../../../theorems/analysis/analysis-asymptotics-basic-a0271bc73ea995cc/Witness.lean) · [PDF](../../../theorems/analysis/analysis-asymptotics-basic-a0271bc73ea995cc/Finding.pdf)
 - [Analysis.RCLike.Basic](../../../theorems/analysis/analysis-rclike-basic-5c1230ff92adc385/README.md) · [Lean proof](../../../theorems/analysis/analysis-rclike-basic-5c1230ff92adc385/Witness.lean) · [PDF](../../../theorems/analysis/analysis-rclike-basic-5c1230ff92adc385/Finding.pdf)
@@ -16,3 +16,4 @@ Page 1 · entries 1–12
 - [Analysis.Real.Pi.Wallis](../../../theorems/analysis/analysis-real-pi-wallis-76dae9578ec4ce35/README.md) · [Lean proof](../../../theorems/analysis/analysis-real-pi-wallis-76dae9578ec4ce35/Witness.lean) · [PDF](../../../theorems/analysis/analysis-real-pi-wallis-76dae9578ec4ce35/Finding.pdf)
 - [Analysis.BoxIntegral.Partition.Basic](../../../theorems/analysis/analysis-boxintegral-partition-basic-fc350963003ecf5b/README.md) · [Lean proof](../../../theorems/analysis/analysis-boxintegral-partition-basic-fc350963003ecf5b/Witness.lean) · [PDF](../../../theorems/analysis/analysis-boxintegral-partition-basic-fc350963003ecf5b/Finding.pdf)
 - [Analysis.Calculus.TangentCone.Basic](../../../theorems/analysis/analysis-calculus-tangentcone-basic-27c5255584380d9c/README.md) · [Lean proof](../../../theorems/analysis/analysis-calculus-tangentcone-basic-27c5255584380d9c/Witness.lean) · [PDF](../../../theorems/analysis/analysis-calculus-tangentcone-basic-27c5255584380d9c/Finding.pdf)
+- [Analysis.Normed.Operator.BoundedLinearMaps](../../../theorems/analysis/analysis-normed-operator-boundedlinearmaps-98d0267a49521691/README.md) · [Lean proof](../../../theorems/analysis/analysis-normed-operator-boundedlinearmaps-98d0267a49521691/Witness.lean) · [PDF](../../../theorems/analysis/analysis-normed-operator-boundedlinearmaps-98d0267a49521691/Finding.pdf)

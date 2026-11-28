@@ -2,7 +2,7 @@
 
 [Archive](../../../README.md)
 
-Page 1 · entries 1–43
+Page 1 · entries 1–44
 
 - [Dihedral orbits of binary words · 6 sites, orbit sizes 6 and 12](../../../theorems/group-theory/dihedral-orbits-of-binary-words-2f47fddd67c2d0e1/README.md) · [Lean proof](../../../theorems/group-theory/dihedral-orbits-of-binary-words-2f47fddd67c2d0e1/Witness.lean) · [PDF](../../../theorems/group-theory/dihedral-orbits-of-binary-words-2f47fddd67c2d0e1/Finding.pdf)
 - [Dihedral orbits of binary words · 6 sites, orbit sizes 6 and 12](../../../theorems/group-theory/dihedral-orbits-of-binary-words-46848bc0cffdfe18/README.md) · [Lean proof](../../../theorems/group-theory/dihedral-orbits-of-binary-words-46848bc0cffdfe18/Witness.lean) · [PDF](../../../theorems/group-theory/dihedral-orbits-of-binary-words-46848bc0cffdfe18/Finding.pdf)
@@ -47,3 +47,4 @@ Page 1 · entries 1–43
 - [Dihedral orbits of binary words · 7 sites, orbit sizes 7 and 14](../../../theorems/group-theory/dihedral-orbits-of-binary-words-fa2c8602dd111d10/README.md) · [Lean proof](../../../theorems/group-theory/dihedral-orbits-of-binary-words-fa2c8602dd111d10/Witness.lean) · [PDF](../../../theorems/group-theory/dihedral-orbits-of-binary-words-fa2c8602dd111d10/Finding.pdf)
 - [Dihedral orbits of binary words · 7 sites, orbit sizes 7 and 14](../../../theorems/group-theory/dihedral-orbits-of-binary-words-97e4c8247ac73caf/README.md) · [Lean proof](../../../theorems/group-theory/dihedral-orbits-of-binary-words-97e4c8247ac73caf/Witness.lean) · [PDF](../../../theorems/group-theory/dihedral-orbits-of-binary-words-97e4c8247ac73caf/Finding.pdf)
 - [GroupTheory.MonoidLocalization.Basic](../../../theorems/group-theory/grouptheory-monoidlocalization-basic-89c80ba2e824024f/README.md) · [Lean proof](../../../theorems/group-theory/grouptheory-monoidlocalization-basic-89c80ba2e824024f/Witness.lean) · [PDF](../../../theorems/group-theory/grouptheory-monoidlocalization-basic-89c80ba2e824024f/Finding.pdf)
+- [GroupTheory.MonoidLocalization.Basic](../../../theorems/group-theory/grouptheory-monoidlocalization-basic-2a1ded02b2c9ffee/README.md) · [Lean proof](../../../theorems/group-theory/grouptheory-monoidlocalization-basic-2a1ded02b2c9ffee/Witness.lean) · [PDF](../../../theorems/group-theory/grouptheory-monoidlocalization-basic-2a1ded02b2c9ffee/Finding.pdf)

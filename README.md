@@ -1,12 +1,12 @@
 # Grand Architect — Lean-checked mathematical findings
 
-**5486 verified theorems** across **65 subjects**. Of these, **840** have an indexed, explicit counterexample.
+**5488 verified theorems** across **65 subjects**. Of these, **840** have an indexed, explicit counterexample.
 
 [Browse counterexamples and the claims they refute](catalog/counterexamples/README.md) · [Latest page](catalog/counterexamples/page-0017.md)
 
 Each finding has a formal statement and a Lean proof. Each counterexample links to the same theorem from both its subject and the counterexample index.
 
-**5486 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/algebraic-graph-theory/rooted-closed-walks-in-two-incidence-graphs-4c1695d0b6861185/Finding.pdf).
+**5488 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/topology/topology-sets-compactopencovered-c87e2300484044ea/Finding.pdf).
 
 ## Browse by subject
 
@@ -66,7 +66,7 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | [Numerical analysis](catalog/subjects/numerical-analysis/README.md) · [Latest page](catalog/subjects/numerical-analysis/page-0002.md) | 89 | 0 |
 | [Order theory](catalog/subjects/order-theory/README.md) | 30 | 0 |
 | [Probability](catalog/subjects/probability/README.md) · [Latest page](catalog/subjects/probability/page-0005.md) | 223 | 0 |
-| [Ramsey theory](catalog/subjects/ramsey-theory/README.md) · [Latest page](catalog/subjects/ramsey-theory/page-0004.md) | 178 | 0 |
+| [Ramsey theory](catalog/subjects/ramsey-theory/README.md) · [Latest page](catalog/subjects/ramsey-theory/page-0004.md) | 179 | 0 |
 | [Recurrence relations](catalog/subjects/recurrence-relations/README.md) | 12 | 0 |
 | [Representation theory](catalog/subjects/representation-theory/README.md) | 6 | 0 |
 | [Ring theory](catalog/subjects/ring-theory/README.md) | 17 | 0 |
@@ -74,7 +74,7 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | [Special functions](catalog/subjects/special-functions/README.md) | 2 | 0 |
 | [Spectral graph theory](catalog/subjects/spectral-graph-theory/README.md) · [Latest page](catalog/subjects/spectral-graph-theory/page-0003.md) | 142 | 142 |
 | [Theorems and reductions](catalog/subjects/theorems-and-reductions/README.md) · [Latest page](catalog/subjects/theorems-and-reductions/page-0002.md) | 72 | 0 |
-| [Topology](catalog/subjects/topology/README.md) | 15 | 0 |
+| [Topology](catalog/subjects/topology/README.md) | 16 | 0 |
 | [Universal algebra](catalog/subjects/universal-algebra/README.md) | 13 | 0 |
 | [p-adic numbers](catalog/subjects/p-adic-numbers/README.md) | 2 | 0 |
 

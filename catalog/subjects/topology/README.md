@@ -2,7 +2,7 @@
 
 [Archive](../../../README.md)
 
-Page 1 · entries 1–15
+Page 1 · entries 1–16
 
 - [Topology.Maps.Basic](../../../theorems/topology/topology-maps-basic-09ddb9f2e51fd8a9/README.md) · [Lean proof](../../../theorems/topology/topology-maps-basic-09ddb9f2e51fd8a9/Witness.lean) · [PDF](../../../theorems/topology/topology-maps-basic-09ddb9f2e51fd8a9/Finding.pdf)
 - [Topology.Connected.Basic](../../../theorems/topology/topology-connected-basic-99d4f9dc9c81e17b/README.md) · [Lean proof](../../../theorems/topology/topology-connected-basic-99d4f9dc9c81e17b/Witness.lean) · [PDF](../../../theorems/topology/topology-connected-basic-99d4f9dc9c81e17b/Finding.pdf)
@@ -19,3 +19,4 @@ Page 1 · entries 1–15
 - [Topology.SeparatedMap](../../../theorems/topology/topology-separatedmap-f69be2ebceb222b0/README.md) · [Lean proof](../../../theorems/topology/topology-separatedmap-f69be2ebceb222b0/Witness.lean) · [PDF](../../../theorems/topology/topology-separatedmap-f69be2ebceb222b0/Finding.pdf)
 - [Topology.EMetricSpace.BoundedVariation](../../../theorems/topology/topology-emetricspace-boundedvariation-912787c3f776de71/README.md) · [Lean proof](../../../theorems/topology/topology-emetricspace-boundedvariation-912787c3f776de71/Witness.lean) · [PDF](../../../theorems/topology/topology-emetricspace-boundedvariation-912787c3f776de71/Finding.pdf)
 - [Topology.Algebra.Group.Neighborhood](../../../theorems/topology/topology-algebra-group-neighborhood-c9f942be058b154b/README.md) · [Lean proof](../../../theorems/topology/topology-algebra-group-neighborhood-c9f942be058b154b/Witness.lean) · [PDF](../../../theorems/topology/topology-algebra-group-neighborhood-c9f942be058b154b/Finding.pdf)
+- [Topology.Sets.CompactOpenCovered](../../../theorems/topology/topology-sets-compactopencovered-c87e2300484044ea/README.md) · [Lean proof](../../../theorems/topology/topology-sets-compactopencovered-c87e2300484044ea/Witness.lean) · [PDF](../../../theorems/topology/topology-sets-compactopencovered-c87e2300484044ea/Finding.pdf)

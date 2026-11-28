@@ -1,12 +1,12 @@
 # Grand Architect — Lean-checked mathematical findings
 
-**1716 verified theorems** across **52 subjects**. Of these, **274** have an indexed, explicit counterexample.
+**1721 verified theorems** across **52 subjects**. Of these, **275** have an indexed, explicit counterexample.
 
 [Browse counterexamples and the claims they refute](catalog/counterexamples/README.md) · [Latest page](catalog/counterexamples/page-0006.md)
 
 Each finding has a formal statement and a Lean proof. Each counterexample links to the same theorem from both its subject and the counterexample index.
 
-**1716 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/algebraic-graph-theory/rooted-closed-walks-in-two-incidence-graphs-00959cc1c1109666/Finding.pdf).
+**1721 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/algebraic-graph-theory/rooted-closed-walks-in-two-incidence-graphs-6e5d2194eb90c871/Finding.pdf).
 
 ## Browse by subject
 
@@ -15,12 +15,12 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | [Additive number theory](catalog/subjects/additive-number-theory/README.md) | 12 | 0 |
 | [Algebra](catalog/subjects/algebra/README.md) | 1 | 0 |
 | [Algebraic geometry](catalog/subjects/algebraic-geometry/README.md) | 2 | 0 |
-| [Algebraic graph theory](catalog/subjects/algebraic-graph-theory/README.md) · [Latest page](catalog/subjects/algebraic-graph-theory/page-0003.md) | 135 | 0 |
+| [Algebraic graph theory](catalog/subjects/algebraic-graph-theory/README.md) · [Latest page](catalog/subjects/algebraic-graph-theory/page-0003.md) | 136 | 0 |
 | [Algebraic topology](catalog/subjects/algebraic-topology/README.md) | 47 | 46 |
 | [Analysis](catalog/subjects/analysis/README.md) | 1 | 0 |
 | [Analysis on manifolds](catalog/subjects/analysis-on-manifolds/README.md) | 1 | 0 |
 | [Category theory](catalog/subjects/category-theory/README.md) | 3 | 0 |
-| [Coding theory and inverse problems](catalog/subjects/coding-theory-and-inverse-problems/README.md) · [Latest page](catalog/subjects/coding-theory-and-inverse-problems/page-0002.md) | 65 | 0 |
+| [Coding theory and inverse problems](catalog/subjects/coding-theory-and-inverse-problems/README.md) · [Latest page](catalog/subjects/coding-theory-and-inverse-problems/page-0002.md) | 67 | 0 |
 | [Combinatorial design theory](catalog/subjects/combinatorial-design-theory/README.md) | 19 | 0 |
 | [Combinatorics](catalog/subjects/combinatorics/README.md) | 5 | 0 |
 | [Complex analysis](catalog/subjects/complex-analysis/README.md) | 1 | 0 |
@@ -33,14 +33,14 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | [Discrete dynamics and probability](catalog/subjects/discrete-dynamics-and-probability/README.md) | 34 | 0 |
 | [Discrete geometry](catalog/subjects/discrete-geometry/README.md) · [Latest page](catalog/subjects/discrete-geometry/page-0002.md) | 88 | 0 |
 | [Discrete metric geometry](catalog/subjects/discrete-metric-geometry/README.md) · [Latest page](catalog/subjects/discrete-metric-geometry/page-0005.md) | 224 | 0 |
-| [Discrete optimization](catalog/subjects/discrete-optimization/README.md) | 45 | 45 |
+| [Discrete optimization](catalog/subjects/discrete-optimization/README.md) | 46 | 46 |
 | [Discrete tomography](catalog/subjects/discrete-tomography/README.md) | 45 | 45 |
 | [Dynamics](catalog/subjects/dynamics/README.md) | 2 | 0 |
 | [Field theory](catalog/subjects/field-theory/README.md) | 2 | 0 |
 | [Fourier analysis](catalog/subjects/fourier-analysis/README.md) | 1 | 0 |
 | [Game theory](catalog/subjects/game-theory/README.md) | 45 | 0 |
 | [Geometry](catalog/subjects/geometry/README.md) | 2 | 0 |
-| [Group theory](catalog/subjects/group-theory/README.md) | 49 | 0 |
+| [Group theory](catalog/subjects/group-theory/README.md) | 50 | 0 |
 | [Harmonic analysis](catalog/subjects/harmonic-analysis/README.md) | 46 | 46 |
 | [Harmonic analysis on binary words](catalog/subjects/harmonic-analysis-on-binary-words/README.md) · [Latest page](catalog/subjects/harmonic-analysis-on-binary-words/page-0004.md) | 184 | 0 |
 | [Information theory](catalog/subjects/information-theory/README.md) | 2 | 0 |

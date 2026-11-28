@@ -2,7 +2,7 @@
 
 [Archive](../../../README.md)
 
-Page 1 · entries 1–18
+Page 1 · entries 1–19
 
 - [Analysis.Asymptotics.Basic](../../../theorems/analysis/analysis-asymptotics-basic-a0271bc73ea995cc/README.md) · [Lean proof](../../../theorems/analysis/analysis-asymptotics-basic-a0271bc73ea995cc/Witness.lean) · [PDF](../../../theorems/analysis/analysis-asymptotics-basic-a0271bc73ea995cc/Finding.pdf)
 - [Analysis.RCLike.Basic](../../../theorems/analysis/analysis-rclike-basic-5c1230ff92adc385/README.md) · [Lean proof](../../../theorems/analysis/analysis-rclike-basic-5c1230ff92adc385/Witness.lean) · [PDF](../../../theorems/analysis/analysis-rclike-basic-5c1230ff92adc385/Finding.pdf)
@@ -22,3 +22,4 @@ Page 1 · entries 1–18
 - [Analysis.Normed.Ring.Basic](../../../theorems/analysis/analysis-normed-ring-basic-b7ec6181a3e37bde/README.md) · [Lean proof](../../../theorems/analysis/analysis-normed-ring-basic-b7ec6181a3e37bde/Witness.lean) · [PDF](../../../theorems/analysis/analysis-normed-ring-basic-b7ec6181a3e37bde/Finding.pdf)
 - [Analysis.Real.Hyperreal](../../../theorems/analysis/analysis-real-hyperreal-108cd3591460e4f0/README.md) · [Lean proof](../../../theorems/analysis/analysis-real-hyperreal-108cd3591460e4f0/Witness.lean) · [PDF](../../../theorems/analysis/analysis-real-hyperreal-108cd3591460e4f0/Finding.pdf)
 - [Analysis.Normed.Affine.AddTorsor](../../../theorems/analysis/analysis-normed-affine-addtorsor-19702374b5cbe6d0/README.md) · [Lean proof](../../../theorems/analysis/analysis-normed-affine-addtorsor-19702374b5cbe6d0/Witness.lean) · [PDF](../../../theorems/analysis/analysis-normed-affine-addtorsor-19702374b5cbe6d0/Finding.pdf)
+- [Analysis.Real.OfDigits](../../../theorems/analysis/analysis-real-ofdigits-92a98719943f937e/README.md) · [Lean proof](../../../theorems/analysis/analysis-real-ofdigits-92a98719943f937e/Witness.lean) · [PDF](../../../theorems/analysis/analysis-real-ofdigits-92a98719943f937e/Finding.pdf)

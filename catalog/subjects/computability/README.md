@@ -2,7 +2,7 @@
 
 [Archive](../../../README.md)
 
-Page 1 · entries 1–13
+Page 1 · entries 1–14
 
 - [Computability.Ackermann](../../../theorems/computability/computability-ackermann-2f0cc44c38d93e51/README.md) · [Lean proof](../../../theorems/computability/computability-ackermann-2f0cc44c38d93e51/Witness.lean) · [PDF](../../../theorems/computability/computability-ackermann-2f0cc44c38d93e51/Finding.pdf)
 - [Computability.DFA](../../../theorems/computability/computability-dfa-ed3e0b8fff2c1c8c/README.md) · [Lean proof](../../../theorems/computability/computability-dfa-ed3e0b8fff2c1c8c/Witness.lean) · [PDF](../../../theorems/computability/computability-dfa-ed3e0b8fff2c1c8c/Finding.pdf)
@@ -17,3 +17,4 @@ Page 1 · entries 1–13
 - [Computability.Language](../../../theorems/computability/computability-language-b2a0b349b5437823/README.md) · [Lean proof](../../../theorems/computability/computability-language-b2a0b349b5437823/Witness.lean) · [PDF](../../../theorems/computability/computability-language-b2a0b349b5437823/Finding.pdf)
 - [Computability.NFA](../../../theorems/computability/computability-nfa-099e9ec623ac9886/README.md) · [Lean proof](../../../theorems/computability/computability-nfa-099e9ec623ac9886/Witness.lean) · [PDF](../../../theorems/computability/computability-nfa-099e9ec623ac9886/Finding.pdf)
 - [Computability.Partrec](../../../theorems/computability/computability-partrec-dae8207551f9dd4d/README.md) · [Lean proof](../../../theorems/computability/computability-partrec-dae8207551f9dd4d/Witness.lean) · [PDF](../../../theorems/computability/computability-partrec-dae8207551f9dd4d/Finding.pdf)
+- [Computability.PartrecCode](../../../theorems/computability/computability-partreccode-768c98629b8b6145/README.md) · [Lean proof](../../../theorems/computability/computability-partreccode-768c98629b8b6145/Witness.lean) · [PDF](../../../theorems/computability/computability-partreccode-768c98629b8b6145/Finding.pdf)

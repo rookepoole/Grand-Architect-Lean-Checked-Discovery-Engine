@@ -1,12 +1,12 @@
 # Grand Architect — Lean-checked mathematical findings
 
-**5096 verified theorems** across **60 subjects**. Of these, **820** have an indexed, explicit counterexample.
+**5097 verified theorems** across **60 subjects**. Of these, **820** have an indexed, explicit counterexample.
 
 [Browse counterexamples and the claims they refute](catalog/counterexamples/README.md) · [Latest page](catalog/counterexamples/page-0017.md)
 
 Each finding has a formal statement and a Lean proof. Each counterexample links to the same theorem from both its subject and the counterexample index.
 
-**5096 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/theorems-and-reductions/intermediate-lemma-induction-by-halving-collatzconjecture-co-440603598920e0b7/Finding.pdf).
+**5097 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/group-theory/grouptheory-specificgroups-alternating-560f3e00126b1b5d/Finding.pdf).
 
 ## Browse by subject
 
@@ -42,7 +42,7 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | [Functional programming](catalog/subjects/functional-programming/README.md) | 1 | 0 |
 | [Game theory](catalog/subjects/game-theory/README.md) · [Latest page](catalog/subjects/game-theory/page-0003.md) | 138 | 0 |
 | [Geometry](catalog/subjects/geometry/README.md) | 3 | 0 |
-| [Group theory](catalog/subjects/group-theory/README.md) · [Latest page](catalog/subjects/group-theory/page-0003.md) | 145 | 0 |
+| [Group theory](catalog/subjects/group-theory/README.md) · [Latest page](catalog/subjects/group-theory/page-0003.md) | 146 | 0 |
 | [Harmonic analysis](catalog/subjects/harmonic-analysis/README.md) · [Latest page](catalog/subjects/harmonic-analysis/page-0003.md) | 138 | 138 |
 | [Harmonic analysis on binary words](catalog/subjects/harmonic-analysis-on-binary-words/README.md) · [Latest page](catalog/subjects/harmonic-analysis-on-binary-words/page-0013.md) | 646 | 0 |
 | [Information theory](catalog/subjects/information-theory/README.md) | 2 | 0 |

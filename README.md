@@ -1,12 +1,12 @@
 # Grand Architect — Lean-checked mathematical findings
 
-**5377 verified theorems** across **64 subjects**. Of these, **834** have an indexed, explicit counterexample.
+**5379 verified theorems** across **64 subjects**. Of these, **834** have an indexed, explicit counterexample.
 
 [Browse counterexamples and the claims they refute](catalog/counterexamples/README.md) · [Latest page](catalog/counterexamples/page-0017.md)
 
 Each finding has a formal statement and a Lean proof. Each counterexample links to the same theorem from both its subject and the counterexample index.
 
-**5377 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/mathematical-structures/data-qpf-multivariate-basic-6a53e487d8393868/Finding.pdf).
+**5379 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/analysis-on-manifolds/geometry-manifold-ismanifold-interiorboundary-96eeac9ed8e663b7/Finding.pdf).
 
 ## Browse by subject
 
@@ -18,7 +18,7 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | [Algebraic graph theory](catalog/subjects/algebraic-graph-theory/README.md) · [Latest page](catalog/subjects/algebraic-graph-theory/page-0009.md) | 410 | 0 |
 | [Algebraic topology](catalog/subjects/algebraic-topology/README.md) · [Latest page](catalog/subjects/algebraic-topology/page-0003.md) | 144 | 141 |
 | [Analysis](catalog/subjects/analysis/README.md) | 14 | 0 |
-| [Analysis on manifolds](catalog/subjects/analysis-on-manifolds/README.md) | 3 | 0 |
+| [Analysis on manifolds](catalog/subjects/analysis-on-manifolds/README.md) | 4 | 0 |
 | [Category theory](catalog/subjects/category-theory/README.md) | 10 | 0 |
 | [Coding theory and inverse problems](catalog/subjects/coding-theory-and-inverse-problems/README.md) · [Latest page](catalog/subjects/coding-theory-and-inverse-problems/page-0005.md) | 202 | 0 |
 | [Combinatorial design theory](catalog/subjects/combinatorial-design-theory/README.md) | 22 | 0 |
@@ -29,7 +29,7 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | [Convex geometry](catalog/subjects/convex-geometry/README.md) | 5 | 0 |
 | [Convex geometry and analysis](catalog/subjects/convex-geometry-and-analysis/README.md) | 6 | 0 |
 | [Diffeology](catalog/subjects/diffeology/README.md) | 1 | 0 |
-| [Discrete dynamics](catalog/subjects/discrete-dynamics/README.md) · [Latest page](catalog/subjects/discrete-dynamics/page-0006.md) | 285 | 0 |
+| [Discrete dynamics](catalog/subjects/discrete-dynamics/README.md) · [Latest page](catalog/subjects/discrete-dynamics/page-0006.md) | 286 | 0 |
 | [Discrete dynamics and probability](catalog/subjects/discrete-dynamics-and-probability/README.md) · [Latest page](catalog/subjects/discrete-dynamics-and-probability/page-0003.md) | 111 | 0 |
 | [Discrete geometry](catalog/subjects/discrete-geometry/README.md) · [Latest page](catalog/subjects/discrete-geometry/page-0004.md) | 193 | 0 |
 | [Discrete metric geometry](catalog/subjects/discrete-metric-geometry/README.md) · [Latest page](catalog/subjects/discrete-metric-geometry/page-0019.md) | 931 | 0 |

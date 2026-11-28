@@ -1,12 +1,12 @@
 # Grand Architect — Lean-checked mathematical findings
 
-**1506 verified theorems** across **50 subjects**. Of these, **243** have an indexed, explicit counterexample.
+**1509 verified theorems** across **50 subjects**. Of these, **244** have an indexed, explicit counterexample.
 
 [Browse counterexamples and the claims they refute](catalog/counterexamples/README.md) · [Latest page](catalog/counterexamples/page-0005.md)
 
 Each finding has a formal statement and a Lean proof. Each counterexample links to the same theorem from both its subject and the counterexample index.
 
-**1506 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/spectral-graph-theory/edge-counts-and-fourth-spectral-moments-5dbd3d7d86aa1ed0/Finding.pdf).
+**1509 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/linear-algebra/binary-ranks-of-two-incidence-matrices-ca5e83803ee686f5/Finding.pdf).
 
 ## Browse by subject
 
@@ -16,7 +16,7 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | [Algebra](catalog/subjects/algebra/README.md) | 1 | 0 |
 | [Algebraic geometry](catalog/subjects/algebraic-geometry/README.md) | 2 | 0 |
 | [Algebraic graph theory](catalog/subjects/algebraic-graph-theory/README.md) · [Latest page](catalog/subjects/algebraic-graph-theory/page-0003.md) | 118 | 0 |
-| [Algebraic topology](catalog/subjects/algebraic-topology/README.md) | 41 | 40 |
+| [Algebraic topology](catalog/subjects/algebraic-topology/README.md) | 42 | 41 |
 | [Analysis](catalog/subjects/analysis/README.md) | 1 | 0 |
 | [Category theory](catalog/subjects/category-theory/README.md) | 3 | 0 |
 | [Coding theory and inverse problems](catalog/subjects/coding-theory-and-inverse-problems/README.md) · [Latest page](catalog/subjects/coding-theory-and-inverse-problems/page-0002.md) | 53 | 0 |
@@ -40,10 +40,10 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | [Geometry](catalog/subjects/geometry/README.md) | 2 | 0 |
 | [Group theory](catalog/subjects/group-theory/README.md) | 44 | 0 |
 | [Harmonic analysis](catalog/subjects/harmonic-analysis/README.md) | 41 | 41 |
-| [Harmonic analysis on binary words](catalog/subjects/harmonic-analysis-on-binary-words/README.md) · [Latest page](catalog/subjects/harmonic-analysis-on-binary-words/page-0003.md) | 149 | 0 |
+| [Harmonic analysis on binary words](catalog/subjects/harmonic-analysis-on-binary-words/README.md) · [Latest page](catalog/subjects/harmonic-analysis-on-binary-words/page-0003.md) | 150 | 0 |
 | [Information theory](catalog/subjects/information-theory/README.md) | 2 | 0 |
 | [Lattice theory](catalog/subjects/lattice-theory/README.md) | 41 | 41 |
-| [Linear algebra](catalog/subjects/linear-algebra/README.md) · [Latest page](catalog/subjects/linear-algebra/page-0002.md) | 79 | 0 |
+| [Linear algebra](catalog/subjects/linear-algebra/README.md) · [Latest page](catalog/subjects/linear-algebra/page-0002.md) | 80 | 0 |
 | [Logic](catalog/subjects/logic/README.md) | 4 | 0 |
 | [Mathematical structures](catalog/subjects/mathematical-structures/README.md) | 5 | 0 |
 | [Matroid theory](catalog/subjects/matroid-theory/README.md) | 1 | 0 |

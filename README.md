@@ -1,12 +1,12 @@
 # Grand Architect — Lean-checked mathematical findings
 
-**5165 verified theorems** across **61 subjects**. Of these, **822** have an indexed, explicit counterexample.
+**5166 verified theorems** across **62 subjects**. Of these, **822** have an indexed, explicit counterexample.
 
 [Browse counterexamples and the claims they refute](catalog/counterexamples/README.md) · [Latest page](catalog/counterexamples/page-0017.md)
 
 Each finding has a formal statement and a Lean proof. Each counterexample links to the same theorem from both its subject and the counterexample index.
 
-**5165 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/analysis/analysis-normed-operator-compact-basic-50ccb2925e62fe59/Finding.pdf).
+**5166 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/foundational-mathematics/basic-denumerable-1e05ba8b36d0f5d3/Finding.pdf).
 
 ## Browse by subject
 
@@ -38,6 +38,7 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | [Dynamics](catalog/subjects/dynamics/README.md) | 4 | 0 |
 | [Field theory](catalog/subjects/field-theory/README.md) | 3 | 0 |
 | [Formalized conjectures](catalog/subjects/formalized-conjectures/README.md) | 1 | 0 |
+| [Foundational mathematics](catalog/subjects/foundational-mathematics/README.md) | 1 | 0 |
 | [Fourier analysis](catalog/subjects/fourier-analysis/README.md) | 1 | 0 |
 | [Function spaces](catalog/subjects/function-spaces/README.md) | 1 | 0 |
 | [Functional programming](catalog/subjects/functional-programming/README.md) | 1 | 0 |

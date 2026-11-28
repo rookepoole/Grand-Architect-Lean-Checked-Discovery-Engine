@@ -1,12 +1,12 @@
 # Grand Architect — Lean-checked mathematical findings
 
-**5090 verified theorems** across **59 subjects**. Of these, **819** have an indexed, explicit counterexample.
+**5092 verified theorems** across **60 subjects**. Of these, **819** have an indexed, explicit counterexample.
 
 [Browse counterexamples and the claims they refute](catalog/counterexamples/README.md) · [Latest page](catalog/counterexamples/page-0017.md)
 
 Each finding has a formal statement and a Lean proof. Each counterexample links to the same theorem from both its subject and the counterexample index.
 
-**5090 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/additive-number-theory/explicit-prime-decompositions-of-even-integers-cbbcbb6d1ebb8c25/Finding.pdf).
+**5092 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/theorems-and-reductions/general-theorem-induction-by-halving-05135262dd7292f0/Finding.pdf).
 
 ## Browse by subject
 
@@ -38,6 +38,7 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | [Dynamics](catalog/subjects/dynamics/README.md) | 3 | 0 |
 | [Field theory](catalog/subjects/field-theory/README.md) | 3 | 0 |
 | [Fourier analysis](catalog/subjects/fourier-analysis/README.md) | 1 | 0 |
+| [Function spaces](catalog/subjects/function-spaces/README.md) | 1 | 0 |
 | [Functional programming](catalog/subjects/functional-programming/README.md) | 1 | 0 |
 | [Game theory](catalog/subjects/game-theory/README.md) · [Latest page](catalog/subjects/game-theory/page-0003.md) | 138 | 0 |
 | [Geometry](catalog/subjects/geometry/README.md) | 3 | 0 |
@@ -68,7 +69,7 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | [Set theory](catalog/subjects/set-theory/README.md) | 11 | 0 |
 | [Special functions](catalog/subjects/special-functions/README.md) | 1 | 0 |
 | [Spectral graph theory](catalog/subjects/spectral-graph-theory/README.md) · [Latest page](catalog/subjects/spectral-graph-theory/page-0003.md) | 138 | 138 |
-| [Theorems and reductions](catalog/subjects/theorems-and-reductions/README.md) | 1 | 0 |
+| [Theorems and reductions](catalog/subjects/theorems-and-reductions/README.md) | 2 | 0 |
 | [Topology](catalog/subjects/topology/README.md) | 6 | 0 |
 | [Universal algebra](catalog/subjects/universal-algebra/README.md) | 13 | 0 |
 

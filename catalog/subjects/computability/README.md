@@ -2,7 +2,7 @@
 
 [Archive](../../../README.md)
 
-Page 1 · entries 1–7
+Page 1 · entries 1–8
 
 - [Computability.Ackermann](../../../theorems/computability/computability-ackermann-2f0cc44c38d93e51/README.md) · [Lean proof](../../../theorems/computability/computability-ackermann-2f0cc44c38d93e51/Witness.lean) · [PDF](../../../theorems/computability/computability-ackermann-2f0cc44c38d93e51/Finding.pdf)
 - [Computability.DFA](../../../theorems/computability/computability-dfa-ed3e0b8fff2c1c8c/README.md) · [Lean proof](../../../theorems/computability/computability-dfa-ed3e0b8fff2c1c8c/Witness.lean) · [PDF](../../../theorems/computability/computability-dfa-ed3e0b8fff2c1c8c/Finding.pdf)
@@ -11,3 +11,4 @@ Page 1 · entries 1–7
 - [Computability.ContextFreeGrammar](../../../theorems/computability/computability-contextfreegrammar-ed7921b79e942a8e/README.md) · [Lean proof](../../../theorems/computability/computability-contextfreegrammar-ed7921b79e942a8e/Witness.lean) · [PDF](../../../theorems/computability/computability-contextfreegrammar-ed7921b79e942a8e/Finding.pdf)
 - [Computability.AkraBazzi.GrowsPolynomially](../../../theorems/computability/computability-akrabazzi-growspolynomially-4d1c488bcc2dbf76/README.md) · [Lean proof](../../../theorems/computability/computability-akrabazzi-growspolynomially-4d1c488bcc2dbf76/Witness.lean) · [PDF](../../../theorems/computability/computability-akrabazzi-growspolynomially-4d1c488bcc2dbf76/Finding.pdf)
 - [Computability.AkraBazzi.GrowsPolynomially](../../../theorems/computability/computability-akrabazzi-growspolynomially-1fa3be78c855b34d/README.md) · [Lean proof](../../../theorems/computability/computability-akrabazzi-growspolynomially-1fa3be78c855b34d/Witness.lean) · [PDF](../../../theorems/computability/computability-akrabazzi-growspolynomially-1fa3be78c855b34d/Finding.pdf)
+- [Computability.TuringMachine.PostTuringMachine](../../../theorems/computability/computability-turingmachine-postturingmachine-bf7422607b161f9d/README.md) · [Lean proof](../../../theorems/computability/computability-turingmachine-postturingmachine-bf7422607b161f9d/Witness.lean) · [PDF](../../../theorems/computability/computability-turingmachine-postturingmachine-bf7422607b161f9d/Finding.pdf)

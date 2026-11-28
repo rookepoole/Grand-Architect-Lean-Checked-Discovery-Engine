@@ -1,12 +1,12 @@
 # Grand Architect — Lean-checked mathematical findings
 
-**5344 verified theorems** across **64 subjects**. Of these, **831** have an indexed, explicit counterexample.
+**5346 verified theorems** across **64 subjects**. Of these, **832** have an indexed, explicit counterexample.
 
 [Browse counterexamples and the claims they refute](catalog/counterexamples/README.md) · [Latest page](catalog/counterexamples/page-0017.md)
 
 Each finding has a formal statement and a Lean proof. Each counterexample links to the same theorem from both its subject and the counterexample index.
 
-**5344 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/category-theory/categorytheory-objectproperty-basic-a0be82bdf306631f/Finding.pdf).
+**5346 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/spectral-graph-theory/edge-counts-and-fourth-spectral-moments-46d875bcdf417fee/Finding.pdf).
 
 ## Browse by subject
 
@@ -20,7 +20,7 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | [Analysis](catalog/subjects/analysis/README.md) | 14 | 0 |
 | [Analysis on manifolds](catalog/subjects/analysis-on-manifolds/README.md) | 3 | 0 |
 | [Category theory](catalog/subjects/category-theory/README.md) | 10 | 0 |
-| [Coding theory and inverse problems](catalog/subjects/coding-theory-and-inverse-problems/README.md) · [Latest page](catalog/subjects/coding-theory-and-inverse-problems/page-0005.md) | 201 | 0 |
+| [Coding theory and inverse problems](catalog/subjects/coding-theory-and-inverse-problems/README.md) · [Latest page](catalog/subjects/coding-theory-and-inverse-problems/page-0005.md) | 202 | 0 |
 | [Combinatorial design theory](catalog/subjects/combinatorial-design-theory/README.md) | 22 | 0 |
 | [Combinatorics](catalog/subjects/combinatorics/README.md) | 16 | 0 |
 | [Complex analysis](catalog/subjects/complex-analysis/README.md) | 7 | 0 |
@@ -71,7 +71,7 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | [Ring theory](catalog/subjects/ring-theory/README.md) | 13 | 0 |
 | [Set theory](catalog/subjects/set-theory/README.md) | 11 | 0 |
 | [Special functions](catalog/subjects/special-functions/README.md) | 1 | 0 |
-| [Spectral graph theory](catalog/subjects/spectral-graph-theory/README.md) · [Latest page](catalog/subjects/spectral-graph-theory/page-0003.md) | 140 | 140 |
+| [Spectral graph theory](catalog/subjects/spectral-graph-theory/README.md) · [Latest page](catalog/subjects/spectral-graph-theory/page-0003.md) | 141 | 141 |
 | [Theorems and reductions](catalog/subjects/theorems-and-reductions/README.md) · [Latest page](catalog/subjects/theorems-and-reductions/page-0002.md) | 64 | 0 |
 | [Topology](catalog/subjects/topology/README.md) | 13 | 0 |
 | [Universal algebra](catalog/subjects/universal-algebra/README.md) | 13 | 0 |

@@ -2,7 +2,7 @@
 
 [Archive](../../../README.md)
 
-Page 1 · entries 1–6
+Page 1 · entries 1–7
 
 - [AlgebraicGeometry.AffineScheme](../../../theorems/algebraic-geometry/algebraicgeometry-affinescheme-98e277c64d9ca961/README.md) · [Lean proof](../../../theorems/algebraic-geometry/algebraicgeometry-affinescheme-98e277c64d9ca961/Witness.lean) · [PDF](../../../theorems/algebraic-geometry/algebraicgeometry-affinescheme-98e277c64d9ca961/Finding.pdf)
 - [AlgebraicGeometry.EllipticCurve.Affine.Basic](../../../theorems/algebraic-geometry/algebraicgeometry-ellipticcurve-affine-basic-3cf082998b5cc9eb/README.md) · [Lean proof](../../../theorems/algebraic-geometry/algebraicgeometry-ellipticcurve-affine-basic-3cf082998b5cc9eb/Witness.lean) · [PDF](../../../theorems/algebraic-geometry/algebraicgeometry-ellipticcurve-affine-basic-3cf082998b5cc9eb/Finding.pdf)
@@ -10,3 +10,4 @@ Page 1 · entries 1–6
 - [AlgebraicGeometry.Modules.Tilde](../../../theorems/algebraic-geometry/algebraicgeometry-modules-tilde-3712f95b33b740b1/README.md) · [Lean proof](../../../theorems/algebraic-geometry/algebraicgeometry-modules-tilde-3712f95b33b740b1/Witness.lean) · [PDF](../../../theorems/algebraic-geometry/algebraicgeometry-modules-tilde-3712f95b33b740b1/Finding.pdf)
 - [AlgebraicGeometry.ProjectiveSpectrum.Topology](../../../theorems/algebraic-geometry/algebraicgeometry-projectivespectrum-topology-24ebf31821811386/README.md) · [Lean proof](../../../theorems/algebraic-geometry/algebraicgeometry-projectivespectrum-topology-24ebf31821811386/Witness.lean) · [PDF](../../../theorems/algebraic-geometry/algebraicgeometry-projectivespectrum-topology-24ebf31821811386/Finding.pdf)
 - [AlgebraicGeometry.Birational.RationalMap](../../../theorems/algebraic-geometry/algebraicgeometry-birational-rationalmap-f701b4367f359820/README.md) · [Lean proof](../../../theorems/algebraic-geometry/algebraicgeometry-birational-rationalmap-f701b4367f359820/Witness.lean) · [PDF](../../../theorems/algebraic-geometry/algebraicgeometry-birational-rationalmap-f701b4367f359820/Finding.pdf)
+- [AlgebraicGeometry.EllipticCurve.Projective.Basic](../../../theorems/algebraic-geometry/algebraicgeometry-ellipticcurve-projective-basic-0d2eeb243f47642a/README.md) · [Lean proof](../../../theorems/algebraic-geometry/algebraicgeometry-ellipticcurve-projective-basic-0d2eeb243f47642a/Witness.lean) · [PDF](../../../theorems/algebraic-geometry/algebraicgeometry-ellipticcurve-projective-basic-0d2eeb243f47642a/Finding.pdf)

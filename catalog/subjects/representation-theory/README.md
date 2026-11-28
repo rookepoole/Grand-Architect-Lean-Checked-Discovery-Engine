@@ -2,7 +2,8 @@
 
 [Archive](../../../README.md)
 
-Page 1 · entries 1–2
+Page 1 · entries 1–3
 
 - [RepresentationTheory.Continuous.Basic](../../../theorems/representation-theory/representationtheory-continuous-basic-2f6274fddcf5c3bd/README.md) · [Lean proof](../../../theorems/representation-theory/representationtheory-continuous-basic-2f6274fddcf5c3bd/Witness.lean) · [PDF](../../../theorems/representation-theory/representationtheory-continuous-basic-2f6274fddcf5c3bd/Finding.pdf)
 - [RepresentationTheory.Homological.GroupCohomology.Basic](../../../theorems/representation-theory/representationtheory-homological-groupcohomology-basic-e267a0e7e9852822/README.md) · [Lean proof](../../../theorems/representation-theory/representationtheory-homological-groupcohomology-basic-e267a0e7e9852822/Witness.lean) · [PDF](../../../theorems/representation-theory/representationtheory-homological-groupcohomology-basic-e267a0e7e9852822/Finding.pdf)
+- [RepresentationTheory.Irreducible](../../../theorems/representation-theory/representationtheory-irreducible-0a29f86b2efd6d00/README.md) · [Lean proof](../../../theorems/representation-theory/representationtheory-irreducible-0a29f86b2efd6d00/Witness.lean) · [PDF](../../../theorems/representation-theory/representationtheory-irreducible-0a29f86b2efd6d00/Finding.pdf)

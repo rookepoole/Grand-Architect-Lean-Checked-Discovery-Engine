@@ -2,7 +2,7 @@
 
 [Archive](../../../README.md)
 
-Page 1 · entries 1–12
+Page 1 · entries 1–13
 
 - [Topology.Maps.Basic](../../../theorems/topology/topology-maps-basic-09ddb9f2e51fd8a9/README.md) · [Lean proof](../../../theorems/topology/topology-maps-basic-09ddb9f2e51fd8a9/Witness.lean) · [PDF](../../../theorems/topology/topology-maps-basic-09ddb9f2e51fd8a9/Finding.pdf)
 - [Topology.Connected.Basic](../../../theorems/topology/topology-connected-basic-99d4f9dc9c81e17b/README.md) · [Lean proof](../../../theorems/topology/topology-connected-basic-99d4f9dc9c81e17b/Witness.lean) · [PDF](../../../theorems/topology/topology-connected-basic-99d4f9dc9c81e17b/Finding.pdf)
@@ -16,3 +16,4 @@ Page 1 · entries 1–12
 - [Topology.DerivedSet](../../../theorems/topology/topology-derivedset-2866054d4da26980/README.md) · [Lean proof](../../../theorems/topology/topology-derivedset-2866054d4da26980/Witness.lean) · [PDF](../../../theorems/topology/topology-derivedset-2866054d4da26980/Finding.pdf)
 - [Topology.Connected.TotallyDisconnected](../../../theorems/topology/topology-connected-totallydisconnected-398dbffb1bba4169/README.md) · [Lean proof](../../../theorems/topology/topology-connected-totallydisconnected-398dbffb1bba4169/Witness.lean) · [PDF](../../../theorems/topology/topology-connected-totallydisconnected-398dbffb1bba4169/Finding.pdf)
 - [Topology.Compactness.Compact](../../../theorems/topology/topology-compactness-compact-a47213a595b6fd28/README.md) · [Lean proof](../../../theorems/topology/topology-compactness-compact-a47213a595b6fd28/Witness.lean) · [PDF](../../../theorems/topology/topology-compactness-compact-a47213a595b6fd28/Finding.pdf)
+- [Topology.SeparatedMap](../../../theorems/topology/topology-separatedmap-f69be2ebceb222b0/README.md) · [Lean proof](../../../theorems/topology/topology-separatedmap-f69be2ebceb222b0/Witness.lean) · [PDF](../../../theorems/topology/topology-separatedmap-f69be2ebceb222b0/Finding.pdf)

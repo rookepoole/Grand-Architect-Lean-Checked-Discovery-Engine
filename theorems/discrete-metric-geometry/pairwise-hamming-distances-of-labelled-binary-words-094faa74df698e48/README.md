@@ -1,0 +1,13 @@
+# Pairwise Hamming distances of labelled binary words
+
+Discrete metric geometry · Lean 4.21.0
+
+word length 11
+
+[Finding PDF](Finding.pdf) · [Lean proof](Witness.lean)
+
+## Theorem
+
+```lean
+Discovery.witness : wordsA = [1926,1805,536,51,1125,203,406,814,1628,184,1393,737,1474] ∧ wordsB = [1026,1028,9,16,34,68,136,272,544,1088,1152,257,512] ∧ tableLaw = true ∧ spectrum wordsA = [0,0,0,5,10,15,15,22,11,0,0,0] ∧ spectrum wordsB = [0,2,15,20,41,0,0,0,0,0,0,0]
+```

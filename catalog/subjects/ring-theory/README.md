@@ -2,7 +2,8 @@
 
 [Archive](../../../README.md)
 
-Page 1 · entries 1–2
+Page 1 · entries 1–3
 
 - [RingTheory.Algebraic.Basic](../../../theorems/ring-theory/ringtheory-algebraic-basic-bf35e2b0b2afc933/README.md) · [Lean proof](../../../theorems/ring-theory/ringtheory-algebraic-basic-bf35e2b0b2afc933/Witness.lean) · [PDF](../../../theorems/ring-theory/ringtheory-algebraic-basic-bf35e2b0b2afc933/Finding.pdf)
 - [RingTheory.AlgebraicIndependent.Basic](../../../theorems/ring-theory/ringtheory-algebraicindependent-basic-09825f7def051671/README.md) · [Lean proof](../../../theorems/ring-theory/ringtheory-algebraicindependent-basic-09825f7def051671/Witness.lean) · [PDF](../../../theorems/ring-theory/ringtheory-algebraicindependent-basic-09825f7def051671/Finding.pdf)
+- [RingTheory.ClassGroup.Basic](../../../theorems/ring-theory/ringtheory-classgroup-basic-a55895d22817d477/README.md) · [Lean proof](../../../theorems/ring-theory/ringtheory-classgroup-basic-a55895d22817d477/Witness.lean) · [PDF](../../../theorems/ring-theory/ringtheory-classgroup-basic-a55895d22817d477/Finding.pdf)

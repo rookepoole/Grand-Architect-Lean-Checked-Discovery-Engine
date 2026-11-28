@@ -2,7 +2,7 @@
 
 [Archive](../../../README.md)
 
-Page 1 · entries 1–15
+Page 1 · entries 1–16
 
 - [RingTheory.Algebraic.Basic](../../../theorems/ring-theory/ringtheory-algebraic-basic-bf35e2b0b2afc933/README.md) · [Lean proof](../../../theorems/ring-theory/ringtheory-algebraic-basic-bf35e2b0b2afc933/Witness.lean) · [PDF](../../../theorems/ring-theory/ringtheory-algebraic-basic-bf35e2b0b2afc933/Finding.pdf)
 - [RingTheory.AlgebraicIndependent.Basic](../../../theorems/ring-theory/ringtheory-algebraicindependent-basic-09825f7def051671/README.md) · [Lean proof](../../../theorems/ring-theory/ringtheory-algebraicindependent-basic-09825f7def051671/Witness.lean) · [PDF](../../../theorems/ring-theory/ringtheory-algebraicindependent-basic-09825f7def051671/Finding.pdf)
@@ -19,3 +19,4 @@ Page 1 · entries 1–15
 - [RingTheory.Invariant.Basic](../../../theorems/ring-theory/ringtheory-invariant-basic-e278da58d4c3a070/README.md) · [Lean proof](../../../theorems/ring-theory/ringtheory-invariant-basic-e278da58d4c3a070/Witness.lean) · [PDF](../../../theorems/ring-theory/ringtheory-invariant-basic-e278da58d4c3a070/Finding.pdf)
 - [RingTheory.NonUnitalSubsemiring.Basic](../../../theorems/ring-theory/ringtheory-nonunitalsubsemiring-basic-14a7f3cd70a11c53/README.md) · [Lean proof](../../../theorems/ring-theory/ringtheory-nonunitalsubsemiring-basic-14a7f3cd70a11c53/Witness.lean) · [PDF](../../../theorems/ring-theory/ringtheory-nonunitalsubsemiring-basic-14a7f3cd70a11c53/Finding.pdf)
 - [RingTheory.PowerSeries.Basic](../../../theorems/ring-theory/ringtheory-powerseries-basic-9ba281a595c4e040/README.md) · [Lean proof](../../../theorems/ring-theory/ringtheory-powerseries-basic-9ba281a595c4e040/Witness.lean) · [PDF](../../../theorems/ring-theory/ringtheory-powerseries-basic-9ba281a595c4e040/Finding.pdf)
+- [RingTheory.PowerSeries.Basic](../../../theorems/ring-theory/ringtheory-powerseries-basic-0ebfecb79b177012/README.md) · [Lean proof](../../../theorems/ring-theory/ringtheory-powerseries-basic-0ebfecb79b177012/Witness.lean) · [PDF](../../../theorems/ring-theory/ringtheory-powerseries-basic-0ebfecb79b177012/Finding.pdf)

@@ -1,12 +1,12 @@
 # Grand Architect — Lean-checked mathematical findings
 
-**5218 verified theorems** across **63 subjects**. Of these, **823** have an indexed, explicit counterexample.
+**5219 verified theorems** across **63 subjects**. Of these, **823** have an indexed, explicit counterexample.
 
 [Browse counterexamples and the claims they refute](catalog/counterexamples/README.md) · [Latest page](catalog/counterexamples/page-0017.md)
 
 Each finding has a formal statement and a Lean proof. Each counterexample links to the same theorem from both its subject and the counterexample index.
 
-**5218 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/category-theory/categorytheory-localization-derivabilitystructure-basic-5f146a2d0c863f7e/Finding.pdf).
+**5219 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/topology/topology-derivedset-2866054d4da26980/Finding.pdf).
 
 ## Browse by subject
 
@@ -73,7 +73,7 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | [Special functions](catalog/subjects/special-functions/README.md) | 1 | 0 |
 | [Spectral graph theory](catalog/subjects/spectral-graph-theory/README.md) · [Latest page](catalog/subjects/spectral-graph-theory/page-0003.md) | 139 | 139 |
 | [Theorems and reductions](catalog/subjects/theorems-and-reductions/README.md) | 49 | 0 |
-| [Topology](catalog/subjects/topology/README.md) | 9 | 0 |
+| [Topology](catalog/subjects/topology/README.md) | 10 | 0 |
 | [Universal algebra](catalog/subjects/universal-algebra/README.md) | 13 | 0 |
 
 ## Checking a proof

@@ -2,7 +2,7 @@
 
 [Archive](../../../README.md)
 
-Page 1 · entries 1–9
+Page 1 · entries 1–10
 
 - [Topology.Maps.Basic](../../../theorems/topology/topology-maps-basic-09ddb9f2e51fd8a9/README.md) · [Lean proof](../../../theorems/topology/topology-maps-basic-09ddb9f2e51fd8a9/Witness.lean) · [PDF](../../../theorems/topology/topology-maps-basic-09ddb9f2e51fd8a9/Finding.pdf)
 - [Topology.Connected.Basic](../../../theorems/topology/topology-connected-basic-99d4f9dc9c81e17b/README.md) · [Lean proof](../../../theorems/topology/topology-connected-basic-99d4f9dc9c81e17b/Witness.lean) · [PDF](../../../theorems/topology/topology-connected-basic-99d4f9dc9c81e17b/Finding.pdf)
@@ -13,3 +13,4 @@ Page 1 · entries 1–9
 - [Topology.UniformSpace.Basic](../../../theorems/topology/topology-uniformspace-basic-ea74bea8ad788828/README.md) · [Lean proof](../../../theorems/topology/topology-uniformspace-basic-ea74bea8ad788828/Witness.lean) · [PDF](../../../theorems/topology/topology-uniformspace-basic-ea74bea8ad788828/Finding.pdf)
 - [Topology.VectorBundle.Basic](../../../theorems/topology/topology-vectorbundle-basic-00a45fe4e407bc0c/README.md) · [Lean proof](../../../theorems/topology/topology-vectorbundle-basic-00a45fe4e407bc0c/Witness.lean) · [PDF](../../../theorems/topology/topology-vectorbundle-basic-00a45fe4e407bc0c/Finding.pdf)
 - [Topology.DerivedSet](../../../theorems/topology/topology-derivedset-e6f0c824311d35fc/README.md) · [Lean proof](../../../theorems/topology/topology-derivedset-e6f0c824311d35fc/Witness.lean) · [PDF](../../../theorems/topology/topology-derivedset-e6f0c824311d35fc/Finding.pdf)
+- [Topology.DerivedSet](../../../theorems/topology/topology-derivedset-2866054d4da26980/README.md) · [Lean proof](../../../theorems/topology/topology-derivedset-2866054d4da26980/Witness.lean) · [PDF](../../../theorems/topology/topology-derivedset-2866054d4da26980/Finding.pdf)

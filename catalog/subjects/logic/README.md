@@ -2,7 +2,7 @@
 
 [Archive](../../../README.md)
 
-Page 1 · entries 1–9
+Page 1 · entries 1–10
 
 - [Logic.Equiv.Basic](../../../theorems/logic/logic-equiv-basic-1e3b8b7814c3dcfe/README.md) · [Lean proof](../../../theorems/logic/logic-equiv-basic-1e3b8b7814c3dcfe/Witness.lean) · [PDF](../../../theorems/logic/logic-equiv-basic-1e3b8b7814c3dcfe/Finding.pdf)
 - [Logic.Equiv.Basic](../../../theorems/logic/logic-equiv-basic-5f0c65cb72e28474/README.md) · [Lean proof](../../../theorems/logic/logic-equiv-basic-5f0c65cb72e28474/Witness.lean) · [PDF](../../../theorems/logic/logic-equiv-basic-5f0c65cb72e28474/Finding.pdf)
@@ -13,3 +13,4 @@ Page 1 · entries 1–9
 - [Logic.Function.Iterate](../../../theorems/logic/logic-function-iterate-b586ad6af01e2959/README.md) · [Lean proof](../../../theorems/logic/logic-function-iterate-b586ad6af01e2959/Witness.lean) · [PDF](../../../theorems/logic/logic-function-iterate-b586ad6af01e2959/Finding.pdf)
 - [Logic.Function.Iterate](../../../theorems/logic/logic-function-iterate-7c15c90e754fb784/README.md) · [Lean proof](../../../theorems/logic/logic-function-iterate-7c15c90e754fb784/Witness.lean) · [PDF](../../../theorems/logic/logic-function-iterate-7c15c90e754fb784/Finding.pdf)
 - [Logic.Function.ULift](../../../theorems/logic/logic-function-ulift-a2e527064d327d28/README.md) · [Lean proof](../../../theorems/logic/logic-function-ulift-a2e527064d327d28/Witness.lean) · [PDF](../../../theorems/logic/logic-function-ulift-a2e527064d327d28/Finding.pdf)
+- [Logic.Function.ULift](../../../theorems/logic/logic-function-ulift-a499d7a19002007e/README.md) · [Lean proof](../../../theorems/logic/logic-function-ulift-a499d7a19002007e/Witness.lean) · [PDF](../../../theorems/logic/logic-function-ulift-a499d7a19002007e/Finding.pdf)

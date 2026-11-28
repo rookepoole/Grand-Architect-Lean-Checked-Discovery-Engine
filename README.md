@@ -1,12 +1,12 @@
 # Grand Architect — Lean-checked mathematical findings
 
-**5267 verified theorems** across **63 subjects**. Of these, **827** have an indexed, explicit counterexample.
+**5268 verified theorems** across **63 subjects**. Of these, **827** have an indexed, explicit counterexample.
 
 [Browse counterexamples and the claims they refute](catalog/counterexamples/README.md) · [Latest page](catalog/counterexamples/page-0017.md)
 
 Each finding has a formal statement and a Lean proof. Each counterexample links to the same theorem from both its subject and the counterexample index.
 
-**5267 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/logic/logic-function-ulift-a2e527064d327d28/Finding.pdf).
+**5268 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/logic/logic-function-ulift-a499d7a19002007e/Finding.pdf).
 
 ## Browse by subject
 
@@ -53,7 +53,7 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | [Lattice theory](catalog/subjects/lattice-theory/README.md) · [Latest page](catalog/subjects/lattice-theory/page-0003.md) | 140 | 140 |
 | [Linear algebra](catalog/subjects/linear-algebra/README.md) · [Latest page](catalog/subjects/linear-algebra/page-0006.md) | 283 | 0 |
 | [Locally convex spaces](catalog/subjects/locally-convex-spaces/README.md) | 2 | 0 |
-| [Logic](catalog/subjects/logic/README.md) | 9 | 0 |
+| [Logic](catalog/subjects/logic/README.md) | 10 | 0 |
 | [Mathematical structures](catalog/subjects/mathematical-structures/README.md) | 13 | 0 |
 | [Matroid theory](catalog/subjects/matroid-theory/README.md) | 3 | 0 |
 | [Measure theory](catalog/subjects/measure-theory/README.md) | 11 | 0 |

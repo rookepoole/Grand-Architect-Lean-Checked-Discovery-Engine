@@ -1,12 +1,12 @@
 # Grand Architect — Lean-checked mathematical findings
 
-**5173 verified theorems** across **62 subjects**. Of these, **823** have an indexed, explicit counterexample.
+**5174 verified theorems** across **62 subjects**. Of these, **823** have an indexed, explicit counterexample.
 
 [Browse counterexamples and the claims they refute](catalog/counterexamples/README.md) · [Latest page](catalog/counterexamples/page-0017.md)
 
 Each finding has a formal statement and a Lean proof. Each counterexample links to the same theorem from both its subject and the counterexample index.
 
-**5173 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/theorems-and-reductions/general-theorem-unbounded-growth-16c9391fef07fc09/Finding.pdf).
+**5174 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/discrete-metric-geometry/pairwise-hamming-distances-of-labelled-binary-words-97fcbbf064f0bc0e/Finding.pdf).
 
 ## Browse by subject
 
@@ -32,7 +32,7 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | [Discrete dynamics](catalog/subjects/discrete-dynamics/README.md) · [Latest page](catalog/subjects/discrete-dynamics/page-0006.md) | 272 | 0 |
 | [Discrete dynamics and probability](catalog/subjects/discrete-dynamics-and-probability/README.md) · [Latest page](catalog/subjects/discrete-dynamics-and-probability/page-0003.md) | 110 | 0 |
 | [Discrete geometry](catalog/subjects/discrete-geometry/README.md) · [Latest page](catalog/subjects/discrete-geometry/page-0004.md) | 191 | 0 |
-| [Discrete metric geometry](catalog/subjects/discrete-metric-geometry/README.md) · [Latest page](catalog/subjects/discrete-metric-geometry/page-0019.md) | 915 | 0 |
+| [Discrete metric geometry](catalog/subjects/discrete-metric-geometry/README.md) · [Latest page](catalog/subjects/discrete-metric-geometry/page-0019.md) | 916 | 0 |
 | [Discrete optimization](catalog/subjects/discrete-optimization/README.md) · [Latest page](catalog/subjects/discrete-optimization/page-0003.md) | 139 | 139 |
 | [Discrete tomography](catalog/subjects/discrete-tomography/README.md) · [Latest page](catalog/subjects/discrete-tomography/page-0003.md) | 129 | 129 |
 | [Dynamics](catalog/subjects/dynamics/README.md) | 4 | 0 |

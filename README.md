@@ -1,12 +1,12 @@
 # Grand Architect — Lean-checked mathematical findings
 
-**5325 verified theorems** across **63 subjects**. Of these, **829** have an indexed, explicit counterexample.
+**5327 verified theorems** across **63 subjects**. Of these, **829** have an indexed, explicit counterexample.
 
 [Browse counterexamples and the claims they refute](catalog/counterexamples/README.md) · [Latest page](catalog/counterexamples/page-0017.md)
 
 Each finding has a formal statement and a Lean proof. Each counterexample links to the same theorem from both its subject and the counterexample index.
 
-**5325 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/order-theory/order-filter-bases-basic-ee2b583271a7635f/Finding.pdf).
+**5327 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/theorems-and-reductions/strengthened-reduction-induction-by-halving-alspachconjectur-85df54543954efad/Finding.pdf).
 
 ## Browse by subject
 
@@ -22,7 +22,7 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | [Category theory](catalog/subjects/category-theory/README.md) | 9 | 0 |
 | [Coding theory and inverse problems](catalog/subjects/coding-theory-and-inverse-problems/README.md) · [Latest page](catalog/subjects/coding-theory-and-inverse-problems/page-0005.md) | 201 | 0 |
 | [Combinatorial design theory](catalog/subjects/combinatorial-design-theory/README.md) | 22 | 0 |
-| [Combinatorics](catalog/subjects/combinatorics/README.md) | 13 | 0 |
+| [Combinatorics](catalog/subjects/combinatorics/README.md) | 14 | 0 |
 | [Complex analysis](catalog/subjects/complex-analysis/README.md) | 7 | 0 |
 | [Complex dynamics](catalog/subjects/complex-dynamics/README.md) · [Latest page](catalog/subjects/complex-dynamics/page-0003.md) | 110 | 0 |
 | [Computability](catalog/subjects/computability/README.md) | 21 | 0 |
@@ -72,7 +72,7 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | [Set theory](catalog/subjects/set-theory/README.md) | 11 | 0 |
 | [Special functions](catalog/subjects/special-functions/README.md) | 1 | 0 |
 | [Spectral graph theory](catalog/subjects/spectral-graph-theory/README.md) · [Latest page](catalog/subjects/spectral-graph-theory/page-0003.md) | 140 | 140 |
-| [Theorems and reductions](catalog/subjects/theorems-and-reductions/README.md) · [Latest page](catalog/subjects/theorems-and-reductions/page-0002.md) | 61 | 0 |
+| [Theorems and reductions](catalog/subjects/theorems-and-reductions/README.md) · [Latest page](catalog/subjects/theorems-and-reductions/page-0002.md) | 62 | 0 |
 | [Topology](catalog/subjects/topology/README.md) | 13 | 0 |
 | [Universal algebra](catalog/subjects/universal-algebra/README.md) | 13 | 0 |
 

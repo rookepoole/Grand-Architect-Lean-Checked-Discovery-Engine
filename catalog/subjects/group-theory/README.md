@@ -1,6 +1,6 @@
 # Group theory
 
-[Archive](../../../README.md)
+[Archive](../../../README.md) · [Next](page-0002.md)
 
 Page 1 · entries 1–50
 

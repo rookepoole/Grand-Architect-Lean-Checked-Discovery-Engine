@@ -1,12 +1,12 @@
 # Grand Architect — Lean-checked mathematical findings
 
-**5254 verified theorems** across **63 subjects**. Of these, **827** have an indexed, explicit counterexample.
+**5255 verified theorems** across **63 subjects**. Of these, **827** have an indexed, explicit counterexample.
 
 [Browse counterexamples and the claims they refute](catalog/counterexamples/README.md) · [Latest page](catalog/counterexamples/page-0017.md)
 
 Each finding has a formal statement and a Lean proof. Each counterexample links to the same theorem from both its subject and the counterexample index.
 
-**5254 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/linear-algebra/binary-ranks-of-two-incidence-matrices-f21d5ade2dc3c435/Finding.pdf).
+**5255 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/representation-theory/representationtheory-semisimple-fb532c7c1bec49f5/Finding.pdf).
 
 ## Browse by subject
 
@@ -67,7 +67,7 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | [Probability](catalog/subjects/probability/README.md) · [Latest page](catalog/subjects/probability/page-0005.md) | 216 | 0 |
 | [Ramsey theory](catalog/subjects/ramsey-theory/README.md) · [Latest page](catalog/subjects/ramsey-theory/page-0004.md) | 165 | 0 |
 | [Recurrence relations](catalog/subjects/recurrence-relations/README.md) | 12 | 0 |
-| [Representation theory](catalog/subjects/representation-theory/README.md) | 4 | 0 |
+| [Representation theory](catalog/subjects/representation-theory/README.md) | 5 | 0 |
 | [Ring theory](catalog/subjects/ring-theory/README.md) | 13 | 0 |
 | [Set theory](catalog/subjects/set-theory/README.md) | 11 | 0 |
 | [Special functions](catalog/subjects/special-functions/README.md) | 1 | 0 |

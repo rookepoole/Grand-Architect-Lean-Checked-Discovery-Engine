@@ -2,7 +2,7 @@
 
 [Archive](../../../README.md)
 
-Page 1 · entries 1–19
+Page 1 · entries 1–21
 
 - [Computability.Ackermann](../../../theorems/computability/computability-ackermann-2f0cc44c38d93e51/README.md) · [Lean proof](../../../theorems/computability/computability-ackermann-2f0cc44c38d93e51/Witness.lean) · [PDF](../../../theorems/computability/computability-ackermann-2f0cc44c38d93e51/Finding.pdf)
 - [Computability.DFA](../../../theorems/computability/computability-dfa-ed3e0b8fff2c1c8c/README.md) · [Lean proof](../../../theorems/computability/computability-dfa-ed3e0b8fff2c1c8c/Witness.lean) · [PDF](../../../theorems/computability/computability-dfa-ed3e0b8fff2c1c8c/Finding.pdf)
@@ -23,3 +23,5 @@ Page 1 · entries 1–19
 - [Computability.DFA](../../../theorems/computability/computability-dfa-7c007cde78cd2b47/README.md) · [Lean proof](../../../theorems/computability/computability-dfa-7c007cde78cd2b47/Witness.lean) · [PDF](../../../theorems/computability/computability-dfa-7c007cde78cd2b47/Finding.pdf)
 - [Computability.DFA](../../../theorems/computability/computability-dfa-f47b58f8670a9562/README.md) · [Lean proof](../../../theorems/computability/computability-dfa-f47b58f8670a9562/Witness.lean) · [PDF](../../../theorems/computability/computability-dfa-f47b58f8670a9562/Finding.pdf)
 - [Computability.Ackermann](../../../theorems/computability/computability-ackermann-3efaafd3e071ecb2/README.md) · [Lean proof](../../../theorems/computability/computability-ackermann-3efaafd3e071ecb2/Witness.lean) · [PDF](../../../theorems/computability/computability-ackermann-3efaafd3e071ecb2/Finding.pdf)
+- [Computability.Primrec.Basic](../../../theorems/computability/computability-primrec-basic-8151ef6e432974de/README.md) · [Lean proof](../../../theorems/computability/computability-primrec-basic-8151ef6e432974de/Witness.lean) · [PDF](../../../theorems/computability/computability-primrec-basic-8151ef6e432974de/Finding.pdf)
+- [Computability.Primrec.Basic](../../../theorems/computability/computability-primrec-basic-c92fa6538287bfaf/README.md) · [Lean proof](../../../theorems/computability/computability-primrec-basic-c92fa6538287bfaf/Witness.lean) · [PDF](../../../theorems/computability/computability-primrec-basic-c92fa6538287bfaf/Finding.pdf)

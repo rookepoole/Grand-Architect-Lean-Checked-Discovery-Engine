@@ -1,12 +1,12 @@
 # Grand Architect — Lean-checked mathematical findings
 
-**5484 verified theorems** across **65 subjects**. Of these, **840** have an indexed, explicit counterexample.
+**5486 verified theorems** across **65 subjects**. Of these, **840** have an indexed, explicit counterexample.
 
 [Browse counterexamples and the claims they refute](catalog/counterexamples/README.md) · [Latest page](catalog/counterexamples/page-0017.md)
 
 Each finding has a formal statement and a Lean proof. Each counterexample links to the same theorem from both its subject and the counterexample index.
 
-**5484 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/p-adic-numbers/numbertheory-padics-padicintegers-e64b7eb252bfcb50/Finding.pdf).
+**5486 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/algebraic-graph-theory/rooted-closed-walks-in-two-incidence-graphs-4c1695d0b6861185/Finding.pdf).
 
 ## Browse by subject
 
@@ -15,7 +15,7 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | [Additive number theory](catalog/subjects/additive-number-theory/README.md) | 29 | 0 |
 | [Algebra](catalog/subjects/algebra/README.md) | 17 | 0 |
 | [Algebraic geometry](catalog/subjects/algebraic-geometry/README.md) | 10 | 0 |
-| [Algebraic graph theory](catalog/subjects/algebraic-graph-theory/README.md) · [Latest page](catalog/subjects/algebraic-graph-theory/page-0009.md) | 412 | 0 |
+| [Algebraic graph theory](catalog/subjects/algebraic-graph-theory/README.md) · [Latest page](catalog/subjects/algebraic-graph-theory/page-0009.md) | 413 | 0 |
 | [Algebraic number theory](catalog/subjects/algebraic-number-theory/README.md) | 1 | 0 |
 | [Algebraic topology](catalog/subjects/algebraic-topology/README.md) · [Latest page](catalog/subjects/algebraic-topology/page-0003.md) | 145 | 142 |
 | [Analysis](catalog/subjects/analysis/README.md) | 21 | 0 |
@@ -62,7 +62,7 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | [Metric topology](catalog/subjects/metric-topology/README.md) | 1 | 0 |
 | [Model theory](catalog/subjects/model-theory/README.md) | 11 | 0 |
 | [Nonassociative algebra](catalog/subjects/nonassociative-algebra/README.md) | 1 | 0 |
-| [Number theory](catalog/subjects/number-theory/README.md) · [Latest page](catalog/subjects/number-theory/page-0004.md) | 171 | 0 |
+| [Number theory](catalog/subjects/number-theory/README.md) · [Latest page](catalog/subjects/number-theory/page-0004.md) | 172 | 0 |
 | [Numerical analysis](catalog/subjects/numerical-analysis/README.md) · [Latest page](catalog/subjects/numerical-analysis/page-0002.md) | 89 | 0 |
 | [Order theory](catalog/subjects/order-theory/README.md) | 30 | 0 |
 | [Probability](catalog/subjects/probability/README.md) · [Latest page](catalog/subjects/probability/page-0005.md) | 223 | 0 |

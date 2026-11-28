@@ -2,7 +2,7 @@
 
 [Archive](../../../README.md)
 
-Page 1 · entries 1–9
+Page 1 · entries 1–10
 
 - [Combinatorics.Colex](../../../theorems/combinatorics/combinatorics-colex-b541cc414a0ec5bf/README.md) · [Lean proof](../../../theorems/combinatorics/combinatorics-colex-b541cc414a0ec5bf/Witness.lean) · [PDF](../../../theorems/combinatorics/combinatorics-colex-b541cc414a0ec5bf/Finding.pdf)
 - [Combinatorics.SimpleGraph.Basic](../../../theorems/combinatorics/combinatorics-simplegraph-basic-c0815c88f6749f77/README.md) · [Lean proof](../../../theorems/combinatorics/combinatorics-simplegraph-basic-c0815c88f6749f77/Witness.lean) · [PDF](../../../theorems/combinatorics/combinatorics-simplegraph-basic-c0815c88f6749f77/Finding.pdf)
@@ -13,3 +13,4 @@ Page 1 · entries 1–9
 - [Combinatorics.Configuration](../../../theorems/combinatorics/combinatorics-configuration-0e0e1f64e5283504/README.md) · [Lean proof](../../../theorems/combinatorics/combinatorics-configuration-0e0e1f64e5283504/Witness.lean) · [PDF](../../../theorems/combinatorics/combinatorics-configuration-0e0e1f64e5283504/Finding.pdf)
 - [Combinatorics.Derangements.Finite](../../../theorems/combinatorics/combinatorics-derangements-finite-1832f2ab5c817633/README.md) · [Lean proof](../../../theorems/combinatorics/combinatorics-derangements-finite-1832f2ab5c817633/Witness.lean) · [PDF](../../../theorems/combinatorics/combinatorics-derangements-finite-1832f2ab5c817633/Finding.pdf)
 - [Combinatorics.Graph.Delete](../../../theorems/combinatorics/combinatorics-graph-delete-2edf0ceab2c47470/README.md) · [Lean proof](../../../theorems/combinatorics/combinatorics-graph-delete-2edf0ceab2c47470/Witness.lean) · [PDF](../../../theorems/combinatorics/combinatorics-graph-delete-2edf0ceab2c47470/Finding.pdf)
+- [Combinatorics.Quiver.Cast](../../../theorems/combinatorics/combinatorics-quiver-cast-a06d029fde5b1269/README.md) · [Lean proof](../../../theorems/combinatorics/combinatorics-quiver-cast-a06d029fde5b1269/Witness.lean) · [PDF](../../../theorems/combinatorics/combinatorics-quiver-cast-a06d029fde5b1269/Finding.pdf)

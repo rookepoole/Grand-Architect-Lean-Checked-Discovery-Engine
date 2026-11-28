@@ -1,12 +1,12 @@
 # Grand Architect — Lean-checked mathematical findings
 
-**1285 verified theorems** across **49 subjects**. Of these, **210** have an indexed, explicit counterexample.
+**1287 verified theorems** across **49 subjects**. Of these, **211** have an indexed, explicit counterexample.
 
 [Browse counterexamples and the claims they refute](catalog/counterexamples/README.md) · [Latest page](catalog/counterexamples/page-0005.md)
 
 Each finding has a formal statement and a Lean proof. Each counterexample links to the same theorem from both its subject and the counterexample index.
 
-**1285 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/probability/endpoint-counts-in-a-simple-random-walk-3a7bd9f7243ed347/Finding.pdf).
+**1287 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/algebraic-graph-theory/rooted-closed-walks-in-two-incidence-graphs-db680eea819818bd/Finding.pdf).
 
 ## Browse by subject
 
@@ -15,7 +15,7 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | [Additive number theory](catalog/subjects/additive-number-theory/README.md) | 12 | 0 |
 | [Algebra](catalog/subjects/algebra/README.md) | 1 | 0 |
 | [Algebraic geometry](catalog/subjects/algebraic-geometry/README.md) | 2 | 0 |
-| [Algebraic graph theory](catalog/subjects/algebraic-graph-theory/README.md) · [Latest page](catalog/subjects/algebraic-graph-theory/page-0002.md) | 98 | 0 |
+| [Algebraic graph theory](catalog/subjects/algebraic-graph-theory/README.md) · [Latest page](catalog/subjects/algebraic-graph-theory/page-0002.md) | 99 | 0 |
 | [Algebraic topology](catalog/subjects/algebraic-topology/README.md) | 35 | 35 |
 | [Analysis](catalog/subjects/analysis/README.md) | 1 | 0 |
 | [Category theory](catalog/subjects/category-theory/README.md) | 3 | 0 |
@@ -39,7 +39,7 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | [Game theory](catalog/subjects/game-theory/README.md) | 35 | 0 |
 | [Geometry](catalog/subjects/geometry/README.md) | 2 | 0 |
 | [Group theory](catalog/subjects/group-theory/README.md) | 37 | 0 |
-| [Harmonic analysis](catalog/subjects/harmonic-analysis/README.md) | 35 | 35 |
+| [Harmonic analysis](catalog/subjects/harmonic-analysis/README.md) | 36 | 36 |
 | [Harmonic analysis on binary words](catalog/subjects/harmonic-analysis-on-binary-words/README.md) · [Latest page](catalog/subjects/harmonic-analysis-on-binary-words/page-0003.md) | 118 | 0 |
 | [Information theory](catalog/subjects/information-theory/README.md) | 2 | 0 |
 | [Lattice theory](catalog/subjects/lattice-theory/README.md) | 35 | 35 |

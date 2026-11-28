@@ -1,12 +1,12 @@
 # Grand Architect — Lean-checked mathematical findings
 
-**5472 verified theorems** across **65 subjects**. Of these, **840** have an indexed, explicit counterexample.
+**5473 verified theorems** across **65 subjects**. Of these, **840** have an indexed, explicit counterexample.
 
 [Browse counterexamples and the claims they refute](catalog/counterexamples/README.md) · [Latest page](catalog/counterexamples/page-0017.md)
 
 Each finding has a formal statement and a Lean proof. Each counterexample links to the same theorem from both its subject and the counterexample index.
 
-**5472 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/field-theory/fieldtheory-minpoly-isconjroot-59c8c7296fac4592/Finding.pdf).
+**5473 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/field-theory/fieldtheory-minpoly-isconjroot-bcb80496184d7e54/Finding.pdf).
 
 ## Browse by subject
 
@@ -37,7 +37,7 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | [Discrete optimization](catalog/subjects/discrete-optimization/README.md) · [Latest page](catalog/subjects/discrete-optimization/page-0003.md) | 142 | 142 |
 | [Discrete tomography](catalog/subjects/discrete-tomography/README.md) · [Latest page](catalog/subjects/discrete-tomography/page-0003.md) | 131 | 131 |
 | [Dynamics](catalog/subjects/dynamics/README.md) | 10 | 0 |
-| [Field theory](catalog/subjects/field-theory/README.md) | 4 | 0 |
+| [Field theory](catalog/subjects/field-theory/README.md) | 5 | 0 |
 | [Formalized conjectures](catalog/subjects/formalized-conjectures/README.md) | 1 | 0 |
 | [Foundational mathematics](catalog/subjects/foundational-mathematics/README.md) | 9 | 0 |
 | [Fourier analysis](catalog/subjects/fourier-analysis/README.md) | 2 | 0 |

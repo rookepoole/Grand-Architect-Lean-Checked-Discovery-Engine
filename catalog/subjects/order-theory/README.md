@@ -2,7 +2,7 @@
 
 [Archive](../../../README.md)
 
-Page 1 · entries 1–12
+Page 1 · entries 1–13
 
 - [Order.Basic](../../../theorems/order-theory/order-basic-f43a549304fb723d/README.md) · [Lean proof](../../../theorems/order-theory/order-basic-f43a549304fb723d/Witness.lean) · [PDF](../../../theorems/order-theory/order-basic-f43a549304fb723d/Finding.pdf)
 - [Order.Filter.Basic](../../../theorems/order-theory/order-filter-basic-98a15356b2d47398/README.md) · [Lean proof](../../../theorems/order-theory/order-filter-basic-98a15356b2d47398/Witness.lean) · [PDF](../../../theorems/order-theory/order-filter-basic-98a15356b2d47398/Finding.pdf)
@@ -16,3 +16,4 @@ Page 1 · entries 1–12
 - [Order.CompleteLattice.Basic](../../../theorems/order-theory/order-completelattice-basic-4e7f2c0a9b8b2f83/README.md) · [Lean proof](../../../theorems/order-theory/order-completelattice-basic-4e7f2c0a9b8b2f83/Witness.lean) · [PDF](../../../theorems/order-theory/order-completelattice-basic-4e7f2c0a9b8b2f83/Finding.pdf)
 - [Order.CompleteLattice.Basic](../../../theorems/order-theory/order-completelattice-basic-0e816dd823250fb0/README.md) · [Lean proof](../../../theorems/order-theory/order-completelattice-basic-0e816dd823250fb0/Witness.lean) · [PDF](../../../theorems/order-theory/order-completelattice-basic-0e816dd823250fb0/Finding.pdf)
 - [Order.ConditionallyCompleteLattice.Basic](../../../theorems/order-theory/order-conditionallycompletelattice-basic-8b4bcea7e0de0e96/README.md) · [Lean proof](../../../theorems/order-theory/order-conditionallycompletelattice-basic-8b4bcea7e0de0e96/Witness.lean) · [PDF](../../../theorems/order-theory/order-conditionallycompletelattice-basic-8b4bcea7e0de0e96/Finding.pdf)
+- [Order.Defs.Lattice](../../../theorems/order-theory/order-defs-lattice-ada6c5d174dfe6f1/README.md) · [Lean proof](../../../theorems/order-theory/order-defs-lattice-ada6c5d174dfe6f1/Witness.lean) · [PDF](../../../theorems/order-theory/order-defs-lattice-ada6c5d174dfe6f1/Finding.pdf)

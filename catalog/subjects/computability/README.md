@@ -2,7 +2,7 @@
 
 [Archive](../../../README.md)
 
-Page 1 · entries 1–16
+Page 1 · entries 1–18
 
 - [Computability.Ackermann](../../../theorems/computability/computability-ackermann-2f0cc44c38d93e51/README.md) · [Lean proof](../../../theorems/computability/computability-ackermann-2f0cc44c38d93e51/Witness.lean) · [PDF](../../../theorems/computability/computability-ackermann-2f0cc44c38d93e51/Finding.pdf)
 - [Computability.DFA](../../../theorems/computability/computability-dfa-ed3e0b8fff2c1c8c/README.md) · [Lean proof](../../../theorems/computability/computability-dfa-ed3e0b8fff2c1c8c/Witness.lean) · [PDF](../../../theorems/computability/computability-dfa-ed3e0b8fff2c1c8c/Finding.pdf)
@@ -20,3 +20,5 @@ Page 1 · entries 1–16
 - [Computability.PartrecCode](../../../theorems/computability/computability-partreccode-768c98629b8b6145/README.md) · [Lean proof](../../../theorems/computability/computability-partreccode-768c98629b8b6145/Witness.lean) · [PDF](../../../theorems/computability/computability-partreccode-768c98629b8b6145/Finding.pdf)
 - [Computability.RegularExpressions](../../../theorems/computability/computability-regularexpressions-3823be969d03e45a/README.md) · [Lean proof](../../../theorems/computability/computability-regularexpressions-3823be969d03e45a/Witness.lean) · [PDF](../../../theorems/computability/computability-regularexpressions-3823be969d03e45a/Finding.pdf)
 - [Computability.StateTransition](../../../theorems/computability/computability-statetransition-7b4c42cc038e845e/README.md) · [Lean proof](../../../theorems/computability/computability-statetransition-7b4c42cc038e845e/Witness.lean) · [PDF](../../../theorems/computability/computability-statetransition-7b4c42cc038e845e/Finding.pdf)
+- [Computability.DFA](../../../theorems/computability/computability-dfa-7c007cde78cd2b47/README.md) · [Lean proof](../../../theorems/computability/computability-dfa-7c007cde78cd2b47/Witness.lean) · [PDF](../../../theorems/computability/computability-dfa-7c007cde78cd2b47/Finding.pdf)
+- [Computability.DFA](../../../theorems/computability/computability-dfa-f47b58f8670a9562/README.md) · [Lean proof](../../../theorems/computability/computability-dfa-f47b58f8670a9562/Witness.lean) · [PDF](../../../theorems/computability/computability-dfa-f47b58f8670a9562/Finding.pdf)

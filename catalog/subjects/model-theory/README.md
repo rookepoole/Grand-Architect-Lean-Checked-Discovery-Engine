@@ -2,7 +2,7 @@
 
 [Archive](../../../README.md)
 
-Page 1 · entries 1–9
+Page 1 · entries 1–10
 
 - [ModelTheory.Substructures](../../../theorems/model-theory/modeltheory-substructures-1b1ab06fa8fa53aa/README.md) · [Lean proof](../../../theorems/model-theory/modeltheory-substructures-1b1ab06fa8fa53aa/Witness.lean) · [PDF](../../../theorems/model-theory/modeltheory-substructures-1b1ab06fa8fa53aa/Finding.pdf)
 - [ModelTheory.Substructures](../../../theorems/model-theory/modeltheory-substructures-c598321a4a9b9e0b/README.md) · [Lean proof](../../../theorems/model-theory/modeltheory-substructures-c598321a4a9b9e0b/Witness.lean) · [PDF](../../../theorems/model-theory/modeltheory-substructures-c598321a4a9b9e0b/Finding.pdf)
@@ -13,3 +13,4 @@ Page 1 · entries 1–9
 - [ModelTheory.FinitelyGenerated](../../../theorems/model-theory/modeltheory-finitelygenerated-48cdf00012512412/README.md) · [Lean proof](../../../theorems/model-theory/modeltheory-finitelygenerated-48cdf00012512412/Witness.lean) · [PDF](../../../theorems/model-theory/modeltheory-finitelygenerated-48cdf00012512412/Finding.pdf)
 - [ModelTheory.PartialEquiv](../../../theorems/model-theory/modeltheory-partialequiv-e5a944bb57e5f8a0/README.md) · [Lean proof](../../../theorems/model-theory/modeltheory-partialequiv-e5a944bb57e5f8a0/Witness.lean) · [PDF](../../../theorems/model-theory/modeltheory-partialequiv-e5a944bb57e5f8a0/Finding.pdf)
 - [ModelTheory.Satisfiability](../../../theorems/model-theory/modeltheory-satisfiability-d7278bb6a946201b/README.md) · [Lean proof](../../../theorems/model-theory/modeltheory-satisfiability-d7278bb6a946201b/Witness.lean) · [PDF](../../../theorems/model-theory/modeltheory-satisfiability-d7278bb6a946201b/Finding.pdf)
+- [ModelTheory.Satisfiability](../../../theorems/model-theory/modeltheory-satisfiability-38e1c7861e15df21/README.md) · [Lean proof](../../../theorems/model-theory/modeltheory-satisfiability-38e1c7861e15df21/Witness.lean) · [PDF](../../../theorems/model-theory/modeltheory-satisfiability-38e1c7861e15df21/Finding.pdf)

@@ -1,12 +1,12 @@
 # Grand Architect — Lean-checked mathematical findings
 
-**5505 verified theorems** across **65 subjects**. Of these, **840** have an indexed, explicit counterexample.
+**5506 verified theorems** across **65 subjects**. Of these, **840** have an indexed, explicit counterexample.
 
 [Browse counterexamples and the claims they refute](catalog/counterexamples/README.md) · [Latest page](catalog/counterexamples/page-0017.md)
 
 Each finding has a formal statement and a Lean proof. Each counterexample links to the same theorem from both its subject and the counterexample index.
 
-**5505 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/ramsey-theory/monochromatic-five-sets-in-cyclic-colorings-a25adf4b34af12ab/Finding.pdf).
+**5506 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/matroid-theory/combinatorics-matroid-dual-1cff3cb03d9330d0/Finding.pdf).
 
 ## Browse by subject
 
@@ -56,7 +56,7 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | [Locally convex spaces](catalog/subjects/locally-convex-spaces/README.md) | 2 | 0 |
 | [Logic](catalog/subjects/logic/README.md) | 10 | 0 |
 | [Mathematical structures](catalog/subjects/mathematical-structures/README.md) | 16 | 0 |
-| [Matroid theory](catalog/subjects/matroid-theory/README.md) | 4 | 0 |
+| [Matroid theory](catalog/subjects/matroid-theory/README.md) | 5 | 0 |
 | [Measure theory](catalog/subjects/measure-theory/README.md) | 15 | 0 |
 | [Meromorphic functions](catalog/subjects/meromorphic-functions/README.md) | 1 | 0 |
 | [Metric topology](catalog/subjects/metric-topology/README.md) | 1 | 0 |

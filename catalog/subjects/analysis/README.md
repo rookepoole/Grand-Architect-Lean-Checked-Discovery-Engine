@@ -2,7 +2,7 @@
 
 [Archive](../../../README.md)
 
-Page 1 · entries 1–10
+Page 1 · entries 1–11
 
 - [Analysis.Asymptotics.Basic](../../../theorems/analysis/analysis-asymptotics-basic-a0271bc73ea995cc/README.md) · [Lean proof](../../../theorems/analysis/analysis-asymptotics-basic-a0271bc73ea995cc/Witness.lean) · [PDF](../../../theorems/analysis/analysis-asymptotics-basic-a0271bc73ea995cc/Finding.pdf)
 - [Analysis.RCLike.Basic](../../../theorems/analysis/analysis-rclike-basic-5c1230ff92adc385/README.md) · [Lean proof](../../../theorems/analysis/analysis-rclike-basic-5c1230ff92adc385/Witness.lean) · [PDF](../../../theorems/analysis/analysis-rclike-basic-5c1230ff92adc385/Finding.pdf)
@@ -14,3 +14,4 @@ Page 1 · entries 1–10
 - [Analysis.Real.Pi.Bounds](../../../theorems/analysis/analysis-real-pi-bounds-202f6c6213579944/README.md) · [Lean proof](../../../theorems/analysis/analysis-real-pi-bounds-202f6c6213579944/Witness.lean) · [PDF](../../../theorems/analysis/analysis-real-pi-bounds-202f6c6213579944/Finding.pdf)
 - [Analysis.Calculus.LineDeriv.Basic](../../../theorems/analysis/analysis-calculus-linederiv-basic-a803858d9db9dec2/README.md) · [Lean proof](../../../theorems/analysis/analysis-calculus-linederiv-basic-a803858d9db9dec2/Witness.lean) · [PDF](../../../theorems/analysis/analysis-calculus-linederiv-basic-a803858d9db9dec2/Finding.pdf)
 - [Analysis.Real.Pi.Wallis](../../../theorems/analysis/analysis-real-pi-wallis-76dae9578ec4ce35/README.md) · [Lean proof](../../../theorems/analysis/analysis-real-pi-wallis-76dae9578ec4ce35/Witness.lean) · [PDF](../../../theorems/analysis/analysis-real-pi-wallis-76dae9578ec4ce35/Finding.pdf)
+- [Analysis.BoxIntegral.Partition.Basic](../../../theorems/analysis/analysis-boxintegral-partition-basic-fc350963003ecf5b/README.md) · [Lean proof](../../../theorems/analysis/analysis-boxintegral-partition-basic-fc350963003ecf5b/Witness.lean) · [PDF](../../../theorems/analysis/analysis-boxintegral-partition-basic-fc350963003ecf5b/Finding.pdf)

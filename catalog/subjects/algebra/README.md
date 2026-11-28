@@ -2,7 +2,7 @@
 
 [Archive](../../../README.md)
 
-Page 1 · entries 1–12
+Page 1 · entries 1–13
 
 - [Algebra.Algebra.Basic](../../../theorems/algebra/algebra-algebra-basic-73e3d8078378d29f/README.md) · [Lean proof](../../../theorems/algebra/algebra-algebra-basic-73e3d8078378d29f/Witness.lean) · [PDF](../../../theorems/algebra/algebra-algebra-basic-73e3d8078378d29f/Finding.pdf)
 - [Algebra.DirectSum.Basic](../../../theorems/algebra/algebra-directsum-basic-5631319160cd3e3b/README.md) · [Lean proof](../../../theorems/algebra/algebra-directsum-basic-5631319160cd3e3b/Witness.lean) · [PDF](../../../theorems/algebra/algebra-directsum-basic-5631319160cd3e3b/Finding.pdf)
@@ -16,3 +16,4 @@ Page 1 · entries 1–12
 - [Algebra.GCDMonoid.Basic](../../../theorems/algebra/algebra-gcdmonoid-basic-b1df4faccaf14aab/README.md) · [Lean proof](../../../theorems/algebra/algebra-gcdmonoid-basic-b1df4faccaf14aab/Witness.lean) · [PDF](../../../theorems/algebra/algebra-gcdmonoid-basic-b1df4faccaf14aab/Finding.pdf)
 - [Algebra.GCDMonoid.Basic](../../../theorems/algebra/algebra-gcdmonoid-basic-bf0c708800789c7f/README.md) · [Lean proof](../../../theorems/algebra/algebra-gcdmonoid-basic-bf0c708800789c7f/Witness.lean) · [PDF](../../../theorems/algebra/algebra-gcdmonoid-basic-bf0c708800789c7f/Finding.pdf)
 - [Algebra.Notation.Pi.Basic](../../../theorems/algebra/algebra-notation-pi-basic-25e1333c37ebb2fb/README.md) · [Lean proof](../../../theorems/algebra/algebra-notation-pi-basic-25e1333c37ebb2fb/Witness.lean) · [PDF](../../../theorems/algebra/algebra-notation-pi-basic-25e1333c37ebb2fb/Finding.pdf)
+- [Algebra.Order.AbsoluteValue.Basic](../../../theorems/algebra/algebra-order-absolutevalue-basic-ecd468db0f0f17c6/README.md) · [Lean proof](../../../theorems/algebra/algebra-order-absolutevalue-basic-ecd468db0f0f17c6/Witness.lean) · [PDF](../../../theorems/algebra/algebra-order-absolutevalue-basic-ecd468db0f0f17c6/Finding.pdf)

@@ -1,12 +1,12 @@
 # Grand Architect — Lean-checked mathematical findings
 
-**5122 verified theorems** across **60 subjects**. Of these, **821** have an indexed, explicit counterexample.
+**5124 verified theorems** across **60 subjects**. Of these, **821** have an indexed, explicit counterexample.
 
 [Browse counterexamples and the claims they refute](catalog/counterexamples/README.md) · [Latest page](catalog/counterexamples/page-0017.md)
 
 Each finding has a formal statement and a Lean proof. Each counterexample links to the same theorem from both its subject and the counterexample index.
 
-**5122 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/analysis/analysis-real-hyperreal-9abf395b2bab6524/Finding.pdf).
+**5124 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/combinatorics/combinatorics-enumerative-dyckword-fed6c6c2d6c0ca10/Finding.pdf).
 
 ## Browse by subject
 
@@ -22,7 +22,7 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | [Category theory](catalog/subjects/category-theory/README.md) | 7 | 0 |
 | [Coding theory and inverse problems](catalog/subjects/coding-theory-and-inverse-problems/README.md) · [Latest page](catalog/subjects/coding-theory-and-inverse-problems/page-0005.md) | 201 | 0 |
 | [Combinatorial design theory](catalog/subjects/combinatorial-design-theory/README.md) | 22 | 0 |
-| [Combinatorics](catalog/subjects/combinatorics/README.md) | 10 | 0 |
+| [Combinatorics](catalog/subjects/combinatorics/README.md) | 11 | 0 |
 | [Complex analysis](catalog/subjects/complex-analysis/README.md) | 3 | 0 |
 | [Complex dynamics](catalog/subjects/complex-dynamics/README.md) · [Latest page](catalog/subjects/complex-dynamics/page-0003.md) | 109 | 0 |
 | [Computability](catalog/subjects/computability/README.md) | 21 | 0 |
@@ -62,7 +62,7 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | [Numerical analysis](catalog/subjects/numerical-analysis/README.md) · [Latest page](catalog/subjects/numerical-analysis/page-0002.md) | 88 | 0 |
 | [Order theory](catalog/subjects/order-theory/README.md) | 23 | 0 |
 | [Probability](catalog/subjects/probability/README.md) · [Latest page](catalog/subjects/probability/page-0005.md) | 215 | 0 |
-| [Ramsey theory](catalog/subjects/ramsey-theory/README.md) · [Latest page](catalog/subjects/ramsey-theory/page-0004.md) | 160 | 0 |
+| [Ramsey theory](catalog/subjects/ramsey-theory/README.md) · [Latest page](catalog/subjects/ramsey-theory/page-0004.md) | 161 | 0 |
 | [Recurrence relations](catalog/subjects/recurrence-relations/README.md) | 12 | 0 |
 | [Representation theory](catalog/subjects/representation-theory/README.md) | 4 | 0 |
 | [Ring theory](catalog/subjects/ring-theory/README.md) | 13 | 0 |

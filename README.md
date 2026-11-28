@@ -1,12 +1,12 @@
 # Grand Architect — Lean-checked mathematical findings
 
-**5482 verified theorems** across **65 subjects**. Of these, **840** have an indexed, explicit counterexample.
+**5483 verified theorems** across **65 subjects**. Of these, **840** have an indexed, explicit counterexample.
 
 [Browse counterexamples and the claims they refute](catalog/counterexamples/README.md) · [Latest page](catalog/counterexamples/page-0017.md)
 
 Each finding has a formal statement and a Lean proof. Each counterexample links to the same theorem from both its subject and the counterexample index.
 
-**5482 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/analysis-on-manifolds/geometry-manifold-localinvariantproperties-4fd64b329ef43290/Finding.pdf).
+**5483 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/inner-product-spaces/analysis-innerproductspace-euclideandist-05719a2dc109102e/Finding.pdf).
 
 ## Browse by subject
 
@@ -49,7 +49,7 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | [Harmonic analysis](catalog/subjects/harmonic-analysis/README.md) · [Latest page](catalog/subjects/harmonic-analysis/page-0003.md) | 141 | 141 |
 | [Harmonic analysis on binary words](catalog/subjects/harmonic-analysis-on-binary-words/README.md) · [Latest page](catalog/subjects/harmonic-analysis-on-binary-words/page-0014.md) | 669 | 0 |
 | [Information theory](catalog/subjects/information-theory/README.md) | 8 | 0 |
-| [Inner product spaces](catalog/subjects/inner-product-spaces/README.md) | 4 | 0 |
+| [Inner product spaces](catalog/subjects/inner-product-spaces/README.md) | 5 | 0 |
 | [L-functions](catalog/subjects/l-functions/README.md) | 1 | 0 |
 | [Lattice theory](catalog/subjects/lattice-theory/README.md) · [Latest page](catalog/subjects/lattice-theory/page-0003.md) | 142 | 142 |
 | [Linear algebra](catalog/subjects/linear-algebra/README.md) · [Latest page](catalog/subjects/linear-algebra/page-0006.md) | 288 | 0 |

@@ -1,12 +1,12 @@
 # Grand Architect — Lean-checked mathematical findings
 
-**5252 verified theorems** across **63 subjects**. Of these, **826** have an indexed, explicit counterexample.
+**5254 verified theorems** across **63 subjects**. Of these, **827** have an indexed, explicit counterexample.
 
 [Browse counterexamples and the claims they refute](catalog/counterexamples/README.md) · [Latest page](catalog/counterexamples/page-0017.md)
 
 Each finding has a formal statement and a Lean proof. Each counterexample links to the same theorem from both its subject and the counterexample index.
 
-**5252 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/discrete-dynamics/finite-collatz-first-hit-times-d08d47c58547f684/Finding.pdf).
+**5254 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/linear-algebra/binary-ranks-of-two-incidence-matrices-f21d5ade2dc3c435/Finding.pdf).
 
 ## Browse by subject
 
@@ -16,7 +16,7 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | [Algebra](catalog/subjects/algebra/README.md) | 15 | 0 |
 | [Algebraic geometry](catalog/subjects/algebraic-geometry/README.md) | 5 | 0 |
 | [Algebraic graph theory](catalog/subjects/algebraic-graph-theory/README.md) · [Latest page](catalog/subjects/algebraic-graph-theory/page-0009.md) | 406 | 0 |
-| [Algebraic topology](catalog/subjects/algebraic-topology/README.md) · [Latest page](catalog/subjects/algebraic-topology/page-0003.md) | 142 | 139 |
+| [Algebraic topology](catalog/subjects/algebraic-topology/README.md) · [Latest page](catalog/subjects/algebraic-topology/page-0003.md) | 143 | 140 |
 | [Analysis](catalog/subjects/analysis/README.md) | 9 | 0 |
 | [Analysis on manifolds](catalog/subjects/analysis-on-manifolds/README.md) | 3 | 0 |
 | [Category theory](catalog/subjects/category-theory/README.md) | 9 | 0 |
@@ -51,7 +51,7 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | [Inner product spaces](catalog/subjects/inner-product-spaces/README.md) | 4 | 0 |
 | [L-functions](catalog/subjects/l-functions/README.md) | 1 | 0 |
 | [Lattice theory](catalog/subjects/lattice-theory/README.md) · [Latest page](catalog/subjects/lattice-theory/page-0003.md) | 140 | 140 |
-| [Linear algebra](catalog/subjects/linear-algebra/README.md) · [Latest page](catalog/subjects/linear-algebra/page-0006.md) | 282 | 0 |
+| [Linear algebra](catalog/subjects/linear-algebra/README.md) · [Latest page](catalog/subjects/linear-algebra/page-0006.md) | 283 | 0 |
 | [Locally convex spaces](catalog/subjects/locally-convex-spaces/README.md) | 2 | 0 |
 | [Logic](catalog/subjects/logic/README.md) | 8 | 0 |
 | [Mathematical structures](catalog/subjects/mathematical-structures/README.md) | 13 | 0 |

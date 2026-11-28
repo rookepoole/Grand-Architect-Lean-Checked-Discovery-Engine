@@ -1,23 +1,23 @@
 # Grand Architect — Lean-checked mathematical findings
 
-**5414 verified theorems** across **64 subjects**. Of these, **835** have an indexed, explicit counterexample.
+**5416 verified theorems** across **64 subjects**. Of these, **835** have an indexed, explicit counterexample.
 
 [Browse counterexamples and the claims they refute](catalog/counterexamples/README.md) · [Latest page](catalog/counterexamples/page-0017.md)
 
 Each finding has a formal statement and a Lean proof. Each counterexample links to the same theorem from both its subject and the counterexample index.
 
-**5414 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/theorems-and-reductions/reduction-order-comparison-complexitytheory-p-eq-bpp-7c90f719fac567ed/Finding.pdf).
+**5416 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/analysis/analysis-real-hyperreal-108cd3591460e4f0/Finding.pdf).
 
 ## Browse by subject
 
 | Subject | Theorems | Counterexamples |
 | --- | ---: | ---: |
-| [Additive number theory](catalog/subjects/additive-number-theory/README.md) | 25 | 0 |
+| [Additive number theory](catalog/subjects/additive-number-theory/README.md) | 26 | 0 |
 | [Algebra](catalog/subjects/algebra/README.md) | 16 | 0 |
 | [Algebraic geometry](catalog/subjects/algebraic-geometry/README.md) | 8 | 0 |
 | [Algebraic graph theory](catalog/subjects/algebraic-graph-theory/README.md) · [Latest page](catalog/subjects/algebraic-graph-theory/page-0009.md) | 410 | 0 |
 | [Algebraic topology](catalog/subjects/algebraic-topology/README.md) · [Latest page](catalog/subjects/algebraic-topology/page-0003.md) | 144 | 141 |
-| [Analysis](catalog/subjects/analysis/README.md) | 16 | 0 |
+| [Analysis](catalog/subjects/analysis/README.md) | 17 | 0 |
 | [Analysis on manifolds](catalog/subjects/analysis-on-manifolds/README.md) | 4 | 0 |
 | [Category theory](catalog/subjects/category-theory/README.md) | 11 | 0 |
 | [Coding theory and inverse problems](catalog/subjects/coding-theory-and-inverse-problems/README.md) · [Latest page](catalog/subjects/coding-theory-and-inverse-problems/page-0005.md) | 204 | 0 |

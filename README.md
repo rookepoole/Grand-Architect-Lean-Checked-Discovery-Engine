@@ -1,12 +1,12 @@
 # Grand Architect — Lean-checked mathematical findings
 
-**1190 verified theorems** across **49 subjects**. Of these, **197** have an indexed, explicit counterexample.
+**1192 verified theorems** across **49 subjects**. Of these, **197** have an indexed, explicit counterexample.
 
 [Browse counterexamples and the claims they refute](catalog/counterexamples/README.md) · [Latest page](catalog/counterexamples/page-0004.md)
 
 Each finding has a formal statement and a Lean proof. Each counterexample links to the same theorem from both its subject and the counterexample index.
 
-**1190 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/algebraic-graph-theory/rooted-closed-walks-in-two-incidence-graphs-d900e5ee62f543b8/Finding.pdf).
+**1192 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/discrete-dynamics-and-probability/orbit-return-times-and-walk-endpoint-counts-96bc6c660bd26d9f/Finding.pdf).
 
 ## Browse by subject
 
@@ -29,9 +29,9 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | [Convex geometry and analysis](catalog/subjects/convex-geometry-and-analysis/README.md) | 1 | 0 |
 | [Diffeology](catalog/subjects/diffeology/README.md) | 1 | 0 |
 | [Discrete dynamics](catalog/subjects/discrete-dynamics/README.md) · [Latest page](catalog/subjects/discrete-dynamics/page-0002.md) | 72 | 0 |
-| [Discrete dynamics and probability](catalog/subjects/discrete-dynamics-and-probability/README.md) | 23 | 0 |
+| [Discrete dynamics and probability](catalog/subjects/discrete-dynamics-and-probability/README.md) | 24 | 0 |
 | [Discrete geometry](catalog/subjects/discrete-geometry/README.md) · [Latest page](catalog/subjects/discrete-geometry/page-0002.md) | 73 | 0 |
-| [Discrete metric geometry](catalog/subjects/discrete-metric-geometry/README.md) · [Latest page](catalog/subjects/discrete-metric-geometry/page-0003.md) | 149 | 0 |
+| [Discrete metric geometry](catalog/subjects/discrete-metric-geometry/README.md) · [Latest page](catalog/subjects/discrete-metric-geometry/page-0003.md) | 150 | 0 |
 | [Discrete optimization](catalog/subjects/discrete-optimization/README.md) | 33 | 33 |
 | [Discrete tomography](catalog/subjects/discrete-tomography/README.md) | 32 | 32 |
 | [Field theory](catalog/subjects/field-theory/README.md) | 1 | 0 |

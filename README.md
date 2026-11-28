@@ -1,12 +1,12 @@
 # Grand Architect — Lean-checked mathematical findings
 
-**1795 verified theorems** across **53 subjects**. Of these, **286** have an indexed, explicit counterexample.
+**1797 verified theorems** across **53 subjects**. Of these, **287** have an indexed, explicit counterexample.
 
 [Browse counterexamples and the claims they refute](catalog/counterexamples/README.md) · [Latest page](catalog/counterexamples/page-0006.md)
 
 Each finding has a formal statement and a Lean proof. Each counterexample links to the same theorem from both its subject and the counterexample index.
 
-**1795 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/group-theory/dihedral-orbits-of-binary-words-f9299ba2cd972a0a/Finding.pdf).
+**1797 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/discrete-optimization/optimal-value-of-a-finite-knapsack-problem-b69b2feb5e36775e/Finding.pdf).
 
 ## Browse by subject
 
@@ -32,8 +32,8 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | [Discrete dynamics](catalog/subjects/discrete-dynamics/README.md) · [Latest page](catalog/subjects/discrete-dynamics/page-0003.md) | 107 | 0 |
 | [Discrete dynamics and probability](catalog/subjects/discrete-dynamics-and-probability/README.md) | 36 | 0 |
 | [Discrete geometry](catalog/subjects/discrete-geometry/README.md) · [Latest page](catalog/subjects/discrete-geometry/page-0002.md) | 90 | 0 |
-| [Discrete metric geometry](catalog/subjects/discrete-metric-geometry/README.md) · [Latest page](catalog/subjects/discrete-metric-geometry/page-0005.md) | 230 | 0 |
-| [Discrete optimization](catalog/subjects/discrete-optimization/README.md) | 47 | 47 |
+| [Discrete metric geometry](catalog/subjects/discrete-metric-geometry/README.md) · [Latest page](catalog/subjects/discrete-metric-geometry/page-0005.md) | 231 | 0 |
+| [Discrete optimization](catalog/subjects/discrete-optimization/README.md) | 48 | 48 |
 | [Discrete tomography](catalog/subjects/discrete-tomography/README.md) | 47 | 47 |
 | [Dynamics](catalog/subjects/dynamics/README.md) | 2 | 0 |
 | [Field theory](catalog/subjects/field-theory/README.md) | 2 | 0 |

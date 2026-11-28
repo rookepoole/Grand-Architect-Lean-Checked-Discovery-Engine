@@ -2,7 +2,7 @@
 
 [Archive](../../../README.md)
 
-Page 1 · entries 1–7
+Page 1 · entries 1–9
 
 - [CategoryTheory.MorphismProperty.Basic](../../../theorems/category-theory/categorytheory-morphismproperty-basic-1e5d32a436760154/README.md) · [Lean proof](../../../theorems/category-theory/categorytheory-morphismproperty-basic-1e5d32a436760154/Witness.lean) · [PDF](../../../theorems/category-theory/categorytheory-morphismproperty-basic-1e5d32a436760154/Finding.pdf)
 - [CategoryTheory.Center.Basic](../../../theorems/category-theory/categorytheory-center-basic-6c6d25a333cdbf8e/README.md) · [Lean proof](../../../theorems/category-theory/categorytheory-center-basic-6c6d25a333cdbf8e/Witness.lean) · [PDF](../../../theorems/category-theory/categorytheory-center-basic-6c6d25a333cdbf8e/Finding.pdf)
@@ -11,3 +11,5 @@ Page 1 · entries 1–7
 - [CategoryTheory.Generator.Basic](../../../theorems/category-theory/categorytheory-generator-basic-c2d86daf7d87055e/README.md) · [Lean proof](../../../theorems/category-theory/categorytheory-generator-basic-c2d86daf7d87055e/Witness.lean) · [PDF](../../../theorems/category-theory/categorytheory-generator-basic-c2d86daf7d87055e/Finding.pdf)
 - [CategoryTheory.LiftingProperties.Basic](../../../theorems/category-theory/categorytheory-liftingproperties-basic-33b6a5c918e847d6/README.md) · [Lean proof](../../../theorems/category-theory/categorytheory-liftingproperties-basic-33b6a5c918e847d6/Witness.lean) · [PDF](../../../theorems/category-theory/categorytheory-liftingproperties-basic-33b6a5c918e847d6/Finding.pdf)
 - [CategoryTheory.LiftingProperties.Basic](../../../theorems/category-theory/categorytheory-liftingproperties-basic-b4b2c0cbd1d0d4ea/README.md) · [Lean proof](../../../theorems/category-theory/categorytheory-liftingproperties-basic-b4b2c0cbd1d0d4ea/Witness.lean) · [PDF](../../../theorems/category-theory/categorytheory-liftingproperties-basic-b4b2c0cbd1d0d4ea/Finding.pdf)
+- [CategoryTheory.Localization.DerivabilityStructure.Basic](../../../theorems/category-theory/categorytheory-localization-derivabilitystructure-basic-8029900e5a7c5c65/README.md) · [Lean proof](../../../theorems/category-theory/categorytheory-localization-derivabilitystructure-basic-8029900e5a7c5c65/Witness.lean) · [PDF](../../../theorems/category-theory/categorytheory-localization-derivabilitystructure-basic-8029900e5a7c5c65/Finding.pdf)
+- [CategoryTheory.Localization.DerivabilityStructure.Basic](../../../theorems/category-theory/categorytheory-localization-derivabilitystructure-basic-5f146a2d0c863f7e/README.md) · [Lean proof](../../../theorems/category-theory/categorytheory-localization-derivabilitystructure-basic-5f146a2d0c863f7e/Witness.lean) · [PDF](../../../theorems/category-theory/categorytheory-localization-derivabilitystructure-basic-5f146a2d0c863f7e/Finding.pdf)

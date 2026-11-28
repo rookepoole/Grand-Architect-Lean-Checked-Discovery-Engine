@@ -1,12 +1,12 @@
 # Grand Architect — Lean-checked mathematical findings
 
-**1681 verified theorems** across **51 subjects**. Of these, **268** have an indexed, explicit counterexample.
+**1685 verified theorems** across **52 subjects**. Of these, **269** have an indexed, explicit counterexample.
 
 [Browse counterexamples and the claims they refute](catalog/counterexamples/README.md) · [Latest page](catalog/counterexamples/page-0006.md)
 
 Each finding has a formal statement and a Lean proof. Each counterexample links to the same theorem from both its subject and the counterexample index.
 
-**1681 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/ramsey-theory/monochromatic-five-sets-in-cyclic-colorings-04102cc587e8cd2e/Finding.pdf).
+**1685 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/algebraic-graph-theory/rooted-closed-walks-in-two-incidence-graphs-9af5e0d48fb77752/Finding.pdf).
 
 ## Browse by subject
 
@@ -15,7 +15,7 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | [Additive number theory](catalog/subjects/additive-number-theory/README.md) | 12 | 0 |
 | [Algebra](catalog/subjects/algebra/README.md) | 1 | 0 |
 | [Algebraic geometry](catalog/subjects/algebraic-geometry/README.md) | 2 | 0 |
-| [Algebraic graph theory](catalog/subjects/algebraic-graph-theory/README.md) · [Latest page](catalog/subjects/algebraic-graph-theory/page-0003.md) | 132 | 0 |
+| [Algebraic graph theory](catalog/subjects/algebraic-graph-theory/README.md) · [Latest page](catalog/subjects/algebraic-graph-theory/page-0003.md) | 133 | 0 |
 | [Algebraic topology](catalog/subjects/algebraic-topology/README.md) | 46 | 45 |
 | [Analysis](catalog/subjects/analysis/README.md) | 1 | 0 |
 | [Analysis on manifolds](catalog/subjects/analysis-on-manifolds/README.md) | 1 | 0 |
@@ -33,15 +33,16 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | [Discrete dynamics and probability](catalog/subjects/discrete-dynamics-and-probability/README.md) | 33 | 0 |
 | [Discrete geometry](catalog/subjects/discrete-geometry/README.md) · [Latest page](catalog/subjects/discrete-geometry/page-0002.md) | 86 | 0 |
 | [Discrete metric geometry](catalog/subjects/discrete-metric-geometry/README.md) · [Latest page](catalog/subjects/discrete-metric-geometry/page-0005.md) | 220 | 0 |
-| [Discrete optimization](catalog/subjects/discrete-optimization/README.md) | 44 | 44 |
+| [Discrete optimization](catalog/subjects/discrete-optimization/README.md) | 45 | 45 |
 | [Discrete tomography](catalog/subjects/discrete-tomography/README.md) | 44 | 44 |
+| [Dynamics](catalog/subjects/dynamics/README.md) | 1 | 0 |
 | [Field theory](catalog/subjects/field-theory/README.md) | 2 | 0 |
 | [Fourier analysis](catalog/subjects/fourier-analysis/README.md) | 1 | 0 |
 | [Game theory](catalog/subjects/game-theory/README.md) | 44 | 0 |
 | [Geometry](catalog/subjects/geometry/README.md) | 2 | 0 |
 | [Group theory](catalog/subjects/group-theory/README.md) | 49 | 0 |
 | [Harmonic analysis](catalog/subjects/harmonic-analysis/README.md) | 45 | 45 |
-| [Harmonic analysis on binary words](catalog/subjects/harmonic-analysis-on-binary-words/README.md) · [Latest page](catalog/subjects/harmonic-analysis-on-binary-words/page-0004.md) | 179 | 0 |
+| [Harmonic analysis on binary words](catalog/subjects/harmonic-analysis-on-binary-words/README.md) · [Latest page](catalog/subjects/harmonic-analysis-on-binary-words/page-0004.md) | 180 | 0 |
 | [Information theory](catalog/subjects/information-theory/README.md) | 2 | 0 |
 | [Lattice theory](catalog/subjects/lattice-theory/README.md) | 45 | 45 |
 | [Linear algebra](catalog/subjects/linear-algebra/README.md) · [Latest page](catalog/subjects/linear-algebra/page-0002.md) | 91 | 0 |

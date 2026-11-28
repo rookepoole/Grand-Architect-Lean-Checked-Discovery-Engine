@@ -1,12 +1,12 @@
 # Grand Architect — Lean-checked mathematical findings
 
-**5082 verified theorems** across **58 subjects**. Of these, **818** have an indexed, explicit counterexample.
+**5084 verified theorems** across **58 subjects**. Of these, **819** have an indexed, explicit counterexample.
 
 [Browse counterexamples and the claims they refute](catalog/counterexamples/README.md) · [Latest page](catalog/counterexamples/page-0017.md)
 
 Each finding has a formal statement and a Lean proof. Each counterexample links to the same theorem from both its subject and the counterexample index.
 
-**5082 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/algebraic-graph-theory/rooted-closed-walks-in-two-incidence-graphs-e9edc2a580493cf4/Finding.pdf).
+**5084 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/harmonic-analysis/cyclic-pair-correlations-and-triple-intersections-dd9297021a293a12/Finding.pdf).
 
 ## Browse by subject
 
@@ -32,7 +32,7 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | [Discrete dynamics](catalog/subjects/discrete-dynamics/README.md) · [Latest page](catalog/subjects/discrete-dynamics/page-0006.md) | 270 | 0 |
 | [Discrete dynamics and probability](catalog/subjects/discrete-dynamics-and-probability/README.md) · [Latest page](catalog/subjects/discrete-dynamics-and-probability/page-0003.md) | 110 | 0 |
 | [Discrete geometry](catalog/subjects/discrete-geometry/README.md) · [Latest page](catalog/subjects/discrete-geometry/page-0004.md) | 190 | 0 |
-| [Discrete metric geometry](catalog/subjects/discrete-metric-geometry/README.md) · [Latest page](catalog/subjects/discrete-metric-geometry/page-0019.md) | 914 | 0 |
+| [Discrete metric geometry](catalog/subjects/discrete-metric-geometry/README.md) · [Latest page](catalog/subjects/discrete-metric-geometry/page-0019.md) | 915 | 0 |
 | [Discrete optimization](catalog/subjects/discrete-optimization/README.md) · [Latest page](catalog/subjects/discrete-optimization/page-0003.md) | 138 | 138 |
 | [Discrete tomography](catalog/subjects/discrete-tomography/README.md) · [Latest page](catalog/subjects/discrete-tomography/page-0003.md) | 129 | 129 |
 | [Dynamics](catalog/subjects/dynamics/README.md) | 3 | 0 |
@@ -42,7 +42,7 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | [Game theory](catalog/subjects/game-theory/README.md) · [Latest page](catalog/subjects/game-theory/page-0003.md) | 138 | 0 |
 | [Geometry](catalog/subjects/geometry/README.md) | 3 | 0 |
 | [Group theory](catalog/subjects/group-theory/README.md) · [Latest page](catalog/subjects/group-theory/page-0003.md) | 145 | 0 |
-| [Harmonic analysis](catalog/subjects/harmonic-analysis/README.md) · [Latest page](catalog/subjects/harmonic-analysis/page-0003.md) | 137 | 137 |
+| [Harmonic analysis](catalog/subjects/harmonic-analysis/README.md) · [Latest page](catalog/subjects/harmonic-analysis/page-0003.md) | 138 | 138 |
 | [Harmonic analysis on binary words](catalog/subjects/harmonic-analysis-on-binary-words/README.md) · [Latest page](catalog/subjects/harmonic-analysis-on-binary-words/page-0013.md) | 644 | 0 |
 | [Information theory](catalog/subjects/information-theory/README.md) | 2 | 0 |
 | [Inner product spaces](catalog/subjects/inner-product-spaces/README.md) | 1 | 0 |

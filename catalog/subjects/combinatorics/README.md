@@ -2,8 +2,9 @@
 
 [Archive](../../../README.md)
 
-Page 1 · entries 1–3
+Page 1 · entries 1–4
 
 - [Combinatorics.Colex](../../../theorems/combinatorics/combinatorics-colex-b541cc414a0ec5bf/README.md) · [Lean proof](../../../theorems/combinatorics/combinatorics-colex-b541cc414a0ec5bf/Witness.lean) · [PDF](../../../theorems/combinatorics/combinatorics-colex-b541cc414a0ec5bf/Finding.pdf)
 - [Combinatorics.SimpleGraph.Basic](../../../theorems/combinatorics/combinatorics-simplegraph-basic-c0815c88f6749f77/README.md) · [Lean proof](../../../theorems/combinatorics/combinatorics-simplegraph-basic-c0815c88f6749f77/Witness.lean) · [PDF](../../../theorems/combinatorics/combinatorics-simplegraph-basic-c0815c88f6749f77/Finding.pdf)
 - [Combinatorics.Graph.Basic](../../../theorems/combinatorics/combinatorics-graph-basic-42f064c946c16fa7/README.md) · [Lean proof](../../../theorems/combinatorics/combinatorics-graph-basic-42f064c946c16fa7/Witness.lean) · [PDF](../../../theorems/combinatorics/combinatorics-graph-basic-42f064c946c16fa7/Finding.pdf)
+- [Combinatorics.Graph.Basic](../../../theorems/combinatorics/combinatorics-graph-basic-bdaafdbcd2ca4157/README.md) · [Lean proof](../../../theorems/combinatorics/combinatorics-graph-basic-bdaafdbcd2ca4157/Witness.lean) · [PDF](../../../theorems/combinatorics/combinatorics-graph-basic-bdaafdbcd2ca4157/Finding.pdf)

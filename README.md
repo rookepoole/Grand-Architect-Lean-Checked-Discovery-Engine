@@ -1,12 +1,12 @@
 # Grand Architect — Lean-checked mathematical findings
 
-**963 verified theorems** across **47 subjects**. Of these, **166** have an indexed, explicit counterexample.
+**965 verified theorems** across **47 subjects**. Of these, **166** have an indexed, explicit counterexample.
 
 [Browse counterexamples and the claims they refute](catalog/counterexamples/README.md) · [Latest page](catalog/counterexamples/page-0004.md)
 
 Each finding has a formal statement and a Lean proof. Each counterexample links to the same theorem from both its subject and the counterexample index.
 
-**963 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/numerical-analysis/expansion-for-the-explicit-midpoint-rule-49357d6f381ac8dd/Finding.pdf).
+**965 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/group-theory/dihedral-orbits-of-binary-words-c7eb9da0ed7fe21b/Finding.pdf).
 
 ## Browse by subject
 
@@ -36,9 +36,9 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | [Fourier analysis](catalog/subjects/fourier-analysis/README.md) | 1 | 0 |
 | [Game theory](catalog/subjects/game-theory/README.md) | 27 | 0 |
 | [Geometry](catalog/subjects/geometry/README.md) | 2 | 0 |
-| [Group theory](catalog/subjects/group-theory/README.md) | 27 | 0 |
+| [Group theory](catalog/subjects/group-theory/README.md) | 28 | 0 |
 | [Harmonic analysis](catalog/subjects/harmonic-analysis/README.md) | 28 | 28 |
-| [Harmonic analysis on binary words](catalog/subjects/harmonic-analysis-on-binary-words/README.md) · [Latest page](catalog/subjects/harmonic-analysis-on-binary-words/page-0002.md) | 78 | 0 |
+| [Harmonic analysis on binary words](catalog/subjects/harmonic-analysis-on-binary-words/README.md) · [Latest page](catalog/subjects/harmonic-analysis-on-binary-words/page-0002.md) | 79 | 0 |
 | [Information theory](catalog/subjects/information-theory/README.md) | 2 | 0 |
 | [Lattice theory](catalog/subjects/lattice-theory/README.md) | 28 | 28 |
 | [Linear algebra](catalog/subjects/linear-algebra/README.md) | 45 | 0 |

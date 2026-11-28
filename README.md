@@ -1,19 +1,19 @@
 # Grand Architect — Lean-checked mathematical findings
 
-**5214 verified theorems** across **63 subjects**. Of these, **823** have an indexed, explicit counterexample.
+**5215 verified theorems** across **63 subjects**. Of these, **823** have an indexed, explicit counterexample.
 
 [Browse counterexamples and the claims they refute](catalog/counterexamples/README.md) · [Latest page](catalog/counterexamples/page-0017.md)
 
 Each finding has a formal statement and a Lean proof. Each counterexample links to the same theorem from both its subject and the counterexample index.
 
-**5214 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/discrete-metric-geometry/nearest-hamming-distances-to-a-perturbed-binary-word-8c96ec8f96bdf001/Finding.pdf).
+**5215 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/algebra/algebra-quadraticalgebra-basic-9af3febe894dcad9/Finding.pdf).
 
 ## Browse by subject
 
 | Subject | Theorems | Counterexamples |
 | --- | ---: | ---: |
 | [Additive number theory](catalog/subjects/additive-number-theory/README.md) | 16 | 0 |
-| [Algebra](catalog/subjects/algebra/README.md) | 13 | 0 |
+| [Algebra](catalog/subjects/algebra/README.md) | 14 | 0 |
 | [Algebraic geometry](catalog/subjects/algebraic-geometry/README.md) | 5 | 0 |
 | [Algebraic graph theory](catalog/subjects/algebraic-graph-theory/README.md) · [Latest page](catalog/subjects/algebraic-graph-theory/page-0009.md) | 405 | 0 |
 | [Algebraic topology](catalog/subjects/algebraic-topology/README.md) · [Latest page](catalog/subjects/algebraic-topology/page-0003.md) | 142 | 139 |

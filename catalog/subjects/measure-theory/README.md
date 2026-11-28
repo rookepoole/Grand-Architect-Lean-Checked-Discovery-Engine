@@ -2,7 +2,7 @@
 
 [Archive](../../../README.md)
 
-Page 1 · entries 1–14
+Page 1 · entries 1–15
 
 - [MeasureTheory.MeasurableSpace.Basic](../../../theorems/measure-theory/measuretheory-measurablespace-basic-30149a62a680620b/README.md) · [Lean proof](../../../theorems/measure-theory/measuretheory-measurablespace-basic-30149a62a680620b/Witness.lean) · [PDF](../../../theorems/measure-theory/measuretheory-measurablespace-basic-30149a62a680620b/Finding.pdf)
 - [MeasureTheory.Covering.Besicovitch](../../../theorems/measure-theory/measuretheory-covering-besicovitch-d38a9c05498454c2/README.md) · [Lean proof](../../../theorems/measure-theory/measuretheory-covering-besicovitch-d38a9c05498454c2/Witness.lean) · [PDF](../../../theorems/measure-theory/measuretheory-covering-besicovitch-d38a9c05498454c2/Finding.pdf)
@@ -18,3 +18,4 @@ Page 1 · entries 1–14
 - [MeasureTheory.Integral.Lebesgue.Basic](../../../theorems/measure-theory/measuretheory-integral-lebesgue-basic-f7252d4d1a4ff85f/README.md) · [Lean proof](../../../theorems/measure-theory/measuretheory-integral-lebesgue-basic-f7252d4d1a4ff85f/Witness.lean) · [PDF](../../../theorems/measure-theory/measuretheory-integral-lebesgue-basic-f7252d4d1a4ff85f/Finding.pdf)
 - [MeasureTheory.MeasurableSpace.CountablyGenerated](../../../theorems/measure-theory/measuretheory-measurablespace-countablygenerated-e3a148e874168569/README.md) · [Lean proof](../../../theorems/measure-theory/measuretheory-measurablespace-countablygenerated-e3a148e874168569/Witness.lean) · [PDF](../../../theorems/measure-theory/measuretheory-measurablespace-countablygenerated-e3a148e874168569/Finding.pdf)
 - [MeasureTheory.Measure.Hausdorff](../../../theorems/measure-theory/measuretheory-measure-hausdorff-35fa34b78b04baa1/README.md) · [Lean proof](../../../theorems/measure-theory/measuretheory-measure-hausdorff-35fa34b78b04baa1/Witness.lean) · [PDF](../../../theorems/measure-theory/measuretheory-measure-hausdorff-35fa34b78b04baa1/Finding.pdf)
+- [MeasureTheory.VectorMeasure.Decomposition.Jordan](../../../theorems/measure-theory/measuretheory-vectormeasure-decomposition-jordan-b8419121d05667a6/README.md) · [Lean proof](../../../theorems/measure-theory/measuretheory-vectormeasure-decomposition-jordan-b8419121d05667a6/Witness.lean) · [PDF](../../../theorems/measure-theory/measuretheory-vectormeasure-decomposition-jordan-b8419121d05667a6/Finding.pdf)

@@ -1,12 +1,12 @@
 # Grand Architect — Lean-checked mathematical findings
 
-**5338 verified theorems** across **63 subjects**. Of these, **830** have an indexed, explicit counterexample.
+**5339 verified theorems** across **64 subjects**. Of these, **830** have an indexed, explicit counterexample.
 
 [Browse counterexamples and the claims they refute](catalog/counterexamples/README.md) · [Latest page](catalog/counterexamples/page-0017.md)
 
 Each finding has a formal statement and a Lean proof. Each counterexample links to the same theorem from both its subject and the counterexample index.
 
-**5338 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/algebraic-graph-theory/common-neighbor-counts-of-cyclic-incidence-graphs-9f363a6f53066417/Finding.pdf).
+**5339 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/p-adic-numbers/numbertheory-padics-padicval-basic-36f1e5c7d537369e/Finding.pdf).
 
 ## Browse by subject
 
@@ -75,6 +75,7 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | [Theorems and reductions](catalog/subjects/theorems-and-reductions/README.md) · [Latest page](catalog/subjects/theorems-and-reductions/page-0002.md) | 64 | 0 |
 | [Topology](catalog/subjects/topology/README.md) | 13 | 0 |
 | [Universal algebra](catalog/subjects/universal-algebra/README.md) | 13 | 0 |
+| [p-adic numbers](catalog/subjects/p-adic-numbers/README.md) | 1 | 0 |
 
 ## Checking a proof
 

@@ -1,12 +1,12 @@
 # Grand Architect — Lean-checked mathematical findings
 
-**2194 verified theorems** across **56 subjects**. Of these, **348** have an indexed, explicit counterexample.
+**2198 verified theorems** across **56 subjects**. Of these, **349** have an indexed, explicit counterexample.
 
 [Browse counterexamples and the claims they refute](catalog/counterexamples/README.md) · [Latest page](catalog/counterexamples/page-0007.md)
 
 Each finding has a formal statement and a Lean proof. Each counterexample links to the same theorem from both its subject and the counterexample index.
 
-**2194 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/complex-dynamics/escape-in-a-fixed-point-quadratic-iteration-fced9d1643c3fa22/Finding.pdf).
+**2198 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/linear-algebra/binary-ranks-of-two-incidence-matrices-a915c2e19dfbc7a3/Finding.pdf).
 
 ## Browse by subject
 
@@ -15,12 +15,12 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | [Additive number theory](catalog/subjects/additive-number-theory/README.md) | 12 | 0 |
 | [Algebra](catalog/subjects/algebra/README.md) | 3 | 0 |
 | [Algebraic geometry](catalog/subjects/algebraic-geometry/README.md) | 2 | 0 |
-| [Algebraic graph theory](catalog/subjects/algebraic-graph-theory/README.md) · [Latest page](catalog/subjects/algebraic-graph-theory/page-0004.md) | 172 | 0 |
+| [Algebraic graph theory](catalog/subjects/algebraic-graph-theory/README.md) · [Latest page](catalog/subjects/algebraic-graph-theory/page-0004.md) | 173 | 0 |
 | [Algebraic topology](catalog/subjects/algebraic-topology/README.md) · [Latest page](catalog/subjects/algebraic-topology/page-0002.md) | 59 | 58 |
 | [Analysis](catalog/subjects/analysis/README.md) | 1 | 0 |
 | [Analysis on manifolds](catalog/subjects/analysis-on-manifolds/README.md) | 2 | 0 |
 | [Category theory](catalog/subjects/category-theory/README.md) | 3 | 0 |
-| [Coding theory and inverse problems](catalog/subjects/coding-theory-and-inverse-problems/README.md) · [Latest page](catalog/subjects/coding-theory-and-inverse-problems/page-0002.md) | 94 | 0 |
+| [Coding theory and inverse problems](catalog/subjects/coding-theory-and-inverse-problems/README.md) · [Latest page](catalog/subjects/coding-theory-and-inverse-problems/page-0002.md) | 95 | 0 |
 | [Combinatorial design theory](catalog/subjects/combinatorial-design-theory/README.md) | 20 | 0 |
 | [Combinatorics](catalog/subjects/combinatorics/README.md) | 5 | 0 |
 | [Complex analysis](catalog/subjects/complex-analysis/README.md) | 1 | 0 |
@@ -46,8 +46,8 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | [Information theory](catalog/subjects/information-theory/README.md) | 2 | 0 |
 | [Inner product spaces](catalog/subjects/inner-product-spaces/README.md) | 1 | 0 |
 | [L-functions](catalog/subjects/l-functions/README.md) | 1 | 0 |
-| [Lattice theory](catalog/subjects/lattice-theory/README.md) · [Latest page](catalog/subjects/lattice-theory/page-0002.md) | 58 | 58 |
-| [Linear algebra](catalog/subjects/linear-algebra/README.md) · [Latest page](catalog/subjects/linear-algebra/page-0003.md) | 118 | 0 |
+| [Lattice theory](catalog/subjects/lattice-theory/README.md) · [Latest page](catalog/subjects/lattice-theory/page-0002.md) | 59 | 59 |
+| [Linear algebra](catalog/subjects/linear-algebra/README.md) · [Latest page](catalog/subjects/linear-algebra/page-0003.md) | 119 | 0 |
 | [Locally convex spaces](catalog/subjects/locally-convex-spaces/README.md) | 1 | 0 |
 | [Logic](catalog/subjects/logic/README.md) | 4 | 0 |
 | [Mathematical structures](catalog/subjects/mathematical-structures/README.md) | 8 | 0 |

@@ -2,8 +2,9 @@
 
 [Archive](../../../README.md)
 
-Page 1 · entries 1–3
+Page 1 · entries 1–4
 
 - [Topology.Maps.Basic](../../../theorems/topology/topology-maps-basic-09ddb9f2e51fd8a9/README.md) · [Lean proof](../../../theorems/topology/topology-maps-basic-09ddb9f2e51fd8a9/Witness.lean) · [PDF](../../../theorems/topology/topology-maps-basic-09ddb9f2e51fd8a9/Finding.pdf)
 - [Topology.Connected.Basic](../../../theorems/topology/topology-connected-basic-99d4f9dc9c81e17b/README.md) · [Lean proof](../../../theorems/topology/topology-connected-basic-99d4f9dc9c81e17b/Witness.lean) · [PDF](../../../theorems/topology/topology-connected-basic-99d4f9dc9c81e17b/Finding.pdf)
 - [Topology.Covering.Basic](../../../theorems/topology/topology-covering-basic-0275b6356e2318e6/README.md) · [Lean proof](../../../theorems/topology/topology-covering-basic-0275b6356e2318e6/Witness.lean) · [PDF](../../../theorems/topology/topology-covering-basic-0275b6356e2318e6/Finding.pdf)
+- [Topology.OpenPartialHomeomorph.Basic](../../../theorems/topology/topology-openpartialhomeomorph-basic-0964a26fe42e9593/README.md) · [Lean proof](../../../theorems/topology/topology-openpartialhomeomorph-basic-0964a26fe42e9593/Witness.lean) · [PDF](../../../theorems/topology/topology-openpartialhomeomorph-basic-0964a26fe42e9593/Finding.pdf)

@@ -1,12 +1,12 @@
 # Grand Architect — Lean-checked mathematical findings
 
-**5376 verified theorems** across **64 subjects**. Of these, **834** have an indexed, explicit counterexample.
+**5377 verified theorems** across **64 subjects**. Of these, **834** have an indexed, explicit counterexample.
 
 [Browse counterexamples and the claims they refute](catalog/counterexamples/README.md) · [Latest page](catalog/counterexamples/page-0017.md)
 
 Each finding has a formal statement and a Lean proof. Each counterexample links to the same theorem from both its subject and the counterexample index.
 
-**5376 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/mathematical-structures/data-qpf-multivariate-basic-1454d18d6b1f4d1c/Finding.pdf).
+**5377 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/mathematical-structures/data-qpf-multivariate-basic-6a53e487d8393868/Finding.pdf).
 
 ## Browse by subject
 
@@ -54,7 +54,7 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | [Linear algebra](catalog/subjects/linear-algebra/README.md) · [Latest page](catalog/subjects/linear-algebra/page-0006.md) | 285 | 0 |
 | [Locally convex spaces](catalog/subjects/locally-convex-spaces/README.md) | 2 | 0 |
 | [Logic](catalog/subjects/logic/README.md) | 10 | 0 |
-| [Mathematical structures](catalog/subjects/mathematical-structures/README.md) | 15 | 0 |
+| [Mathematical structures](catalog/subjects/mathematical-structures/README.md) | 16 | 0 |
 | [Matroid theory](catalog/subjects/matroid-theory/README.md) | 4 | 0 |
 | [Measure theory](catalog/subjects/measure-theory/README.md) | 14 | 0 |
 | [Meromorphic functions](catalog/subjects/meromorphic-functions/README.md) | 1 | 0 |

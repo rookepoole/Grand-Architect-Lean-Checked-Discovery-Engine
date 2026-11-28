@@ -2,7 +2,7 @@
 
 [Archive](../../../README.md)
 
-Page 1 · entries 1–44
+Page 1 · entries 1–45
 
 - [Binary ranks of two incidence matrices · 6 × 6, readings 4 and 5](../../../theorems/linear-algebra/binary-ranks-of-two-incidence-matrices-62a936478bfd328f/README.md) · [Lean proof](../../../theorems/linear-algebra/binary-ranks-of-two-incidence-matrices-62a936478bfd328f/Witness.lean) · [PDF](../../../theorems/linear-algebra/binary-ranks-of-two-incidence-matrices-62a936478bfd328f/Finding.pdf)
 - [Binary ranks of two incidence matrices · 3 × 3, readings 3 and 2](../../../theorems/linear-algebra/binary-ranks-of-two-incidence-matrices-a5618a92e9f75a27/README.md) · [Lean proof](../../../theorems/linear-algebra/binary-ranks-of-two-incidence-matrices-a5618a92e9f75a27/Witness.lean) · [PDF](../../../theorems/linear-algebra/binary-ranks-of-two-incidence-matrices-a5618a92e9f75a27/Finding.pdf)
@@ -48,3 +48,4 @@ Page 1 · entries 1–44
 - [Binary ranks of two incidence matrices · 5 × 5, readings 3 and 4](../../../theorems/linear-algebra/binary-ranks-of-two-incidence-matrices-2ec9ef35d2bb5920/README.md) · [Lean proof](../../../theorems/linear-algebra/binary-ranks-of-two-incidence-matrices-2ec9ef35d2bb5920/Witness.lean) · [PDF](../../../theorems/linear-algebra/binary-ranks-of-two-incidence-matrices-2ec9ef35d2bb5920/Finding.pdf)
 - [Binary ranks of two incidence matrices · 3 × 3, readings 2 and 1](../../../theorems/linear-algebra/binary-ranks-of-two-incidence-matrices-040895413fc4da6d/README.md) · [Lean proof](../../../theorems/linear-algebra/binary-ranks-of-two-incidence-matrices-040895413fc4da6d/Witness.lean) · [PDF](../../../theorems/linear-algebra/binary-ranks-of-two-incidence-matrices-040895413fc4da6d/Finding.pdf)
 - [Binary ranks of two incidence matrices · 8 × 8, readings 5 and 5](../../../theorems/linear-algebra/binary-ranks-of-two-incidence-matrices-833d218f261a6b95/README.md) · [Lean proof](../../../theorems/linear-algebra/binary-ranks-of-two-incidence-matrices-833d218f261a6b95/Witness.lean) · [PDF](../../../theorems/linear-algebra/binary-ranks-of-two-incidence-matrices-833d218f261a6b95/Finding.pdf)
+- [Binary ranks of two incidence matrices · 3 × 3, readings 3 and 1](../../../theorems/linear-algebra/binary-ranks-of-two-incidence-matrices-782a75f3f344792b/README.md) · [Lean proof](../../../theorems/linear-algebra/binary-ranks-of-two-incidence-matrices-782a75f3f344792b/Witness.lean) · [PDF](../../../theorems/linear-algebra/binary-ranks-of-two-incidence-matrices-782a75f3f344792b/Finding.pdf)

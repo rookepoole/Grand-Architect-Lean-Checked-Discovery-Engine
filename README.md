@@ -1,18 +1,18 @@
 # Grand Architect — Lean-checked mathematical findings
 
-**5371 verified theorems** across **64 subjects**. Of these, **834** have an indexed, explicit counterexample.
+**5373 verified theorems** across **64 subjects**. Of these, **834** have an indexed, explicit counterexample.
 
 [Browse counterexamples and the claims they refute](catalog/counterexamples/README.md) · [Latest page](catalog/counterexamples/page-0017.md)
 
 Each finding has a formal statement and a Lean proof. Each counterexample links to the same theorem from both its subject and the counterexample index.
 
-**5371 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/algebraic-geometry/algebraicgeometry-morphisms-closedimmersion-aa92c6c66dd030a7/Finding.pdf).
+**5373 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/matroid-theory/combinatorics-matroid-constructions-efeda6c7522fe988/Finding.pdf).
 
 ## Browse by subject
 
 | Subject | Theorems | Counterexamples |
 | --- | ---: | ---: |
-| [Additive number theory](catalog/subjects/additive-number-theory/README.md) | 23 | 0 |
+| [Additive number theory](catalog/subjects/additive-number-theory/README.md) | 24 | 0 |
 | [Algebra](catalog/subjects/algebra/README.md) | 16 | 0 |
 | [Algebraic geometry](catalog/subjects/algebraic-geometry/README.md) | 8 | 0 |
 | [Algebraic graph theory](catalog/subjects/algebraic-graph-theory/README.md) · [Latest page](catalog/subjects/algebraic-graph-theory/page-0009.md) | 410 | 0 |
@@ -55,7 +55,7 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | [Locally convex spaces](catalog/subjects/locally-convex-spaces/README.md) | 2 | 0 |
 | [Logic](catalog/subjects/logic/README.md) | 10 | 0 |
 | [Mathematical structures](catalog/subjects/mathematical-structures/README.md) | 14 | 0 |
-| [Matroid theory](catalog/subjects/matroid-theory/README.md) | 3 | 0 |
+| [Matroid theory](catalog/subjects/matroid-theory/README.md) | 4 | 0 |
 | [Measure theory](catalog/subjects/measure-theory/README.md) | 14 | 0 |
 | [Meromorphic functions](catalog/subjects/meromorphic-functions/README.md) | 1 | 0 |
 | [Metric topology](catalog/subjects/metric-topology/README.md) | 1 | 0 |

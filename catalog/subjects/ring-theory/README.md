@@ -2,7 +2,7 @@
 
 [Archive](../../../README.md)
 
-Page 1 · entries 1–16
+Page 1 · entries 1–17
 
 - [RingTheory.Algebraic.Basic](../../../theorems/ring-theory/ringtheory-algebraic-basic-bf35e2b0b2afc933/README.md) · [Lean proof](../../../theorems/ring-theory/ringtheory-algebraic-basic-bf35e2b0b2afc933/Witness.lean) · [PDF](../../../theorems/ring-theory/ringtheory-algebraic-basic-bf35e2b0b2afc933/Finding.pdf)
 - [RingTheory.AlgebraicIndependent.Basic](../../../theorems/ring-theory/ringtheory-algebraicindependent-basic-09825f7def051671/README.md) · [Lean proof](../../../theorems/ring-theory/ringtheory-algebraicindependent-basic-09825f7def051671/Witness.lean) · [PDF](../../../theorems/ring-theory/ringtheory-algebraicindependent-basic-09825f7def051671/Finding.pdf)
@@ -20,3 +20,4 @@ Page 1 · entries 1–16
 - [RingTheory.NonUnitalSubsemiring.Basic](../../../theorems/ring-theory/ringtheory-nonunitalsubsemiring-basic-14a7f3cd70a11c53/README.md) · [Lean proof](../../../theorems/ring-theory/ringtheory-nonunitalsubsemiring-basic-14a7f3cd70a11c53/Witness.lean) · [PDF](../../../theorems/ring-theory/ringtheory-nonunitalsubsemiring-basic-14a7f3cd70a11c53/Finding.pdf)
 - [RingTheory.PowerSeries.Basic](../../../theorems/ring-theory/ringtheory-powerseries-basic-9ba281a595c4e040/README.md) · [Lean proof](../../../theorems/ring-theory/ringtheory-powerseries-basic-9ba281a595c4e040/Witness.lean) · [PDF](../../../theorems/ring-theory/ringtheory-powerseries-basic-9ba281a595c4e040/Finding.pdf)
 - [RingTheory.PowerSeries.Basic](../../../theorems/ring-theory/ringtheory-powerseries-basic-0ebfecb79b177012/README.md) · [Lean proof](../../../theorems/ring-theory/ringtheory-powerseries-basic-0ebfecb79b177012/Witness.lean) · [PDF](../../../theorems/ring-theory/ringtheory-powerseries-basic-0ebfecb79b177012/Finding.pdf)
+- [RingTheory.QuasiFinite.Basic](../../../theorems/ring-theory/ringtheory-quasifinite-basic-987ff73fd6ddc15f/README.md) · [Lean proof](../../../theorems/ring-theory/ringtheory-quasifinite-basic-987ff73fd6ddc15f/Witness.lean) · [PDF](../../../theorems/ring-theory/ringtheory-quasifinite-basic-987ff73fd6ddc15f/Finding.pdf)

@@ -2,7 +2,7 @@
 
 [Archive](../../../README.md)
 
-Page 1 · entries 1–47
+Page 1 · entries 1–48
 
 - [Reduction · Induction by halving · CollatzConjecture.collatz_conjecture](../../../theorems/theorems-and-reductions/reduction-induction-by-halving-collatzconjecture-collatz-con-e3400af1648157b5/README.md) · [Lean proof](../../../theorems/theorems-and-reductions/reduction-induction-by-halving-collatzconjecture-collatz-con-e3400af1648157b5/Witness.lean) · [PDF](../../../theorems/theorems-and-reductions/reduction-induction-by-halving-collatzconjecture-collatz-con-e3400af1648157b5/Finding.pdf)
 - [General theorem · Induction by halving](../../../theorems/theorems-and-reductions/general-theorem-induction-by-halving-05135262dd7292f0/README.md) · [Lean proof](../../../theorems/theorems-and-reductions/general-theorem-induction-by-halving-05135262dd7292f0/Witness.lean) · [PDF](../../../theorems/theorems-and-reductions/general-theorem-induction-by-halving-05135262dd7292f0/Finding.pdf)
@@ -51,3 +51,4 @@ Page 1 · entries 1–47
 - [Reduction · Unbounded growth · BalancedPrimes.balanced_primes](../../../theorems/theorems-and-reductions/reduction-unbounded-growth-balancedprimes-balanced-primes-51e217ddfce5324e/README.md) · [Lean proof](../../../theorems/theorems-and-reductions/reduction-unbounded-growth-balancedprimes-balanced-primes-51e217ddfce5324e/Witness.lean) · [PDF](../../../theorems/theorems-and-reductions/reduction-unbounded-growth-balancedprimes-balanced-primes-51e217ddfce5324e/Finding.pdf)
 - [General theorem · Unbounded growth](../../../theorems/theorems-and-reductions/general-theorem-unbounded-growth-16c9391fef07fc09/README.md) · [Lean proof](../../../theorems/theorems-and-reductions/general-theorem-unbounded-growth-16c9391fef07fc09/Witness.lean) · [PDF](../../../theorems/theorems-and-reductions/general-theorem-unbounded-growth-16c9391fef07fc09/Finding.pdf)
 - [Reduction · Induction by halving · CollatzConjecture.collatz_conjecture](../../../theorems/theorems-and-reductions/reduction-induction-by-halving-collatzconjecture-collatz-con-44c9531aa83d7c5c/README.md) · [Lean proof](../../../theorems/theorems-and-reductions/reduction-induction-by-halving-collatzconjecture-collatz-con-44c9531aa83d7c5c/Witness.lean) · [PDF](../../../theorems/theorems-and-reductions/reduction-induction-by-halving-collatzconjecture-collatz-con-44c9531aa83d7c5c/Finding.pdf)
+- [General theorem · Induction by halving](../../../theorems/theorems-and-reductions/general-theorem-induction-by-halving-f54493db1e172f02/README.md) · [Lean proof](../../../theorems/theorems-and-reductions/general-theorem-induction-by-halving-f54493db1e172f02/Witness.lean) · [PDF](../../../theorems/theorems-and-reductions/general-theorem-induction-by-halving-f54493db1e172f02/Finding.pdf)

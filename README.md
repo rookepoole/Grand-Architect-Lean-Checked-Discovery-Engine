@@ -1,12 +1,12 @@
 # Grand Architect — Lean-checked mathematical findings
 
-**5285 verified theorems** across **63 subjects**. Of these, **828** have an indexed, explicit counterexample.
+**5286 verified theorems** across **63 subjects**. Of these, **828** have an indexed, explicit counterexample.
 
 [Browse counterexamples and the claims they refute](catalog/counterexamples/README.md) · [Latest page](catalog/counterexamples/page-0017.md)
 
 Each finding has a formal statement and a Lean proof. Each counterexample links to the same theorem from both its subject and the counterexample index.
 
-**5285 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/game-theory/equalizing-mixed-strategies-in-finite-games-a5360d1356b1131a/Finding.pdf).
+**5286 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/measure-theory/measuretheory-integral-lebesgue-basic-f7252d4d1a4ff85f/Finding.pdf).
 
 ## Browse by subject
 
@@ -56,7 +56,7 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | [Logic](catalog/subjects/logic/README.md) | 10 | 0 |
 | [Mathematical structures](catalog/subjects/mathematical-structures/README.md) | 13 | 0 |
 | [Matroid theory](catalog/subjects/matroid-theory/README.md) | 3 | 0 |
-| [Measure theory](catalog/subjects/measure-theory/README.md) | 11 | 0 |
+| [Measure theory](catalog/subjects/measure-theory/README.md) | 12 | 0 |
 | [Meromorphic functions](catalog/subjects/meromorphic-functions/README.md) | 1 | 0 |
 | [Metric topology](catalog/subjects/metric-topology/README.md) | 1 | 0 |
 | [Model theory](catalog/subjects/model-theory/README.md) | 11 | 0 |

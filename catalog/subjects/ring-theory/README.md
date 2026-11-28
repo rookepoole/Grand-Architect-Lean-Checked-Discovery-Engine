@@ -2,7 +2,7 @@
 
 [Archive](../../../README.md)
 
-Page 1 · entries 1–11
+Page 1 · entries 1–12
 
 - [RingTheory.Algebraic.Basic](../../../theorems/ring-theory/ringtheory-algebraic-basic-bf35e2b0b2afc933/README.md) · [Lean proof](../../../theorems/ring-theory/ringtheory-algebraic-basic-bf35e2b0b2afc933/Witness.lean) · [PDF](../../../theorems/ring-theory/ringtheory-algebraic-basic-bf35e2b0b2afc933/Finding.pdf)
 - [RingTheory.AlgebraicIndependent.Basic](../../../theorems/ring-theory/ringtheory-algebraicindependent-basic-09825f7def051671/README.md) · [Lean proof](../../../theorems/ring-theory/ringtheory-algebraicindependent-basic-09825f7def051671/Witness.lean) · [PDF](../../../theorems/ring-theory/ringtheory-algebraicindependent-basic-09825f7def051671/Finding.pdf)
@@ -15,3 +15,4 @@ Page 1 · entries 1–11
 - [RingTheory.Finiteness.Basic](../../../theorems/ring-theory/ringtheory-finiteness-basic-fbe2962a0eed9f1e/README.md) · [Lean proof](../../../theorems/ring-theory/ringtheory-finiteness-basic-fbe2962a0eed9f1e/Witness.lean) · [PDF](../../../theorems/ring-theory/ringtheory-finiteness-basic-fbe2962a0eed9f1e/Finding.pdf)
 - [RingTheory.FractionalIdeal.Basic](../../../theorems/ring-theory/ringtheory-fractionalideal-basic-dc6bf121457c3a83/README.md) · [Lean proof](../../../theorems/ring-theory/ringtheory-fractionalideal-basic-dc6bf121457c3a83/Witness.lean) · [PDF](../../../theorems/ring-theory/ringtheory-fractionalideal-basic-dc6bf121457c3a83/Finding.pdf)
 - [RingTheory.HahnSeries.Basic](../../../theorems/ring-theory/ringtheory-hahnseries-basic-849eb81418668dd8/README.md) · [Lean proof](../../../theorems/ring-theory/ringtheory-hahnseries-basic-849eb81418668dd8/Witness.lean) · [PDF](../../../theorems/ring-theory/ringtheory-hahnseries-basic-849eb81418668dd8/Finding.pdf)
+- [RingTheory.HahnSeries.Basic](../../../theorems/ring-theory/ringtheory-hahnseries-basic-2f5627d568bb6f18/README.md) · [Lean proof](../../../theorems/ring-theory/ringtheory-hahnseries-basic-2f5627d568bb6f18/Witness.lean) · [PDF](../../../theorems/ring-theory/ringtheory-hahnseries-basic-2f5627d568bb6f18/Finding.pdf)

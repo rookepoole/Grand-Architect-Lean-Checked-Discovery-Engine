@@ -2,7 +2,7 @@
 
 [Archive](../../../README.md)
 
-Page 1 · entries 1–13
+Page 1 · entries 1–14
 
 - [Prime-pair counts across even integers · even integers 28 through 38](../../../theorems/additive-number-theory/prime-pair-counts-across-even-integers-c3cc150a12c7a07d/README.md) · [Lean proof](../../../theorems/additive-number-theory/prime-pair-counts-across-even-integers-c3cc150a12c7a07d/Witness.lean) · [PDF](../../../theorems/additive-number-theory/prime-pair-counts-across-even-integers-c3cc150a12c7a07d/Finding.pdf)
 - [Prime-pair counts across even integers · even integers 64 through 74](../../../theorems/additive-number-theory/prime-pair-counts-across-even-integers-387b0b7231975b65/README.md) · [Lean proof](../../../theorems/additive-number-theory/prime-pair-counts-across-even-integers-387b0b7231975b65/Witness.lean) · [PDF](../../../theorems/additive-number-theory/prime-pair-counts-across-even-integers-387b0b7231975b65/Finding.pdf)
@@ -17,3 +17,4 @@ Page 1 · entries 1–13
 - [Prime-pair counts across even integers · even integers 388 through 398](../../../theorems/additive-number-theory/prime-pair-counts-across-even-integers-d68af3752d1c2807/README.md) · [Lean proof](../../../theorems/additive-number-theory/prime-pair-counts-across-even-integers-d68af3752d1c2807/Witness.lean) · [PDF](../../../theorems/additive-number-theory/prime-pair-counts-across-even-integers-d68af3752d1c2807/Finding.pdf)
 - [Prime-pair counts across even integers · even integers 412 through 422](../../../theorems/additive-number-theory/prime-pair-counts-across-even-integers-ea4849dc73482c7b/README.md) · [Lean proof](../../../theorems/additive-number-theory/prime-pair-counts-across-even-integers-ea4849dc73482c7b/Witness.lean) · [PDF](../../../theorems/additive-number-theory/prime-pair-counts-across-even-integers-ea4849dc73482c7b/Finding.pdf)
 - [Explicit prime decompositions of even integers · listed even integers from 436 through 446](../../../theorems/additive-number-theory/explicit-prime-decompositions-of-even-integers-cbbcbb6d1ebb8c25/README.md) · [Lean proof](../../../theorems/additive-number-theory/explicit-prime-decompositions-of-even-integers-cbbcbb6d1ebb8c25/Witness.lean) · [PDF](../../../theorems/additive-number-theory/explicit-prime-decompositions-of-even-integers-cbbcbb6d1ebb8c25/Finding.pdf)
+- [Explicit prime decompositions of even integers · listed even integers from 472 through 482](../../../theorems/additive-number-theory/explicit-prime-decompositions-of-even-integers-b4245b7e86e8a259/README.md) · [Lean proof](../../../theorems/additive-number-theory/explicit-prime-decompositions-of-even-integers-b4245b7e86e8a259/Witness.lean) · [PDF](../../../theorems/additive-number-theory/explicit-prime-decompositions-of-even-integers-b4245b7e86e8a259/Finding.pdf)

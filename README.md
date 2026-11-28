@@ -1,12 +1,12 @@
 # Grand Architect — Lean-checked mathematical findings
 
-**5383 verified theorems** across **64 subjects**. Of these, **834** have an indexed, explicit counterexample.
+**5384 verified theorems** across **64 subjects**. Of these, **834** have an indexed, explicit counterexample.
 
 [Browse counterexamples and the claims they refute](catalog/counterexamples/README.md) · [Latest page](catalog/counterexamples/page-0017.md)
 
 Each finding has a formal statement and a Lean proof. Each counterexample links to the same theorem from both its subject and the counterexample index.
 
-**5383 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/geometry/geometry-euclidean-angle-oriented-affine-9018a263b3a3e280/Finding.pdf).
+**5384 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/geometry/geometry-euclidean-angle-oriented-affine-d5322e4e1218abd0/Finding.pdf).
 
 ## Browse by subject
 
@@ -43,7 +43,7 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | [Function spaces](catalog/subjects/function-spaces/README.md) | 1 | 0 |
 | [Functional programming](catalog/subjects/functional-programming/README.md) | 1 | 0 |
 | [Game theory](catalog/subjects/game-theory/README.md) · [Latest page](catalog/subjects/game-theory/page-0003.md) | 141 | 0 |
-| [Geometry](catalog/subjects/geometry/README.md) | 4 | 0 |
+| [Geometry](catalog/subjects/geometry/README.md) | 5 | 0 |
 | [Group theory](catalog/subjects/group-theory/README.md) · [Latest page](catalog/subjects/group-theory/page-0004.md) | 152 | 0 |
 | [Harmonic analysis](catalog/subjects/harmonic-analysis/README.md) · [Latest page](catalog/subjects/harmonic-analysis/page-0003.md) | 140 | 140 |
 | [Harmonic analysis on binary words](catalog/subjects/harmonic-analysis-on-binary-words/README.md) · [Latest page](catalog/subjects/harmonic-analysis-on-binary-words/page-0014.md) | 662 | 0 |

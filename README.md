@@ -1,12 +1,12 @@
 # Grand Architect — Lean-checked mathematical findings
 
-**1300 verified theorems** across **49 subjects**. Of these, **214** have an indexed, explicit counterexample.
+**1306 verified theorems** across **49 subjects**. Of these, **215** have an indexed, explicit counterexample.
 
 [Browse counterexamples and the claims they refute](catalog/counterexamples/README.md) · [Latest page](catalog/counterexamples/page-0005.md)
 
 Each finding has a formal statement and a Lean proof. Each counterexample links to the same theorem from both its subject and the counterexample index.
 
-**1300 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/algebraic-graph-theory/rooted-closed-walks-in-two-incidence-graphs-6c8b2ba9441a3b86/Finding.pdf).
+**1306 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/linear-algebra/binary-ranks-of-two-incidence-matrices-e2a2d9b17300b774/Finding.pdf).
 
 ## Browse by subject
 
@@ -21,7 +21,7 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | [Category theory](catalog/subjects/category-theory/README.md) | 3 | 0 |
 | [Coding theory and inverse problems](catalog/subjects/coding-theory-and-inverse-problems/README.md) | 44 | 0 |
 | [Combinatorial design theory](catalog/subjects/combinatorial-design-theory/README.md) | 18 | 0 |
-| [Combinatorics](catalog/subjects/combinatorics/README.md) | 4 | 0 |
+| [Combinatorics](catalog/subjects/combinatorics/README.md) | 5 | 0 |
 | [Complex analysis](catalog/subjects/complex-analysis/README.md) | 1 | 0 |
 | [Complex dynamics](catalog/subjects/complex-dynamics/README.md) | 34 | 0 |
 | [Computability](catalog/subjects/computability/README.md) | 7 | 0 |
@@ -31,19 +31,19 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | [Discrete dynamics](catalog/subjects/discrete-dynamics/README.md) · [Latest page](catalog/subjects/discrete-dynamics/page-0002.md) | 79 | 0 |
 | [Discrete dynamics and probability](catalog/subjects/discrete-dynamics-and-probability/README.md) | 25 | 0 |
 | [Discrete geometry](catalog/subjects/discrete-geometry/README.md) · [Latest page](catalog/subjects/discrete-geometry/page-0002.md) | 75 | 0 |
-| [Discrete metric geometry](catalog/subjects/discrete-metric-geometry/README.md) · [Latest page](catalog/subjects/discrete-metric-geometry/page-0004.md) | 168 | 0 |
-| [Discrete optimization](catalog/subjects/discrete-optimization/README.md) | 35 | 35 |
+| [Discrete metric geometry](catalog/subjects/discrete-metric-geometry/README.md) · [Latest page](catalog/subjects/discrete-metric-geometry/page-0004.md) | 170 | 0 |
+| [Discrete optimization](catalog/subjects/discrete-optimization/README.md) | 36 | 36 |
 | [Discrete tomography](catalog/subjects/discrete-tomography/README.md) | 35 | 35 |
 | [Field theory](catalog/subjects/field-theory/README.md) | 1 | 0 |
 | [Fourier analysis](catalog/subjects/fourier-analysis/README.md) | 1 | 0 |
 | [Game theory](catalog/subjects/game-theory/README.md) | 35 | 0 |
 | [Geometry](catalog/subjects/geometry/README.md) | 2 | 0 |
-| [Group theory](catalog/subjects/group-theory/README.md) | 37 | 0 |
+| [Group theory](catalog/subjects/group-theory/README.md) | 38 | 0 |
 | [Harmonic analysis](catalog/subjects/harmonic-analysis/README.md) | 36 | 36 |
 | [Harmonic analysis on binary words](catalog/subjects/harmonic-analysis-on-binary-words/README.md) · [Latest page](catalog/subjects/harmonic-analysis-on-binary-words/page-0003.md) | 119 | 0 |
 | [Information theory](catalog/subjects/information-theory/README.md) | 2 | 0 |
 | [Lattice theory](catalog/subjects/lattice-theory/README.md) | 36 | 36 |
-| [Linear algebra](catalog/subjects/linear-algebra/README.md) · [Latest page](catalog/subjects/linear-algebra/page-0002.md) | 65 | 0 |
+| [Linear algebra](catalog/subjects/linear-algebra/README.md) · [Latest page](catalog/subjects/linear-algebra/page-0002.md) | 66 | 0 |
 | [Logic](catalog/subjects/logic/README.md) | 4 | 0 |
 | [Mathematical structures](catalog/subjects/mathematical-structures/README.md) | 2 | 0 |
 | [Measure theory](catalog/subjects/measure-theory/README.md) | 3 | 0 |

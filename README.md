@@ -1,12 +1,12 @@
 # Grand Architect — Lean-checked mathematical findings
 
-**1293 verified theorems** across **49 subjects**. Of these, **212** have an indexed, explicit counterexample.
+**1300 verified theorems** across **49 subjects**. Of these, **214** have an indexed, explicit counterexample.
 
 [Browse counterexamples and the claims they refute](catalog/counterexamples/README.md) · [Latest page](catalog/counterexamples/page-0005.md)
 
 Each finding has a formal statement and a Lean proof. Each counterexample links to the same theorem from both its subject and the counterexample index.
 
-**1293 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/algebraic-topology/algebraictopology-simplicialcomplex-basic-d56bcf6828ad6e05/Finding.pdf).
+**1300 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/algebraic-graph-theory/rooted-closed-walks-in-two-incidence-graphs-6c8b2ba9441a3b86/Finding.pdf).
 
 ## Browse by subject
 
@@ -15,8 +15,8 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | [Additive number theory](catalog/subjects/additive-number-theory/README.md) | 12 | 0 |
 | [Algebra](catalog/subjects/algebra/README.md) | 1 | 0 |
 | [Algebraic geometry](catalog/subjects/algebraic-geometry/README.md) | 2 | 0 |
-| [Algebraic graph theory](catalog/subjects/algebraic-graph-theory/README.md) · [Latest page](catalog/subjects/algebraic-graph-theory/page-0002.md) | 100 | 0 |
-| [Algebraic topology](catalog/subjects/algebraic-topology/README.md) | 36 | 35 |
+| [Algebraic graph theory](catalog/subjects/algebraic-graph-theory/README.md) · [Latest page](catalog/subjects/algebraic-graph-theory/page-0003.md) | 101 | 0 |
+| [Algebraic topology](catalog/subjects/algebraic-topology/README.md) | 37 | 36 |
 | [Analysis](catalog/subjects/analysis/README.md) | 1 | 0 |
 | [Category theory](catalog/subjects/category-theory/README.md) | 3 | 0 |
 | [Coding theory and inverse problems](catalog/subjects/coding-theory-and-inverse-problems/README.md) | 44 | 0 |
@@ -31,7 +31,7 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | [Discrete dynamics](catalog/subjects/discrete-dynamics/README.md) · [Latest page](catalog/subjects/discrete-dynamics/page-0002.md) | 79 | 0 |
 | [Discrete dynamics and probability](catalog/subjects/discrete-dynamics-and-probability/README.md) | 25 | 0 |
 | [Discrete geometry](catalog/subjects/discrete-geometry/README.md) · [Latest page](catalog/subjects/discrete-geometry/page-0002.md) | 75 | 0 |
-| [Discrete metric geometry](catalog/subjects/discrete-metric-geometry/README.md) · [Latest page](catalog/subjects/discrete-metric-geometry/page-0004.md) | 165 | 0 |
+| [Discrete metric geometry](catalog/subjects/discrete-metric-geometry/README.md) · [Latest page](catalog/subjects/discrete-metric-geometry/page-0004.md) | 168 | 0 |
 | [Discrete optimization](catalog/subjects/discrete-optimization/README.md) | 35 | 35 |
 | [Discrete tomography](catalog/subjects/discrete-tomography/README.md) | 35 | 35 |
 | [Field theory](catalog/subjects/field-theory/README.md) | 1 | 0 |
@@ -50,7 +50,7 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | [Model theory](catalog/subjects/model-theory/README.md) | 3 | 0 |
 | [Nonassociative algebra](catalog/subjects/nonassociative-algebra/README.md) | 1 | 0 |
 | [Number theory](catalog/subjects/number-theory/README.md) | 41 | 0 |
-| [Numerical analysis](catalog/subjects/numerical-analysis/README.md) | 31 | 0 |
+| [Numerical analysis](catalog/subjects/numerical-analysis/README.md) | 32 | 0 |
 | [Order theory](catalog/subjects/order-theory/README.md) | 11 | 0 |
 | [Probability](catalog/subjects/probability/README.md) · [Latest page](catalog/subjects/probability/page-0002.md) | 67 | 0 |
 | [Ramsey theory](catalog/subjects/ramsey-theory/README.md) | 47 | 0 |
@@ -58,7 +58,7 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | [Representation theory](catalog/subjects/representation-theory/README.md) | 2 | 0 |
 | [Ring theory](catalog/subjects/ring-theory/README.md) | 3 | 0 |
 | [Set theory](catalog/subjects/set-theory/README.md) | 2 | 0 |
-| [Spectral graph theory](catalog/subjects/spectral-graph-theory/README.md) | 35 | 35 |
+| [Spectral graph theory](catalog/subjects/spectral-graph-theory/README.md) | 36 | 36 |
 | [Topology](catalog/subjects/topology/README.md) | 2 | 0 |
 | [Universal algebra](catalog/subjects/universal-algebra/README.md) | 13 | 0 |
 

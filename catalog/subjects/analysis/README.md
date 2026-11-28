@@ -2,7 +2,7 @@
 
 [Archive](../../../README.md)
 
-Page 1 · entries 1–14
+Page 1 · entries 1–15
 
 - [Analysis.Asymptotics.Basic](../../../theorems/analysis/analysis-asymptotics-basic-a0271bc73ea995cc/README.md) · [Lean proof](../../../theorems/analysis/analysis-asymptotics-basic-a0271bc73ea995cc/Witness.lean) · [PDF](../../../theorems/analysis/analysis-asymptotics-basic-a0271bc73ea995cc/Finding.pdf)
 - [Analysis.RCLike.Basic](../../../theorems/analysis/analysis-rclike-basic-5c1230ff92adc385/README.md) · [Lean proof](../../../theorems/analysis/analysis-rclike-basic-5c1230ff92adc385/Witness.lean) · [PDF](../../../theorems/analysis/analysis-rclike-basic-5c1230ff92adc385/Finding.pdf)
@@ -18,3 +18,4 @@ Page 1 · entries 1–14
 - [Analysis.Calculus.TangentCone.Basic](../../../theorems/analysis/analysis-calculus-tangentcone-basic-27c5255584380d9c/README.md) · [Lean proof](../../../theorems/analysis/analysis-calculus-tangentcone-basic-27c5255584380d9c/Witness.lean) · [PDF](../../../theorems/analysis/analysis-calculus-tangentcone-basic-27c5255584380d9c/Finding.pdf)
 - [Analysis.Normed.Operator.BoundedLinearMaps](../../../theorems/analysis/analysis-normed-operator-boundedlinearmaps-98d0267a49521691/README.md) · [Lean proof](../../../theorems/analysis/analysis-normed-operator-boundedlinearmaps-98d0267a49521691/Witness.lean) · [PDF](../../../theorems/analysis/analysis-normed-operator-boundedlinearmaps-98d0267a49521691/Finding.pdf)
 - [Analysis.Normed.Module.Seminorm.Basic](../../../theorems/analysis/analysis-normed-module-seminorm-basic-65dd7172e2c30809/README.md) · [Lean proof](../../../theorems/analysis/analysis-normed-module-seminorm-basic-65dd7172e2c30809/Witness.lean) · [PDF](../../../theorems/analysis/analysis-normed-module-seminorm-basic-65dd7172e2c30809/Finding.pdf)
+- [Analysis.Normed.Ring.Basic](../../../theorems/analysis/analysis-normed-ring-basic-3519866486d87953/README.md) · [Lean proof](../../../theorems/analysis/analysis-normed-ring-basic-3519866486d87953/Witness.lean) · [PDF](../../../theorems/analysis/analysis-normed-ring-basic-3519866486d87953/Finding.pdf)

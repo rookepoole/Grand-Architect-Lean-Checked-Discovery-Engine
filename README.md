@@ -1,12 +1,12 @@
 # Grand Architect — Lean-checked mathematical findings
 
-**5097 verified theorems** across **60 subjects**. Of these, **820** have an indexed, explicit counterexample.
+**5100 verified theorems** across **60 subjects**. Of these, **820** have an indexed, explicit counterexample.
 
 [Browse counterexamples and the claims they refute](catalog/counterexamples/README.md) · [Latest page](catalog/counterexamples/page-0017.md)
 
 Each finding has a formal statement and a Lean proof. Each counterexample links to the same theorem from both its subject and the counterexample index.
 
-**5097 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/group-theory/grouptheory-specificgroups-alternating-560f3e00126b1b5d/Finding.pdf).
+**5100 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/linear-algebra/linearalgebra-freeproduct-basic-800ab5ad67459b9b/Finding.pdf).
 
 ## Browse by subject
 
@@ -27,7 +27,7 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | [Complex dynamics](catalog/subjects/complex-dynamics/README.md) · [Latest page](catalog/subjects/complex-dynamics/page-0003.md) | 109 | 0 |
 | [Computability](catalog/subjects/computability/README.md) | 21 | 0 |
 | [Convex geometry](catalog/subjects/convex-geometry/README.md) | 4 | 0 |
-| [Convex geometry and analysis](catalog/subjects/convex-geometry-and-analysis/README.md) | 1 | 0 |
+| [Convex geometry and analysis](catalog/subjects/convex-geometry-and-analysis/README.md) | 2 | 0 |
 | [Diffeology](catalog/subjects/diffeology/README.md) | 1 | 0 |
 | [Discrete dynamics](catalog/subjects/discrete-dynamics/README.md) · [Latest page](catalog/subjects/discrete-dynamics/page-0006.md) | 270 | 0 |
 | [Discrete dynamics and probability](catalog/subjects/discrete-dynamics-and-probability/README.md) · [Latest page](catalog/subjects/discrete-dynamics-and-probability/page-0003.md) | 110 | 0 |
@@ -49,7 +49,7 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | [Inner product spaces](catalog/subjects/inner-product-spaces/README.md) | 1 | 0 |
 | [L-functions](catalog/subjects/l-functions/README.md) | 1 | 0 |
 | [Lattice theory](catalog/subjects/lattice-theory/README.md) · [Latest page](catalog/subjects/lattice-theory/page-0003.md) | 139 | 139 |
-| [Linear algebra](catalog/subjects/linear-algebra/README.md) · [Latest page](catalog/subjects/linear-algebra/page-0006.md) | 279 | 0 |
+| [Linear algebra](catalog/subjects/linear-algebra/README.md) · [Latest page](catalog/subjects/linear-algebra/page-0006.md) | 280 | 0 |
 | [Locally convex spaces](catalog/subjects/locally-convex-spaces/README.md) | 1 | 0 |
 | [Logic](catalog/subjects/logic/README.md) | 8 | 0 |
 | [Mathematical structures](catalog/subjects/mathematical-structures/README.md) | 13 | 0 |
@@ -61,7 +61,7 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | [Number theory](catalog/subjects/number-theory/README.md) · [Latest page](catalog/subjects/number-theory/page-0004.md) | 151 | 0 |
 | [Numerical analysis](catalog/subjects/numerical-analysis/README.md) · [Latest page](catalog/subjects/numerical-analysis/page-0002.md) | 88 | 0 |
 | [Order theory](catalog/subjects/order-theory/README.md) | 23 | 0 |
-| [Probability](catalog/subjects/probability/README.md) · [Latest page](catalog/subjects/probability/page-0005.md) | 214 | 0 |
+| [Probability](catalog/subjects/probability/README.md) · [Latest page](catalog/subjects/probability/page-0005.md) | 215 | 0 |
 | [Ramsey theory](catalog/subjects/ramsey-theory/README.md) · [Latest page](catalog/subjects/ramsey-theory/page-0004.md) | 160 | 0 |
 | [Recurrence relations](catalog/subjects/recurrence-relations/README.md) | 12 | 0 |
 | [Representation theory](catalog/subjects/representation-theory/README.md) | 4 | 0 |

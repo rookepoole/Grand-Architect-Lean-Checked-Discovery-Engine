@@ -1,12 +1,12 @@
 # Grand Architect — Lean-checked mathematical findings
 
-**1036 verified theorems** across **47 subjects**. Of these, **175** have an indexed, explicit counterexample.
+**1040 verified theorems** across **47 subjects**. Of these, **177** have an indexed, explicit counterexample.
 
 [Browse counterexamples and the claims they refute](catalog/counterexamples/README.md) · [Latest page](catalog/counterexamples/page-0004.md)
 
 Each finding has a formal statement and a Lean proof. Each counterexample links to the same theorem from both its subject and the counterexample index.
 
-**1036 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/algebraic-graph-theory/common-neighbor-counts-of-cyclic-incidence-graphs-daa341a9a5192221/Finding.pdf).
+**1040 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/linear-algebra/binary-ranks-of-two-incidence-matrices-dbd8f682e810f0af/Finding.pdf).
 
 ## Browse by subject
 
@@ -28,7 +28,7 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | [Diffeology](catalog/subjects/diffeology/README.md) | 1 | 0 |
 | [Discrete dynamics](catalog/subjects/discrete-dynamics/README.md) · [Latest page](catalog/subjects/discrete-dynamics/page-0002.md) | 63 | 0 |
 | [Discrete dynamics and probability](catalog/subjects/discrete-dynamics-and-probability/README.md) | 21 | 0 |
-| [Discrete geometry](catalog/subjects/discrete-geometry/README.md) · [Latest page](catalog/subjects/discrete-geometry/page-0002.md) | 67 | 0 |
+| [Discrete geometry](catalog/subjects/discrete-geometry/README.md) · [Latest page](catalog/subjects/discrete-geometry/page-0002.md) | 68 | 0 |
 | [Discrete metric geometry](catalog/subjects/discrete-metric-geometry/README.md) · [Latest page](catalog/subjects/discrete-metric-geometry/page-0003.md) | 120 | 0 |
 | [Discrete optimization](catalog/subjects/discrete-optimization/README.md) | 29 | 29 |
 | [Discrete tomography](catalog/subjects/discrete-tomography/README.md) | 29 | 29 |
@@ -40,8 +40,8 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | [Harmonic analysis](catalog/subjects/harmonic-analysis/README.md) | 30 | 30 |
 | [Harmonic analysis on binary words](catalog/subjects/harmonic-analysis-on-binary-words/README.md) · [Latest page](catalog/subjects/harmonic-analysis-on-binary-words/page-0002.md) | 85 | 0 |
 | [Information theory](catalog/subjects/information-theory/README.md) | 2 | 0 |
-| [Lattice theory](catalog/subjects/lattice-theory/README.md) | 29 | 29 |
-| [Linear algebra](catalog/subjects/linear-algebra/README.md) | 49 | 0 |
+| [Lattice theory](catalog/subjects/lattice-theory/README.md) | 30 | 30 |
+| [Linear algebra](catalog/subjects/linear-algebra/README.md) | 50 | 0 |
 | [Logic](catalog/subjects/logic/README.md) | 4 | 0 |
 | [Mathematical structures](catalog/subjects/mathematical-structures/README.md) | 2 | 0 |
 | [Measure theory](catalog/subjects/measure-theory/README.md) | 3 | 0 |
@@ -56,7 +56,7 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | [Representation theory](catalog/subjects/representation-theory/README.md) | 1 | 0 |
 | [Ring theory](catalog/subjects/ring-theory/README.md) | 2 | 0 |
 | [Set theory](catalog/subjects/set-theory/README.md) | 2 | 0 |
-| [Spectral graph theory](catalog/subjects/spectral-graph-theory/README.md) | 29 | 29 |
+| [Spectral graph theory](catalog/subjects/spectral-graph-theory/README.md) | 30 | 30 |
 | [Topology](catalog/subjects/topology/README.md) | 1 | 0 |
 | [Universal algebra](catalog/subjects/universal-algebra/README.md) | 13 | 0 |
 

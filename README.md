@@ -1,12 +1,12 @@
 # Grand Architect — Lean-checked mathematical findings
 
-**5364 verified theorems** across **64 subjects**. Of these, **833** have an indexed, explicit counterexample.
+**5365 verified theorems** across **64 subjects**. Of these, **833** have an indexed, explicit counterexample.
 
 [Browse counterexamples and the claims they refute](catalog/counterexamples/README.md) · [Latest page](catalog/counterexamples/page-0017.md)
 
 Each finding has a formal statement and a Lean proof. Each counterexample links to the same theorem from both its subject and the counterexample index.
 
-**5364 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/topology/topology-emetricspace-boundedvariation-912787c3f776de71/Finding.pdf).
+**5365 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/harmonic-analysis-on-binary-words/odd-overlap-counts-on-labelled-binary-words-40108f6669cc5c66/Finding.pdf).
 
 ## Browse by subject
 
@@ -46,7 +46,7 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | [Geometry](catalog/subjects/geometry/README.md) | 3 | 0 |
 | [Group theory](catalog/subjects/group-theory/README.md) · [Latest page](catalog/subjects/group-theory/page-0004.md) | 151 | 0 |
 | [Harmonic analysis](catalog/subjects/harmonic-analysis/README.md) · [Latest page](catalog/subjects/harmonic-analysis/page-0003.md) | 140 | 140 |
-| [Harmonic analysis on binary words](catalog/subjects/harmonic-analysis-on-binary-words/README.md) · [Latest page](catalog/subjects/harmonic-analysis-on-binary-words/page-0014.md) | 659 | 0 |
+| [Harmonic analysis on binary words](catalog/subjects/harmonic-analysis-on-binary-words/README.md) · [Latest page](catalog/subjects/harmonic-analysis-on-binary-words/page-0014.md) | 660 | 0 |
 | [Information theory](catalog/subjects/information-theory/README.md) | 4 | 0 |
 | [Inner product spaces](catalog/subjects/inner-product-spaces/README.md) | 4 | 0 |
 | [L-functions](catalog/subjects/l-functions/README.md) | 1 | 0 |

@@ -1,12 +1,12 @@
 # Grand Architect — Lean-checked mathematical findings
 
-**2186 verified theorems** across **56 subjects**. Of these, **346** have an indexed, explicit counterexample.
+**2190 verified theorems** across **56 subjects**. Of these, **347** have an indexed, explicit counterexample.
 
 [Browse counterexamples and the claims they refute](catalog/counterexamples/README.md) · [Latest page](catalog/counterexamples/page-0007.md)
 
 Each finding has a formal statement and a Lean proof. Each counterexample links to the same theorem from both its subject and the counterexample index.
 
-**2186 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/ramsey-theory/monochromatic-five-sets-in-cyclic-colorings-ff67d99d00b980c8/Finding.pdf).
+**2190 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/algebraic-graph-theory/rooted-closed-walks-in-two-incidence-graphs-35205fcbdc455ea3/Finding.pdf).
 
 ## Browse by subject
 
@@ -15,7 +15,7 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | [Additive number theory](catalog/subjects/additive-number-theory/README.md) | 12 | 0 |
 | [Algebra](catalog/subjects/algebra/README.md) | 3 | 0 |
 | [Algebraic geometry](catalog/subjects/algebraic-geometry/README.md) | 2 | 0 |
-| [Algebraic graph theory](catalog/subjects/algebraic-graph-theory/README.md) · [Latest page](catalog/subjects/algebraic-graph-theory/page-0004.md) | 171 | 0 |
+| [Algebraic graph theory](catalog/subjects/algebraic-graph-theory/README.md) · [Latest page](catalog/subjects/algebraic-graph-theory/page-0004.md) | 172 | 0 |
 | [Algebraic topology](catalog/subjects/algebraic-topology/README.md) · [Latest page](catalog/subjects/algebraic-topology/page-0002.md) | 59 | 58 |
 | [Analysis](catalog/subjects/analysis/README.md) | 1 | 0 |
 | [Analysis on manifolds](catalog/subjects/analysis-on-manifolds/README.md) | 2 | 0 |
@@ -32,9 +32,9 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | [Discrete dynamics](catalog/subjects/discrete-dynamics/README.md) · [Latest page](catalog/subjects/discrete-dynamics/page-0003.md) | 129 | 0 |
 | [Discrete dynamics and probability](catalog/subjects/discrete-dynamics-and-probability/README.md) | 44 | 0 |
 | [Discrete geometry](catalog/subjects/discrete-geometry/README.md) · [Latest page](catalog/subjects/discrete-geometry/page-0003.md) | 102 | 0 |
-| [Discrete metric geometry](catalog/subjects/discrete-metric-geometry/README.md) · [Latest page](catalog/subjects/discrete-metric-geometry/page-0007.md) | 309 | 0 |
+| [Discrete metric geometry](catalog/subjects/discrete-metric-geometry/README.md) · [Latest page](catalog/subjects/discrete-metric-geometry/page-0007.md) | 310 | 0 |
 | [Discrete optimization](catalog/subjects/discrete-optimization/README.md) · [Latest page](catalog/subjects/discrete-optimization/page-0002.md) | 58 | 58 |
-| [Discrete tomography](catalog/subjects/discrete-tomography/README.md) · [Latest page](catalog/subjects/discrete-tomography/page-0002.md) | 56 | 56 |
+| [Discrete tomography](catalog/subjects/discrete-tomography/README.md) · [Latest page](catalog/subjects/discrete-tomography/page-0002.md) | 57 | 57 |
 | [Dynamics](catalog/subjects/dynamics/README.md) | 2 | 0 |
 | [Field theory](catalog/subjects/field-theory/README.md) | 2 | 0 |
 | [Fourier analysis](catalog/subjects/fourier-analysis/README.md) | 1 | 0 |
@@ -59,7 +59,7 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | [Number theory](catalog/subjects/number-theory/README.md) · [Latest page](catalog/subjects/number-theory/page-0002.md) | 67 | 0 |
 | [Numerical analysis](catalog/subjects/numerical-analysis/README.md) | 48 | 0 |
 | [Order theory](catalog/subjects/order-theory/README.md) | 15 | 0 |
-| [Probability](catalog/subjects/probability/README.md) · [Latest page](catalog/subjects/probability/page-0003.md) | 105 | 0 |
+| [Probability](catalog/subjects/probability/README.md) · [Latest page](catalog/subjects/probability/page-0003.md) | 106 | 0 |
 | [Ramsey theory](catalog/subjects/ramsey-theory/README.md) · [Latest page](catalog/subjects/ramsey-theory/page-0002.md) | 80 | 0 |
 | [Recurrence relations](catalog/subjects/recurrence-relations/README.md) | 12 | 0 |
 | [Representation theory](catalog/subjects/representation-theory/README.md) | 2 | 0 |

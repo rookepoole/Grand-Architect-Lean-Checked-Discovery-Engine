@@ -2,7 +2,7 @@
 
 [Archive](../../../README.md)
 
-Page 1 · entries 1–13
+Page 1 · entries 1–14
 
 - [RingTheory.Algebraic.Basic](../../../theorems/ring-theory/ringtheory-algebraic-basic-bf35e2b0b2afc933/README.md) · [Lean proof](../../../theorems/ring-theory/ringtheory-algebraic-basic-bf35e2b0b2afc933/Witness.lean) · [PDF](../../../theorems/ring-theory/ringtheory-algebraic-basic-bf35e2b0b2afc933/Finding.pdf)
 - [RingTheory.AlgebraicIndependent.Basic](../../../theorems/ring-theory/ringtheory-algebraicindependent-basic-09825f7def051671/README.md) · [Lean proof](../../../theorems/ring-theory/ringtheory-algebraicindependent-basic-09825f7def051671/Witness.lean) · [PDF](../../../theorems/ring-theory/ringtheory-algebraicindependent-basic-09825f7def051671/Finding.pdf)
@@ -17,3 +17,4 @@ Page 1 · entries 1–13
 - [RingTheory.HahnSeries.Basic](../../../theorems/ring-theory/ringtheory-hahnseries-basic-849eb81418668dd8/README.md) · [Lean proof](../../../theorems/ring-theory/ringtheory-hahnseries-basic-849eb81418668dd8/Witness.lean) · [PDF](../../../theorems/ring-theory/ringtheory-hahnseries-basic-849eb81418668dd8/Finding.pdf)
 - [RingTheory.HahnSeries.Basic](../../../theorems/ring-theory/ringtheory-hahnseries-basic-2f5627d568bb6f18/README.md) · [Lean proof](../../../theorems/ring-theory/ringtheory-hahnseries-basic-2f5627d568bb6f18/Witness.lean) · [PDF](../../../theorems/ring-theory/ringtheory-hahnseries-basic-2f5627d568bb6f18/Finding.pdf)
 - [RingTheory.Invariant.Basic](../../../theorems/ring-theory/ringtheory-invariant-basic-e278da58d4c3a070/README.md) · [Lean proof](../../../theorems/ring-theory/ringtheory-invariant-basic-e278da58d4c3a070/Witness.lean) · [PDF](../../../theorems/ring-theory/ringtheory-invariant-basic-e278da58d4c3a070/Finding.pdf)
+- [RingTheory.NonUnitalSubsemiring.Basic](../../../theorems/ring-theory/ringtheory-nonunitalsubsemiring-basic-14a7f3cd70a11c53/README.md) · [Lean proof](../../../theorems/ring-theory/ringtheory-nonunitalsubsemiring-basic-14a7f3cd70a11c53/Witness.lean) · [PDF](../../../theorems/ring-theory/ringtheory-nonunitalsubsemiring-basic-14a7f3cd70a11c53/Finding.pdf)

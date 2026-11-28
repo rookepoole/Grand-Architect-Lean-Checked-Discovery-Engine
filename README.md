@@ -1,12 +1,12 @@
 # Grand Architect — Lean-checked mathematical findings
 
-**5365 verified theorems** across **64 subjects**. Of these, **833** have an indexed, explicit counterexample.
+**5366 verified theorems** across **64 subjects**. Of these, **833** have an indexed, explicit counterexample.
 
 [Browse counterexamples and the claims they refute](catalog/counterexamples/README.md) · [Latest page](catalog/counterexamples/page-0017.md)
 
 Each finding has a formal statement and a Lean proof. Each counterexample links to the same theorem from both its subject and the counterexample index.
 
-**5365 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/harmonic-analysis-on-binary-words/odd-overlap-counts-on-labelled-binary-words-40108f6669cc5c66/Finding.pdf).
+**5366 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/ring-theory/ringtheory-nonunitalsubsemiring-basic-14a7f3cd70a11c53/Finding.pdf).
 
 ## Browse by subject
 
@@ -68,7 +68,7 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | [Ramsey theory](catalog/subjects/ramsey-theory/README.md) · [Latest page](catalog/subjects/ramsey-theory/page-0004.md) | 172 | 0 |
 | [Recurrence relations](catalog/subjects/recurrence-relations/README.md) | 12 | 0 |
 | [Representation theory](catalog/subjects/representation-theory/README.md) | 6 | 0 |
-| [Ring theory](catalog/subjects/ring-theory/README.md) | 13 | 0 |
+| [Ring theory](catalog/subjects/ring-theory/README.md) | 14 | 0 |
 | [Set theory](catalog/subjects/set-theory/README.md) | 11 | 0 |
 | [Special functions](catalog/subjects/special-functions/README.md) | 1 | 0 |
 | [Spectral graph theory](catalog/subjects/spectral-graph-theory/README.md) · [Latest page](catalog/subjects/spectral-graph-theory/page-0003.md) | 141 | 141 |

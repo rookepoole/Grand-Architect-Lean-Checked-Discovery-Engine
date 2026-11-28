@@ -2,7 +2,7 @@
 
 [Archive](../../../README.md)
 
-Page 1 · entries 1–9
+Page 1 · entries 1–10
 
 - [Computability.Ackermann](../../../theorems/computability/computability-ackermann-2f0cc44c38d93e51/README.md) · [Lean proof](../../../theorems/computability/computability-ackermann-2f0cc44c38d93e51/Witness.lean) · [PDF](../../../theorems/computability/computability-ackermann-2f0cc44c38d93e51/Finding.pdf)
 - [Computability.DFA](../../../theorems/computability/computability-dfa-ed3e0b8fff2c1c8c/README.md) · [Lean proof](../../../theorems/computability/computability-dfa-ed3e0b8fff2c1c8c/Witness.lean) · [PDF](../../../theorems/computability/computability-dfa-ed3e0b8fff2c1c8c/Finding.pdf)
@@ -13,3 +13,4 @@ Page 1 · entries 1–9
 - [Computability.AkraBazzi.GrowsPolynomially](../../../theorems/computability/computability-akrabazzi-growspolynomially-1fa3be78c855b34d/README.md) · [Lean proof](../../../theorems/computability/computability-akrabazzi-growspolynomially-1fa3be78c855b34d/Witness.lean) · [PDF](../../../theorems/computability/computability-akrabazzi-growspolynomially-1fa3be78c855b34d/Finding.pdf)
 - [Computability.TuringMachine.PostTuringMachine](../../../theorems/computability/computability-turingmachine-postturingmachine-bf7422607b161f9d/README.md) · [Lean proof](../../../theorems/computability/computability-turingmachine-postturingmachine-bf7422607b161f9d/Witness.lean) · [PDF](../../../theorems/computability/computability-turingmachine-postturingmachine-bf7422607b161f9d/Finding.pdf)
 - [Computability.TuringMachine.StackTuringMachine](../../../theorems/computability/computability-turingmachine-stackturingmachine-654ed5503c56a43e/README.md) · [Lean proof](../../../theorems/computability/computability-turingmachine-stackturingmachine-654ed5503c56a43e/Witness.lean) · [PDF](../../../theorems/computability/computability-turingmachine-stackturingmachine-654ed5503c56a43e/Finding.pdf)
+- [Computability.TuringMachine.Tape](../../../theorems/computability/computability-turingmachine-tape-3a8b43c146d4ff29/README.md) · [Lean proof](../../../theorems/computability/computability-turingmachine-tape-3a8b43c146d4ff29/Witness.lean) · [PDF](../../../theorems/computability/computability-turingmachine-tape-3a8b43c146d4ff29/Finding.pdf)

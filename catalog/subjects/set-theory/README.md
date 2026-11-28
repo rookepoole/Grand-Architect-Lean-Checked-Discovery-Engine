@@ -2,9 +2,10 @@
 
 [Archive](../../../README.md)
 
-Page 1 · entries 1–4
+Page 1 · entries 1–5
 
 - [SetTheory.Ordinal.Basic](../../../theorems/set-theory/settheory-ordinal-basic-8dd0f2203a673603/README.md) · [Lean proof](../../../theorems/set-theory/settheory-ordinal-basic-8dd0f2203a673603/Witness.lean) · [PDF](../../../theorems/set-theory/settheory-ordinal-basic-8dd0f2203a673603/Finding.pdf)
 - [SetTheory.Ordinal.Arithmetic](../../../theorems/set-theory/settheory-ordinal-arithmetic-440081ed946fa333/README.md) · [Lean proof](../../../theorems/set-theory/settheory-ordinal-arithmetic-440081ed946fa333/Witness.lean) · [PDF](../../../theorems/set-theory/settheory-ordinal-arithmetic-440081ed946fa333/Finding.pdf)
 - [SetTheory.Cardinal.Arithmetic](../../../theorems/set-theory/settheory-cardinal-arithmetic-10c6607be107f7da/README.md) · [Lean proof](../../../theorems/set-theory/settheory-cardinal-arithmetic-10c6607be107f7da/Witness.lean) · [PDF](../../../theorems/set-theory/settheory-cardinal-arithmetic-10c6607be107f7da/Finding.pdf)
 - [SetTheory.ZFC.Ordinal](../../../theorems/set-theory/settheory-zfc-ordinal-03bb911d15acde91/README.md) · [Lean proof](../../../theorems/set-theory/settheory-zfc-ordinal-03bb911d15acde91/Witness.lean) · [PDF](../../../theorems/set-theory/settheory-zfc-ordinal-03bb911d15acde91/Finding.pdf)
+- [SetTheory.ZFC.PSet](../../../theorems/set-theory/settheory-zfc-pset-9a89c37fcf65df9d/README.md) · [Lean proof](../../../theorems/set-theory/settheory-zfc-pset-9a89c37fcf65df9d/Witness.lean) · [PDF](../../../theorems/set-theory/settheory-zfc-pset-9a89c37fcf65df9d/Finding.pdf)

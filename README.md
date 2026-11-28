@@ -1,12 +1,12 @@
 # Grand Architect — Lean-checked mathematical findings
 
-**1208 verified theorems** across **49 subjects**. Of these, **199** have an indexed, explicit counterexample.
+**1213 verified theorems** across **49 subjects**. Of these, **201** have an indexed, explicit counterexample.
 
-[Browse counterexamples and the claims they refute](catalog/counterexamples/README.md) · [Latest page](catalog/counterexamples/page-0004.md)
+[Browse counterexamples and the claims they refute](catalog/counterexamples/README.md) · [Latest page](catalog/counterexamples/page-0005.md)
 
 Each finding has a formal statement and a Lean proof. Each counterexample links to the same theorem from both its subject and the counterexample index.
 
-**1208 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/linear-algebra/binary-ranks-of-two-incidence-matrices-44c8231e9436cea0/Finding.pdf).
+**1213 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/lattice-theory/distributivity-in-a-finite-subspace-lattice-181aa8fc5c21da87/Finding.pdf).
 
 ## Browse by subject
 
@@ -40,9 +40,9 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | [Geometry](catalog/subjects/geometry/README.md) | 2 | 0 |
 | [Group theory](catalog/subjects/group-theory/README.md) | 35 | 0 |
 | [Harmonic analysis](catalog/subjects/harmonic-analysis/README.md) | 34 | 34 |
-| [Harmonic analysis on binary words](catalog/subjects/harmonic-analysis-on-binary-words/README.md) · [Latest page](catalog/subjects/harmonic-analysis-on-binary-words/page-0003.md) | 105 | 0 |
+| [Harmonic analysis on binary words](catalog/subjects/harmonic-analysis-on-binary-words/README.md) · [Latest page](catalog/subjects/harmonic-analysis-on-binary-words/page-0003.md) | 108 | 0 |
 | [Information theory](catalog/subjects/information-theory/README.md) | 2 | 0 |
-| [Lattice theory](catalog/subjects/lattice-theory/README.md) | 33 | 33 |
+| [Lattice theory](catalog/subjects/lattice-theory/README.md) | 34 | 34 |
 | [Linear algebra](catalog/subjects/linear-algebra/README.md) · [Latest page](catalog/subjects/linear-algebra/page-0002.md) | 60 | 0 |
 | [Logic](catalog/subjects/logic/README.md) | 4 | 0 |
 | [Mathematical structures](catalog/subjects/mathematical-structures/README.md) | 2 | 0 |
@@ -58,7 +58,7 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | [Representation theory](catalog/subjects/representation-theory/README.md) | 2 | 0 |
 | [Ring theory](catalog/subjects/ring-theory/README.md) | 3 | 0 |
 | [Set theory](catalog/subjects/set-theory/README.md) | 2 | 0 |
-| [Spectral graph theory](catalog/subjects/spectral-graph-theory/README.md) | 33 | 33 |
+| [Spectral graph theory](catalog/subjects/spectral-graph-theory/README.md) | 34 | 34 |
 | [Topology](catalog/subjects/topology/README.md) | 1 | 0 |
 | [Universal algebra](catalog/subjects/universal-algebra/README.md) | 13 | 0 |
 

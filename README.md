@@ -1,19 +1,19 @@
 # Grand Architect — Lean-checked mathematical findings
 
-**5331 verified theorems** across **63 subjects**. Of these, **829** have an indexed, explicit counterexample.
+**5332 verified theorems** across **63 subjects**. Of these, **829** have an indexed, explicit counterexample.
 
 [Browse counterexamples and the claims they refute](catalog/counterexamples/README.md) · [Latest page](catalog/counterexamples/page-0017.md)
 
 Each finding has a formal statement and a Lean proof. Each counterexample links to the same theorem from both its subject and the counterexample index.
 
-**5331 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/theorems-and-reductions/generalized-finding-induction-by-halving-alspachconjecture-a-8d54cd74dd19fa37/Finding.pdf).
+**5332 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/algebra/algebra-polynomial-div-ff1b27b23fa09884/Finding.pdf).
 
 ## Browse by subject
 
 | Subject | Theorems | Counterexamples |
 | --- | ---: | ---: |
 | [Additive number theory](catalog/subjects/additive-number-theory/README.md) | 21 | 0 |
-| [Algebra](catalog/subjects/algebra/README.md) | 15 | 0 |
+| [Algebra](catalog/subjects/algebra/README.md) | 16 | 0 |
 | [Algebraic geometry](catalog/subjects/algebraic-geometry/README.md) | 7 | 0 |
 | [Algebraic graph theory](catalog/subjects/algebraic-graph-theory/README.md) · [Latest page](catalog/subjects/algebraic-graph-theory/page-0009.md) | 407 | 0 |
 | [Algebraic topology](catalog/subjects/algebraic-topology/README.md) · [Latest page](catalog/subjects/algebraic-topology/page-0003.md) | 143 | 140 |

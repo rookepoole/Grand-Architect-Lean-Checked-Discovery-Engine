@@ -1,12 +1,12 @@
 # Grand Architect — Lean-checked mathematical findings
 
-**4604 verified theorems** across **58 subjects**. Of these, **741** have an indexed, explicit counterexample.
+**4620 verified theorems** across **58 subjects**. Of these, **746** have an indexed, explicit counterexample.
 
 [Browse counterexamples and the claims they refute](catalog/counterexamples/README.md) · [Latest page](catalog/counterexamples/page-0015.md)
 
 Each finding has a formal statement and a Lean proof. Each counterexample links to the same theorem from both its subject and the counterexample index.
 
-**4604 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/linear-algebra/binary-ranks-of-two-incidence-matrices-92585afb0f78b268/Finding.pdf).
+**4620 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/algebraic-graph-theory/rooted-closed-walks-in-two-incidence-graphs-d2fde924c968ef16/Finding.pdf).
 
 ## Browse by subject
 
@@ -15,8 +15,8 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | [Additive number theory](catalog/subjects/additive-number-theory/README.md) | 12 | 0 |
 | [Algebra](catalog/subjects/algebra/README.md) | 11 | 0 |
 | [Algebraic geometry](catalog/subjects/algebraic-geometry/README.md) | 3 | 0 |
-| [Algebraic graph theory](catalog/subjects/algebraic-graph-theory/README.md) · [Latest page](catalog/subjects/algebraic-graph-theory/page-0008.md) | 365 | 0 |
-| [Algebraic topology](catalog/subjects/algebraic-topology/README.md) · [Latest page](catalog/subjects/algebraic-topology/page-0003.md) | 128 | 125 |
+| [Algebraic graph theory](catalog/subjects/algebraic-graph-theory/README.md) · [Latest page](catalog/subjects/algebraic-graph-theory/page-0008.md) | 367 | 0 |
+| [Algebraic topology](catalog/subjects/algebraic-topology/README.md) · [Latest page](catalog/subjects/algebraic-topology/page-0003.md) | 129 | 126 |
 | [Analysis](catalog/subjects/analysis/README.md) | 3 | 0 |
 | [Analysis on manifolds](catalog/subjects/analysis-on-manifolds/README.md) | 2 | 0 |
 | [Category theory](catalog/subjects/category-theory/README.md) | 5 | 0 |
@@ -31,10 +31,10 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | [Diffeology](catalog/subjects/diffeology/README.md) | 1 | 0 |
 | [Discrete dynamics](catalog/subjects/discrete-dynamics/README.md) · [Latest page](catalog/subjects/discrete-dynamics/page-0005.md) | 249 | 0 |
 | [Discrete dynamics and probability](catalog/subjects/discrete-dynamics-and-probability/README.md) · [Latest page](catalog/subjects/discrete-dynamics-and-probability/page-0002.md) | 99 | 0 |
-| [Discrete geometry](catalog/subjects/discrete-geometry/README.md) · [Latest page](catalog/subjects/discrete-geometry/page-0004.md) | 176 | 0 |
-| [Discrete metric geometry](catalog/subjects/discrete-metric-geometry/README.md) · [Latest page](catalog/subjects/discrete-metric-geometry/page-0017.md) | 821 | 0 |
+| [Discrete geometry](catalog/subjects/discrete-geometry/README.md) · [Latest page](catalog/subjects/discrete-geometry/page-0004.md) | 177 | 0 |
+| [Discrete metric geometry](catalog/subjects/discrete-metric-geometry/README.md) · [Latest page](catalog/subjects/discrete-metric-geometry/page-0017.md) | 823 | 0 |
 | [Discrete optimization](catalog/subjects/discrete-optimization/README.md) · [Latest page](catalog/subjects/discrete-optimization/page-0003.md) | 125 | 125 |
-| [Discrete tomography](catalog/subjects/discrete-tomography/README.md) · [Latest page](catalog/subjects/discrete-tomography/page-0003.md) | 116 | 116 |
+| [Discrete tomography](catalog/subjects/discrete-tomography/README.md) · [Latest page](catalog/subjects/discrete-tomography/page-0003.md) | 117 | 117 |
 | [Dynamics](catalog/subjects/dynamics/README.md) | 3 | 0 |
 | [Field theory](catalog/subjects/field-theory/README.md) | 3 | 0 |
 | [Fourier analysis](catalog/subjects/fourier-analysis/README.md) | 1 | 0 |
@@ -42,13 +42,13 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | [Game theory](catalog/subjects/game-theory/README.md) · [Latest page](catalog/subjects/game-theory/page-0003.md) | 125 | 0 |
 | [Geometry](catalog/subjects/geometry/README.md) | 3 | 0 |
 | [Group theory](catalog/subjects/group-theory/README.md) · [Latest page](catalog/subjects/group-theory/page-0003.md) | 131 | 0 |
-| [Harmonic analysis](catalog/subjects/harmonic-analysis/README.md) · [Latest page](catalog/subjects/harmonic-analysis/page-0003.md) | 125 | 125 |
-| [Harmonic analysis on binary words](catalog/subjects/harmonic-analysis-on-binary-words/README.md) · [Latest page](catalog/subjects/harmonic-analysis-on-binary-words/page-0012.md) | 567 | 0 |
+| [Harmonic analysis](catalog/subjects/harmonic-analysis/README.md) · [Latest page](catalog/subjects/harmonic-analysis/page-0003.md) | 126 | 126 |
+| [Harmonic analysis on binary words](catalog/subjects/harmonic-analysis-on-binary-words/README.md) · [Latest page](catalog/subjects/harmonic-analysis-on-binary-words/page-0012.md) | 571 | 0 |
 | [Information theory](catalog/subjects/information-theory/README.md) | 2 | 0 |
 | [Inner product spaces](catalog/subjects/inner-product-spaces/README.md) | 1 | 0 |
 | [L-functions](catalog/subjects/l-functions/README.md) | 1 | 0 |
-| [Lattice theory](catalog/subjects/lattice-theory/README.md) · [Latest page](catalog/subjects/lattice-theory/page-0003.md) | 125 | 125 |
-| [Linear algebra](catalog/subjects/linear-algebra/README.md) · [Latest page](catalog/subjects/linear-algebra/page-0005.md) | 249 | 0 |
+| [Lattice theory](catalog/subjects/lattice-theory/README.md) · [Latest page](catalog/subjects/lattice-theory/page-0003.md) | 126 | 126 |
+| [Linear algebra](catalog/subjects/linear-algebra/README.md) · [Latest page](catalog/subjects/linear-algebra/page-0005.md) | 250 | 0 |
 | [Locally convex spaces](catalog/subjects/locally-convex-spaces/README.md) | 1 | 0 |
 | [Logic](catalog/subjects/logic/README.md) | 6 | 0 |
 | [Mathematical structures](catalog/subjects/mathematical-structures/README.md) | 12 | 0 |
@@ -61,13 +61,13 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | [Numerical analysis](catalog/subjects/numerical-analysis/README.md) · [Latest page](catalog/subjects/numerical-analysis/page-0002.md) | 85 | 0 |
 | [Order theory](catalog/subjects/order-theory/README.md) | 21 | 0 |
 | [Probability](catalog/subjects/probability/README.md) · [Latest page](catalog/subjects/probability/page-0004.md) | 198 | 0 |
-| [Ramsey theory](catalog/subjects/ramsey-theory/README.md) · [Latest page](catalog/subjects/ramsey-theory/page-0003.md) | 146 | 0 |
+| [Ramsey theory](catalog/subjects/ramsey-theory/README.md) · [Latest page](catalog/subjects/ramsey-theory/page-0003.md) | 147 | 0 |
 | [Recurrence relations](catalog/subjects/recurrence-relations/README.md) | 12 | 0 |
 | [Representation theory](catalog/subjects/representation-theory/README.md) | 2 | 0 |
 | [Ring theory](catalog/subjects/ring-theory/README.md) | 12 | 0 |
 | [Set theory](catalog/subjects/set-theory/README.md) | 11 | 0 |
 | [Special functions](catalog/subjects/special-functions/README.md) | 1 | 0 |
-| [Spectral graph theory](catalog/subjects/spectral-graph-theory/README.md) · [Latest page](catalog/subjects/spectral-graph-theory/page-0003.md) | 125 | 125 |
+| [Spectral graph theory](catalog/subjects/spectral-graph-theory/README.md) · [Latest page](catalog/subjects/spectral-graph-theory/page-0003.md) | 126 | 126 |
 | [Topology](catalog/subjects/topology/README.md) | 5 | 0 |
 | [Universal algebra](catalog/subjects/universal-algebra/README.md) | 13 | 0 |
 

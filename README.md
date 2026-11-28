@@ -1,12 +1,12 @@
 # Grand Architect — Lean-checked mathematical findings
 
-**5119 verified theorems** across **60 subjects**. Of these, **820** have an indexed, explicit counterexample.
+**5121 verified theorems** across **60 subjects**. Of these, **821** have an indexed, explicit counterexample.
 
 [Browse counterexamples and the claims they refute](catalog/counterexamples/README.md) · [Latest page](catalog/counterexamples/page-0017.md)
 
 Each finding has a formal statement and a Lean proof. Each counterexample links to the same theorem from both its subject and the counterexample index.
 
-**5119 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/convex-geometry-and-analysis/analysis-convex-between-0f1f398c3a5ac894/Finding.pdf).
+**5121 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/linear-algebra/binary-ranks-of-two-incidence-matrices-243a327394e8c921/Finding.pdf).
 
 ## Browse by subject
 
@@ -49,7 +49,7 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | [Inner product spaces](catalog/subjects/inner-product-spaces/README.md) | 1 | 0 |
 | [L-functions](catalog/subjects/l-functions/README.md) | 1 | 0 |
 | [Lattice theory](catalog/subjects/lattice-theory/README.md) · [Latest page](catalog/subjects/lattice-theory/page-0003.md) | 139 | 139 |
-| [Linear algebra](catalog/subjects/linear-algebra/README.md) · [Latest page](catalog/subjects/linear-algebra/page-0006.md) | 280 | 0 |
+| [Linear algebra](catalog/subjects/linear-algebra/README.md) · [Latest page](catalog/subjects/linear-algebra/page-0006.md) | 281 | 0 |
 | [Locally convex spaces](catalog/subjects/locally-convex-spaces/README.md) | 1 | 0 |
 | [Logic](catalog/subjects/logic/README.md) | 8 | 0 |
 | [Mathematical structures](catalog/subjects/mathematical-structures/README.md) | 13 | 0 |
@@ -68,7 +68,7 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | [Ring theory](catalog/subjects/ring-theory/README.md) | 13 | 0 |
 | [Set theory](catalog/subjects/set-theory/README.md) | 11 | 0 |
 | [Special functions](catalog/subjects/special-functions/README.md) | 1 | 0 |
-| [Spectral graph theory](catalog/subjects/spectral-graph-theory/README.md) · [Latest page](catalog/subjects/spectral-graph-theory/page-0003.md) | 138 | 138 |
+| [Spectral graph theory](catalog/subjects/spectral-graph-theory/README.md) · [Latest page](catalog/subjects/spectral-graph-theory/page-0003.md) | 139 | 139 |
 | [Theorems and reductions](catalog/subjects/theorems-and-reductions/README.md) | 20 | 0 |
 | [Topology](catalog/subjects/topology/README.md) | 6 | 0 |
 | [Universal algebra](catalog/subjects/universal-algebra/README.md) | 13 | 0 |

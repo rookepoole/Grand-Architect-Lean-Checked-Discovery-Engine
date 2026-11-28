@@ -1,12 +1,12 @@
 # Grand Architect — Lean-checked mathematical findings
 
-**887 verified theorems** across **47 subjects**. Of these, **154** have an indexed, explicit counterexample.
+**888 verified theorems** across **47 subjects**. Of these, **154** have an indexed, explicit counterexample.
 
 [Browse counterexamples and the claims they refute](catalog/counterexamples/README.md) · [Latest page](catalog/counterexamples/page-0004.md)
 
 Each finding has a formal statement and a Lean proof. Each counterexample links to the same theorem from both its subject and the counterexample index.
 
-**887 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/group-theory/dihedral-orbits-of-binary-words-398a76ad009b6e2e/Finding.pdf).
+**888 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/linear-algebra/binary-ranks-of-two-incidence-matrices-f27028f2af043f6e/Finding.pdf).
 
 ## Browse by subject
 
@@ -41,7 +41,7 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | [Harmonic analysis on binary words](catalog/subjects/harmonic-analysis-on-binary-words/README.md) · [Latest page](catalog/subjects/harmonic-analysis-on-binary-words/page-0002.md) | 68 | 0 |
 | [Information theory](catalog/subjects/information-theory/README.md) | 2 | 0 |
 | [Lattice theory](catalog/subjects/lattice-theory/README.md) | 26 | 26 |
-| [Linear algebra](catalog/subjects/linear-algebra/README.md) | 40 | 0 |
+| [Linear algebra](catalog/subjects/linear-algebra/README.md) | 41 | 0 |
 | [Logic](catalog/subjects/logic/README.md) | 4 | 0 |
 | [Mathematical structures](catalog/subjects/mathematical-structures/README.md) | 2 | 0 |
 | [Measure theory](catalog/subjects/measure-theory/README.md) | 3 | 0 |

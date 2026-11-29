@@ -1,12 +1,12 @@
 # Grand Architect — Lean-checked mathematical findings
 
-**5860 verified theorems** across **70 subjects**. Of these, **863** have an indexed, explicit counterexample.
+**5862 verified theorems** across **70 subjects**. Of these, **863** have an indexed, explicit counterexample.
 
 [Browse counterexamples and the claims they refute](catalog/counterexamples/README.md) · [Latest page](catalog/counterexamples/page-0018.md)
 
 Each finding has a formal statement and a Lean proof. Each counterexample links to the same theorem from both its subject and the counterexample index.
 
-**5860 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/number-theory/convergents-bounding-the-square-root-of-two-770571d32905794d/Finding.pdf).
+**5862 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/group-theory/grouptheory-subgroup-simple-cc26993f911e3410/Finding.pdf).
 
 ## Browse by subject
 
@@ -40,12 +40,12 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | [Field theory](catalog/subjects/field-theory/README.md) | 5 | 0 |
 | [Formalized conjectures](catalog/subjects/formalized-conjectures/README.md) | 1 | 0 |
 | [Foundational mathematics](catalog/subjects/foundational-mathematics/README.md) | 18 | 0 |
-| [Fourier analysis](catalog/subjects/fourier-analysis/README.md) | 4 | 0 |
+| [Fourier analysis](catalog/subjects/fourier-analysis/README.md) | 5 | 0 |
 | [Function spaces](catalog/subjects/function-spaces/README.md) | 1 | 0 |
 | [Functional programming](catalog/subjects/functional-programming/README.md) | 1 | 0 |
 | [Game theory](catalog/subjects/game-theory/README.md) · [Latest page](catalog/subjects/game-theory/page-0003.md) | 146 | 0 |
 | [Geometry](catalog/subjects/geometry/README.md) | 6 | 0 |
-| [Group theory](catalog/subjects/group-theory/README.md) · [Latest page](catalog/subjects/group-theory/page-0004.md) | 162 | 0 |
+| [Group theory](catalog/subjects/group-theory/README.md) · [Latest page](catalog/subjects/group-theory/page-0004.md) | 163 | 0 |
 | [Harmonic analysis](catalog/subjects/harmonic-analysis/README.md) · [Latest page](catalog/subjects/harmonic-analysis/page-0003.md) | 145 | 145 |
 | [Harmonic analysis on binary words](catalog/subjects/harmonic-analysis-on-binary-words/README.md) · [Latest page](catalog/subjects/harmonic-analysis-on-binary-words/page-0014.md) | 689 | 0 |
 | [Information theory](catalog/subjects/information-theory/README.md) | 12 | 0 |

@@ -2,7 +2,7 @@
 
 [Archive](../../../README.md)
 
-Page 1 · entries 1–11
+Page 1 · entries 1–12
 
 - [InformationTheory.Hamming](../../../theorems/information-theory/informationtheory-hamming-71069f592702bc7c/README.md) · [Lean proof](../../../theorems/information-theory/informationtheory-hamming-71069f592702bc7c/Witness.lean) · [PDF](../../../theorems/information-theory/informationtheory-hamming-71069f592702bc7c/Finding.pdf)
 - [InformationTheory.Hamming](../../../theorems/information-theory/informationtheory-hamming-bd808543079880b5/README.md) · [Lean proof](../../../theorems/information-theory/informationtheory-hamming-bd808543079880b5/Witness.lean) · [PDF](../../../theorems/information-theory/informationtheory-hamming-bd808543079880b5/Finding.pdf)
@@ -15,3 +15,4 @@ Page 1 · entries 1–11
 - [InformationTheory.Hamming](../../../theorems/information-theory/informationtheory-hamming-f0ead7078aec6de5/README.md) · [Lean proof](../../../theorems/information-theory/informationtheory-hamming-f0ead7078aec6de5/Witness.lean) · [PDF](../../../theorems/information-theory/informationtheory-hamming-f0ead7078aec6de5/Finding.pdf)
 - [InformationTheory.Hamming](../../../theorems/information-theory/informationtheory-hamming-03de30d6db473062/README.md) · [Lean proof](../../../theorems/information-theory/informationtheory-hamming-03de30d6db473062/Witness.lean) · [PDF](../../../theorems/information-theory/informationtheory-hamming-03de30d6db473062/Finding.pdf)
 - [InformationTheory.Hamming](../../../theorems/information-theory/informationtheory-hamming-7fb2da6e75abd9e7/README.md) · [Lean proof](../../../theorems/information-theory/informationtheory-hamming-7fb2da6e75abd9e7/Witness.lean) · [PDF](../../../theorems/information-theory/informationtheory-hamming-7fb2da6e75abd9e7/Finding.pdf)
+- [InformationTheory.Hamming](../../../theorems/information-theory/informationtheory-hamming-e3559c4c3a6b4da3/README.md) · [Lean proof](../../../theorems/information-theory/informationtheory-hamming-e3559c4c3a6b4da3/Witness.lean) · [PDF](../../../theorems/information-theory/informationtheory-hamming-e3559c4c3a6b4da3/Finding.pdf)

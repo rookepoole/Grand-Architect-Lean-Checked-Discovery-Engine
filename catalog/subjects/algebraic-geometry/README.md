@@ -2,7 +2,7 @@
 
 [Archive](../../../README.md)
 
-Page 1 · entries 1–11
+Page 1 · entries 1–12
 
 - [AlgebraicGeometry.AffineScheme](../../../theorems/algebraic-geometry/algebraicgeometry-affinescheme-98e277c64d9ca961/README.md) · [Lean proof](../../../theorems/algebraic-geometry/algebraicgeometry-affinescheme-98e277c64d9ca961/Witness.lean) · [PDF](../../../theorems/algebraic-geometry/algebraicgeometry-affinescheme-98e277c64d9ca961/Finding.pdf)
 - [AlgebraicGeometry.EllipticCurve.Affine.Basic](../../../theorems/algebraic-geometry/algebraicgeometry-ellipticcurve-affine-basic-3cf082998b5cc9eb/README.md) · [Lean proof](../../../theorems/algebraic-geometry/algebraicgeometry-ellipticcurve-affine-basic-3cf082998b5cc9eb/Witness.lean) · [PDF](../../../theorems/algebraic-geometry/algebraicgeometry-ellipticcurve-affine-basic-3cf082998b5cc9eb/Finding.pdf)
@@ -15,3 +15,4 @@ Page 1 · entries 1–11
 - [AlgebraicGeometry.EllipticCurve.Affine.AddSubMap](../../../theorems/algebraic-geometry/algebraicgeometry-ellipticcurve-affine-addsubmap-cb69ef3b92d0adc3/README.md) · [Lean proof](../../../theorems/algebraic-geometry/algebraicgeometry-ellipticcurve-affine-addsubmap-cb69ef3b92d0adc3/Witness.lean) · [PDF](../../../theorems/algebraic-geometry/algebraicgeometry-ellipticcurve-affine-addsubmap-cb69ef3b92d0adc3/Finding.pdf)
 - [AlgebraicGeometry.EllipticCurve.Affine.AddSubMap](../../../theorems/algebraic-geometry/algebraicgeometry-ellipticcurve-affine-addsubmap-65998c78323f14cf/README.md) · [Lean proof](../../../theorems/algebraic-geometry/algebraicgeometry-ellipticcurve-affine-addsubmap-65998c78323f14cf/Witness.lean) · [PDF](../../../theorems/algebraic-geometry/algebraicgeometry-ellipticcurve-affine-addsubmap-65998c78323f14cf/Finding.pdf)
 - [AlgebraicGeometry.FunctionField](../../../theorems/algebraic-geometry/algebraicgeometry-functionfield-2b480ef6d2b45ce9/README.md) · [Lean proof](../../../theorems/algebraic-geometry/algebraicgeometry-functionfield-2b480ef6d2b45ce9/Witness.lean) · [PDF](../../../theorems/algebraic-geometry/algebraicgeometry-functionfield-2b480ef6d2b45ce9/Finding.pdf)
+- [AlgebraicGeometry.Morphisms.Finite](../../../theorems/algebraic-geometry/algebraicgeometry-morphisms-finite-7a24528042a7fa87/README.md) · [Lean proof](../../../theorems/algebraic-geometry/algebraicgeometry-morphisms-finite-7a24528042a7fa87/Witness.lean) · [PDF](../../../theorems/algebraic-geometry/algebraicgeometry-morphisms-finite-7a24528042a7fa87/Finding.pdf)

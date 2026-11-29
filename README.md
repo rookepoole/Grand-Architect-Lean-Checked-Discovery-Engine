@@ -1,12 +1,12 @@
 # Grand Architect — Lean-checked mathematical findings
 
-**5900 verified theorems** across **70 subjects**. Of these, **865** have an indexed, explicit counterexample.
+**5904 verified theorems** across **70 subjects**. Of these, **865** have an indexed, explicit counterexample.
 
 [Browse counterexamples and the claims they refute](catalog/counterexamples/README.md) · [Latest page](catalog/counterexamples/page-0018.md)
 
 Each finding has a formal statement and a Lean proof. Each counterexample links to the same theorem from both its subject and the counterexample index.
 
-**5900 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/discrete-dynamics/finite-collatz-first-hit-times-9bfc8e585c196a16/Finding.pdf).
+**5904 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/algebraic-graph-theory/rooted-closed-walks-in-two-incidence-graphs-218b40957335fc3d/Finding.pdf).
 
 ## Browse by subject
 
@@ -15,7 +15,7 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | [Additive number theory](catalog/subjects/additive-number-theory/README.md) | 50 | 0 |
 | [Algebra](catalog/subjects/algebra/README.md) | 31 | 0 |
 | [Algebraic geometry](catalog/subjects/algebraic-geometry/README.md) | 13 | 0 |
-| [Algebraic graph theory](catalog/subjects/algebraic-graph-theory/README.md) · [Latest page](catalog/subjects/algebraic-graph-theory/page-0009.md) | 424 | 0 |
+| [Algebraic graph theory](catalog/subjects/algebraic-graph-theory/README.md) · [Latest page](catalog/subjects/algebraic-graph-theory/page-0009.md) | 426 | 0 |
 | [Algebraic number theory](catalog/subjects/algebraic-number-theory/README.md) | 1 | 0 |
 | [Algebraic topology](catalog/subjects/algebraic-topology/README.md) · [Latest page](catalog/subjects/algebraic-topology/page-0003.md) | 149 | 146 |
 | [Analysis](catalog/subjects/analysis/README.md) | 41 | 0 |
@@ -37,7 +37,7 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | [Discrete optimization](catalog/subjects/discrete-optimization/README.md) · [Latest page](catalog/subjects/discrete-optimization/page-0003.md) | 146 | 146 |
 | [Discrete tomography](catalog/subjects/discrete-tomography/README.md) · [Latest page](catalog/subjects/discrete-tomography/page-0003.md) | 135 | 135 |
 | [Dynamics](catalog/subjects/dynamics/README.md) | 11 | 0 |
-| [Field theory](catalog/subjects/field-theory/README.md) | 5 | 0 |
+| [Field theory](catalog/subjects/field-theory/README.md) | 6 | 0 |
 | [Formalized conjectures](catalog/subjects/formalized-conjectures/README.md) | 1 | 0 |
 | [Foundational mathematics](catalog/subjects/foundational-mathematics/README.md) | 18 | 0 |
 | [Fourier analysis](catalog/subjects/fourier-analysis/README.md) | 6 | 0 |
@@ -76,7 +76,7 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | [Representation theory](catalog/subjects/representation-theory/README.md) | 6 | 0 |
 | [Ring theory](catalog/subjects/ring-theory/README.md) | 22 | 0 |
 | [Set theory](catalog/subjects/set-theory/README.md) | 14 | 0 |
-| [Special functions](catalog/subjects/special-functions/README.md) | 5 | 0 |
+| [Special functions](catalog/subjects/special-functions/README.md) | 6 | 0 |
 | [Spectral graph theory](catalog/subjects/spectral-graph-theory/README.md) · [Latest page](catalog/subjects/spectral-graph-theory/page-0003.md) | 146 | 146 |
 | [Theorems and reductions](catalog/subjects/theorems-and-reductions/README.md) · [Latest page](catalog/subjects/theorems-and-reductions/page-0002.md) | 96 | 0 |
 | [Topology](catalog/subjects/topology/README.md) | 21 | 0 |

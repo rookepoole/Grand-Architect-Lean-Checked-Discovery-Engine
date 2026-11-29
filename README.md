@@ -1,12 +1,12 @@
 # Grand Architect — Lean-checked mathematical findings
 
-**5867 verified theorems** across **70 subjects**. Of these, **863** have an indexed, explicit counterexample.
+**5869 verified theorems** across **70 subjects**. Of these, **863** have an indexed, explicit counterexample.
 
 [Browse counterexamples and the claims they refute](catalog/counterexamples/README.md) · [Latest page](catalog/counterexamples/page-0018.md)
 
 Each finding has a formal statement and a Lean proof. Each counterexample links to the same theorem from both its subject and the counterexample index.
 
-**5867 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/algebraic-graph-theory/rooted-closed-walks-in-two-incidence-graphs-c7d04d0e01ef2bea/Finding.pdf).
+**5869 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/analysis/analysis-normed-algebra-logarithm-3449a1e6071281dd/Finding.pdf).
 
 ## Browse by subject
 
@@ -18,7 +18,7 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | [Algebraic graph theory](catalog/subjects/algebraic-graph-theory/README.md) · [Latest page](catalog/subjects/algebraic-graph-theory/page-0009.md) | 424 | 0 |
 | [Algebraic number theory](catalog/subjects/algebraic-number-theory/README.md) | 1 | 0 |
 | [Algebraic topology](catalog/subjects/algebraic-topology/README.md) · [Latest page](catalog/subjects/algebraic-topology/page-0003.md) | 149 | 146 |
-| [Analysis](catalog/subjects/analysis/README.md) | 39 | 0 |
+| [Analysis](catalog/subjects/analysis/README.md) | 40 | 0 |
 | [Analysis on manifolds](catalog/subjects/analysis-on-manifolds/README.md) | 13 | 0 |
 | [Category theory](catalog/subjects/category-theory/README.md) | 12 | 0 |
 | [Coding theory and inverse problems](catalog/subjects/coding-theory-and-inverse-problems/README.md) · [Latest page](catalog/subjects/coding-theory-and-inverse-problems/page-0005.md) | 207 | 0 |
@@ -71,7 +71,7 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | [Order theory](catalog/subjects/order-theory/README.md) | 41 | 0 |
 | [Probability](catalog/subjects/probability/README.md) · [Latest page](catalog/subjects/probability/page-0005.md) | 232 | 0 |
 | [Probability kernels](catalog/subjects/probability-kernels/README.md) | 1 | 0 |
-| [Ramsey theory](catalog/subjects/ramsey-theory/README.md) · [Latest page](catalog/subjects/ramsey-theory/page-0005.md) | 201 | 0 |
+| [Ramsey theory](catalog/subjects/ramsey-theory/README.md) · [Latest page](catalog/subjects/ramsey-theory/page-0005.md) | 202 | 0 |
 | [Recurrence relations](catalog/subjects/recurrence-relations/README.md) | 12 | 0 |
 | [Representation theory](catalog/subjects/representation-theory/README.md) | 6 | 0 |
 | [Ring theory](catalog/subjects/ring-theory/README.md) | 21 | 0 |

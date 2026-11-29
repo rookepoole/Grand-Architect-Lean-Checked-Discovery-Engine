@@ -2,7 +2,7 @@
 
 [Archive](../../../README.md)
 
-Page 1 · entries 1–39
+Page 1 · entries 1–40
 
 - [Analysis.Asymptotics.Basic](../../../theorems/analysis/analysis-asymptotics-basic-a0271bc73ea995cc/README.md) · [Lean proof](../../../theorems/analysis/analysis-asymptotics-basic-a0271bc73ea995cc/Witness.lean) · [PDF](../../../theorems/analysis/analysis-asymptotics-basic-a0271bc73ea995cc/Finding.pdf)
 - [Analysis.RCLike.Basic](../../../theorems/analysis/analysis-rclike-basic-5c1230ff92adc385/README.md) · [Lean proof](../../../theorems/analysis/analysis-rclike-basic-5c1230ff92adc385/Witness.lean) · [PDF](../../../theorems/analysis/analysis-rclike-basic-5c1230ff92adc385/Finding.pdf)
@@ -43,3 +43,4 @@ Page 1 · entries 1–39
 - [Analysis.Real.Sqrt](../../../theorems/analysis/analysis-real-sqrt-40ea020db6e2df22/README.md) · [Lean proof](../../../theorems/analysis/analysis-real-sqrt-40ea020db6e2df22/Witness.lean) · [PDF](../../../theorems/analysis/analysis-real-sqrt-40ea020db6e2df22/Finding.pdf)
 - [Analysis.Real.Sqrt](../../../theorems/analysis/analysis-real-sqrt-aca7127abf83744a/README.md) · [Lean proof](../../../theorems/analysis/analysis-real-sqrt-aca7127abf83744a/Witness.lean) · [PDF](../../../theorems/analysis/analysis-real-sqrt-aca7127abf83744a/Finding.pdf)
 - [Analysis.RCLike.Sqrt](../../../theorems/analysis/analysis-rclike-sqrt-b428dfabf184c518/README.md) · [Lean proof](../../../theorems/analysis/analysis-rclike-sqrt-b428dfabf184c518/Witness.lean) · [PDF](../../../theorems/analysis/analysis-rclike-sqrt-b428dfabf184c518/Finding.pdf)
+- [Analysis.Normed.Algebra.Logarithm](../../../theorems/analysis/analysis-normed-algebra-logarithm-3449a1e6071281dd/README.md) · [Lean proof](../../../theorems/analysis/analysis-normed-algebra-logarithm-3449a1e6071281dd/Witness.lean) · [PDF](../../../theorems/analysis/analysis-normed-algebra-logarithm-3449a1e6071281dd/Finding.pdf)

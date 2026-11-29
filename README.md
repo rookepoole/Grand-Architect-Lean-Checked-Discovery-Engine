@@ -1,12 +1,12 @@
 # Grand Architect — Lean-checked mathematical findings
 
-**5796 verified theorems** across **69 subjects**. Of these, **859** have an indexed, explicit counterexample.
+**5797 verified theorems** across **69 subjects**. Of these, **859** have an indexed, explicit counterexample.
 
 [Browse counterexamples and the claims they refute](catalog/counterexamples/README.md) · [Latest page](catalog/counterexamples/page-0018.md)
 
 Each finding has a formal statement and a Lean proof. Each counterexample links to the same theorem from both its subject and the counterexample index.
 
-**5796 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/algebraic-graph-theory/common-neighbor-counts-of-cyclic-incidence-graphs-738e559ebb5da9e0/Finding.pdf).
+**5797 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/coding-theory-and-inverse-problems/indistinguishable-labelled-pairs-after-coordinate-erasure-fbec83316b8f6a44/Finding.pdf).
 
 ## Browse by subject
 
@@ -21,7 +21,7 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | [Analysis](catalog/subjects/analysis/README.md) | 35 | 0 |
 | [Analysis on manifolds](catalog/subjects/analysis-on-manifolds/README.md) | 9 | 0 |
 | [Category theory](catalog/subjects/category-theory/README.md) | 12 | 0 |
-| [Coding theory and inverse problems](catalog/subjects/coding-theory-and-inverse-problems/README.md) · [Latest page](catalog/subjects/coding-theory-and-inverse-problems/page-0005.md) | 206 | 0 |
+| [Coding theory and inverse problems](catalog/subjects/coding-theory-and-inverse-problems/README.md) · [Latest page](catalog/subjects/coding-theory-and-inverse-problems/page-0005.md) | 207 | 0 |
 | [Combinatorial design theory](catalog/subjects/combinatorial-design-theory/README.md) | 22 | 0 |
 | [Combinatorics](catalog/subjects/combinatorics/README.md) | 26 | 0 |
 | [Complex analysis](catalog/subjects/complex-analysis/README.md) | 8 | 0 |

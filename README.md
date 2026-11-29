@@ -1,12 +1,12 @@
 # Grand Architect — Lean-checked mathematical findings
 
-**5656 verified theorems** across **67 subjects**. Of these, **852** have an indexed, explicit counterexample.
+**5658 verified theorems** across **67 subjects**. Of these, **852** have an indexed, explicit counterexample.
 
 [Browse counterexamples and the claims they refute](catalog/counterexamples/README.md) · [Latest page](catalog/counterexamples/page-0018.md)
 
 Each finding has a formal statement and a Lean proof. Each counterexample links to the same theorem from both its subject and the counterexample index.
 
-**5656 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/order-theory/order-completelattice-finset-2ba15e41b8f1649e/Finding.pdf).
+**5658 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/theorems-and-reductions/reduction-induction-by-halving-arxiv-2107-12475-collatzlike-8e6c101a3a0468ff/Finding.pdf).
 
 ## Browse by subject
 
@@ -65,7 +65,7 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | [Nonassociative algebra](catalog/subjects/nonassociative-algebra/README.md) | 1 | 0 |
 | [Number theory](catalog/subjects/number-theory/README.md) · [Latest page](catalog/subjects/number-theory/page-0004.md) | 184 | 0 |
 | [Numerical analysis](catalog/subjects/numerical-analysis/README.md) · [Latest page](catalog/subjects/numerical-analysis/page-0002.md) | 89 | 0 |
-| [Order theory](catalog/subjects/order-theory/README.md) | 35 | 0 |
+| [Order theory](catalog/subjects/order-theory/README.md) | 36 | 0 |
 | [Probability](catalog/subjects/probability/README.md) · [Latest page](catalog/subjects/probability/page-0005.md) | 228 | 0 |
 | [Probability kernels](catalog/subjects/probability-kernels/README.md) | 1 | 0 |
 | [Ramsey theory](catalog/subjects/ramsey-theory/README.md) · [Latest page](catalog/subjects/ramsey-theory/page-0004.md) | 190 | 0 |
@@ -75,7 +75,7 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | [Set theory](catalog/subjects/set-theory/README.md) | 13 | 0 |
 | [Special functions](catalog/subjects/special-functions/README.md) | 4 | 0 |
 | [Spectral graph theory](catalog/subjects/spectral-graph-theory/README.md) · [Latest page](catalog/subjects/spectral-graph-theory/page-0003.md) | 144 | 144 |
-| [Theorems and reductions](catalog/subjects/theorems-and-reductions/README.md) · [Latest page](catalog/subjects/theorems-and-reductions/page-0002.md) | 75 | 0 |
+| [Theorems and reductions](catalog/subjects/theorems-and-reductions/README.md) · [Latest page](catalog/subjects/theorems-and-reductions/page-0002.md) | 76 | 0 |
 | [Topology](catalog/subjects/topology/README.md) | 18 | 0 |
 | [Universal algebra](catalog/subjects/universal-algebra/README.md) | 13 | 0 |
 | [p-adic numbers](catalog/subjects/p-adic-numbers/README.md) | 2 | 0 |

@@ -1,12 +1,12 @@
 # Grand Architect — Lean-checked mathematical findings
 
-**5830 verified theorems** across **70 subjects**. Of these, **862** have an indexed, explicit counterexample.
+**5832 verified theorems** across **70 subjects**. Of these, **862** have an indexed, explicit counterexample.
 
 [Browse counterexamples and the claims they refute](catalog/counterexamples/README.md) · [Latest page](catalog/counterexamples/page-0018.md)
 
 Each finding has a formal statement and a Lean proof. Each counterexample links to the same theorem from both its subject and the counterexample index.
 
-**5830 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/meromorphic-functions/analysis-meromorphic-normalform-428853d7934a6660/Finding.pdf).
+**5832 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/group-theory/dihedral-orbits-of-binary-words-c97e686e65a4bd0c/Finding.pdf).
 
 ## Browse by subject
 
@@ -45,9 +45,9 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | [Functional programming](catalog/subjects/functional-programming/README.md) | 1 | 0 |
 | [Game theory](catalog/subjects/game-theory/README.md) · [Latest page](catalog/subjects/game-theory/page-0003.md) | 145 | 0 |
 | [Geometry](catalog/subjects/geometry/README.md) | 6 | 0 |
-| [Group theory](catalog/subjects/group-theory/README.md) · [Latest page](catalog/subjects/group-theory/page-0004.md) | 160 | 0 |
+| [Group theory](catalog/subjects/group-theory/README.md) · [Latest page](catalog/subjects/group-theory/page-0004.md) | 161 | 0 |
 | [Harmonic analysis](catalog/subjects/harmonic-analysis/README.md) · [Latest page](catalog/subjects/harmonic-analysis/page-0003.md) | 145 | 145 |
-| [Harmonic analysis on binary words](catalog/subjects/harmonic-analysis-on-binary-words/README.md) · [Latest page](catalog/subjects/harmonic-analysis-on-binary-words/page-0014.md) | 687 | 0 |
+| [Harmonic analysis on binary words](catalog/subjects/harmonic-analysis-on-binary-words/README.md) · [Latest page](catalog/subjects/harmonic-analysis-on-binary-words/page-0014.md) | 688 | 0 |
 | [Information theory](catalog/subjects/information-theory/README.md) | 12 | 0 |
 | [Inner product spaces](catalog/subjects/inner-product-spaces/README.md) | 7 | 0 |
 | [L-functions](catalog/subjects/l-functions/README.md) | 2 | 0 |

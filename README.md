@@ -1,12 +1,12 @@
 # Grand Architect — Lean-checked mathematical findings
 
-**5924 verified theorems** across **70 subjects**. Of these, **868** have an indexed, explicit counterexample.
+**5926 verified theorems** across **70 subjects**. Of these, **868** have an indexed, explicit counterexample.
 
 [Browse counterexamples and the claims they refute](catalog/counterexamples/README.md) · [Latest page](catalog/counterexamples/page-0018.md)
 
 Each finding has a formal statement and a Lean proof. Each counterexample links to the same theorem from both its subject and the counterexample index.
 
-**5924 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/mathematical-structures/data-string-basic-7602425f94692407/Finding.pdf).
+**5926 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/fourier-analysis/analysis-fourier-addcircle-39371528b3634ec0/Finding.pdf).
 
 ## Browse by subject
 
@@ -30,7 +30,7 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | [Convex geometry](catalog/subjects/convex-geometry/README.md) | 11 | 0 |
 | [Convex geometry and analysis](catalog/subjects/convex-geometry-and-analysis/README.md) | 7 | 0 |
 | [Diffeology](catalog/subjects/diffeology/README.md) | 1 | 0 |
-| [Discrete dynamics](catalog/subjects/discrete-dynamics/README.md) · [Latest page](catalog/subjects/discrete-dynamics/page-0007.md) | 323 | 0 |
+| [Discrete dynamics](catalog/subjects/discrete-dynamics/README.md) · [Latest page](catalog/subjects/discrete-dynamics/page-0007.md) | 324 | 0 |
 | [Discrete dynamics and probability](catalog/subjects/discrete-dynamics-and-probability/README.md) · [Latest page](catalog/subjects/discrete-dynamics-and-probability/page-0003.md) | 116 | 0 |
 | [Discrete geometry](catalog/subjects/discrete-geometry/README.md) · [Latest page](catalog/subjects/discrete-geometry/page-0004.md) | 199 | 0 |
 | [Discrete metric geometry](catalog/subjects/discrete-metric-geometry/README.md) · [Latest page](catalog/subjects/discrete-metric-geometry/page-0020.md) | 980 | 0 |
@@ -40,7 +40,7 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | [Field theory](catalog/subjects/field-theory/README.md) | 6 | 0 |
 | [Formalized conjectures](catalog/subjects/formalized-conjectures/README.md) | 1 | 0 |
 | [Foundational mathematics](catalog/subjects/foundational-mathematics/README.md) | 18 | 0 |
-| [Fourier analysis](catalog/subjects/fourier-analysis/README.md) | 6 | 0 |
+| [Fourier analysis](catalog/subjects/fourier-analysis/README.md) | 7 | 0 |
 | [Function spaces](catalog/subjects/function-spaces/README.md) | 1 | 0 |
 | [Functional programming](catalog/subjects/functional-programming/README.md) | 1 | 0 |
 | [Game theory](catalog/subjects/game-theory/README.md) · [Latest page](catalog/subjects/game-theory/page-0003.md) | 146 | 0 |

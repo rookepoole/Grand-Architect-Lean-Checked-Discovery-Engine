@@ -1,19 +1,19 @@
 # Grand Architect — Lean-checked mathematical findings
 
-**5809 verified theorems** across **69 subjects**. Of these, **860** have an indexed, explicit counterexample.
+**5811 verified theorems** across **69 subjects**. Of these, **860** have an indexed, explicit counterexample.
 
 [Browse counterexamples and the claims they refute](catalog/counterexamples/README.md) · [Latest page](catalog/counterexamples/page-0018.md)
 
 Each finding has a formal statement and a Lean proof. Each counterexample links to the same theorem from both its subject and the counterexample index.
 
-**5809 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/analysis-on-manifolds/geometry-manifold-riemannian-pathelength-b18b474a430e0cb1/Finding.pdf).
+**5811 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/algebra/algebra-ring-basic-a7db89a5d0951db7/Finding.pdf).
 
 ## Browse by subject
 
 | Subject | Theorems | Counterexamples |
 | --- | ---: | ---: |
 | [Additive number theory](catalog/subjects/additive-number-theory/README.md) | 46 | 0 |
-| [Algebra](catalog/subjects/algebra/README.md) | 28 | 0 |
+| [Algebra](catalog/subjects/algebra/README.md) | 30 | 0 |
 | [Algebraic geometry](catalog/subjects/algebraic-geometry/README.md) | 12 | 0 |
 | [Algebraic graph theory](catalog/subjects/algebraic-graph-theory/README.md) · [Latest page](catalog/subjects/algebraic-graph-theory/page-0009.md) | 422 | 0 |
 | [Algebraic number theory](catalog/subjects/algebraic-number-theory/README.md) | 1 | 0 |

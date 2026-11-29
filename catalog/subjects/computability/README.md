@@ -2,7 +2,7 @@
 
 [Archive](../../../README.md)
 
-Page 1 · entries 1–28
+Page 1 · entries 1–29
 
 - [Computability.Ackermann](../../../theorems/computability/computability-ackermann-2f0cc44c38d93e51/README.md) · [Lean proof](../../../theorems/computability/computability-ackermann-2f0cc44c38d93e51/Witness.lean) · [PDF](../../../theorems/computability/computability-ackermann-2f0cc44c38d93e51/Finding.pdf)
 - [Computability.DFA](../../../theorems/computability/computability-dfa-ed3e0b8fff2c1c8c/README.md) · [Lean proof](../../../theorems/computability/computability-dfa-ed3e0b8fff2c1c8c/Witness.lean) · [PDF](../../../theorems/computability/computability-dfa-ed3e0b8fff2c1c8c/Finding.pdf)
@@ -32,3 +32,4 @@ Page 1 · entries 1–28
 - [Computability.RegularExpressions](../../../theorems/computability/computability-regularexpressions-21aec485a7e2b622/README.md) · [Lean proof](../../../theorems/computability/computability-regularexpressions-21aec485a7e2b622/Witness.lean) · [PDF](../../../theorems/computability/computability-regularexpressions-21aec485a7e2b622/Finding.pdf)
 - [Computability.Ackermann](../../../theorems/computability/computability-ackermann-b39f2b5ecc737ca5/README.md) · [Lean proof](../../../theorems/computability/computability-ackermann-b39f2b5ecc737ca5/Witness.lean) · [PDF](../../../theorems/computability/computability-ackermann-b39f2b5ecc737ca5/Finding.pdf)
 - [Computability.Primrec.Basic](../../../theorems/computability/computability-primrec-basic-6e6153fc5de03abc/README.md) · [Lean proof](../../../theorems/computability/computability-primrec-basic-6e6153fc5de03abc/Witness.lean) · [PDF](../../../theorems/computability/computability-primrec-basic-6e6153fc5de03abc/Finding.pdf)
+- [Computability.Primrec.Basic](../../../theorems/computability/computability-primrec-basic-eab61fde756d28ec/README.md) · [Lean proof](../../../theorems/computability/computability-primrec-basic-eab61fde756d28ec/Witness.lean) · [PDF](../../../theorems/computability/computability-primrec-basic-eab61fde756d28ec/Finding.pdf)

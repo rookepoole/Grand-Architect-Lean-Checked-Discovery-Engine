@@ -1,12 +1,12 @@
 # Grand Architect — Lean-checked mathematical findings
 
-**5834 verified theorems** across **70 subjects**. Of these, **862** have an indexed, explicit counterexample.
+**5836 verified theorems** across **70 subjects**. Of these, **862** have an indexed, explicit counterexample.
 
 [Browse counterexamples and the claims they refute](catalog/counterexamples/README.md) · [Latest page](catalog/counterexamples/page-0018.md)
 
 Each finding has a formal statement and a Lean proof. Each counterexample links to the same theorem from both its subject and the counterexample index.
 
-**5834 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/computability/computability-primrec-basic-6e6153fc5de03abc/Finding.pdf).
+**5836 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/group-theory/grouptheory-specificgroups-alternating-kleinfour-391fa059e8bca0d6/Finding.pdf).
 
 ## Browse by subject
 
@@ -26,7 +26,7 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | [Combinatorics](catalog/subjects/combinatorics/README.md) | 26 | 0 |
 | [Complex analysis](catalog/subjects/complex-analysis/README.md) | 8 | 0 |
 | [Complex dynamics](catalog/subjects/complex-dynamics/README.md) · [Latest page](catalog/subjects/complex-dynamics/page-0003.md) | 113 | 0 |
-| [Computability](catalog/subjects/computability/README.md) | 28 | 0 |
+| [Computability](catalog/subjects/computability/README.md) | 29 | 0 |
 | [Convex geometry](catalog/subjects/convex-geometry/README.md) | 10 | 0 |
 | [Convex geometry and analysis](catalog/subjects/convex-geometry-and-analysis/README.md) | 7 | 0 |
 | [Diffeology](catalog/subjects/diffeology/README.md) | 1 | 0 |
@@ -45,7 +45,7 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | [Functional programming](catalog/subjects/functional-programming/README.md) | 1 | 0 |
 | [Game theory](catalog/subjects/game-theory/README.md) · [Latest page](catalog/subjects/game-theory/page-0003.md) | 145 | 0 |
 | [Geometry](catalog/subjects/geometry/README.md) | 6 | 0 |
-| [Group theory](catalog/subjects/group-theory/README.md) · [Latest page](catalog/subjects/group-theory/page-0004.md) | 161 | 0 |
+| [Group theory](catalog/subjects/group-theory/README.md) · [Latest page](catalog/subjects/group-theory/page-0004.md) | 162 | 0 |
 | [Harmonic analysis](catalog/subjects/harmonic-analysis/README.md) · [Latest page](catalog/subjects/harmonic-analysis/page-0003.md) | 145 | 145 |
 | [Harmonic analysis on binary words](catalog/subjects/harmonic-analysis-on-binary-words/README.md) · [Latest page](catalog/subjects/harmonic-analysis-on-binary-words/page-0014.md) | 688 | 0 |
 | [Information theory](catalog/subjects/information-theory/README.md) | 12 | 0 |

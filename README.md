@@ -1,12 +1,12 @@
 # Grand Architect — Lean-checked mathematical findings
 
-**5683 verified theorems** across **67 subjects**. Of these, **852** have an indexed, explicit counterexample.
+**5684 verified theorems** across **67 subjects**. Of these, **852** have an indexed, explicit counterexample.
 
 [Browse counterexamples and the claims they refute](catalog/counterexamples/README.md) · [Latest page](catalog/counterexamples/page-0018.md)
 
 Each finding has a formal statement and a Lean proof. Each counterexample links to the same theorem from both its subject and the counterexample index.
 
-**5683 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/inner-product-spaces/analysis-innerproductspace-positive-4378636cf2b059fc/Finding.pdf).
+**5684 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/locally-convex-spaces/analysis-locallyconvex-bounded-cbeb096a853f06a0/Finding.pdf).
 
 ## Browse by subject
 
@@ -53,7 +53,7 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | [L-functions](catalog/subjects/l-functions/README.md) | 2 | 0 |
 | [Lattice theory](catalog/subjects/lattice-theory/README.md) · [Latest page](catalog/subjects/lattice-theory/page-0003.md) | 144 | 144 |
 | [Linear algebra](catalog/subjects/linear-algebra/README.md) · [Latest page](catalog/subjects/linear-algebra/page-0006.md) | 293 | 0 |
-| [Locally convex spaces](catalog/subjects/locally-convex-spaces/README.md) | 2 | 0 |
+| [Locally convex spaces](catalog/subjects/locally-convex-spaces/README.md) | 3 | 0 |
 | [Logic](catalog/subjects/logic/README.md) | 10 | 0 |
 | [Mathematical structures](catalog/subjects/mathematical-structures/README.md) | 18 | 0 |
 | [Matrix analysis](catalog/subjects/matrix-analysis/README.md) | 1 | 0 |

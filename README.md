@@ -1,12 +1,12 @@
 # Grand Architect — Lean-checked mathematical findings
 
-**5545 verified theorems** across **67 subjects**. Of these, **845** have an indexed, explicit counterexample.
+**5546 verified theorems** across **67 subjects**. Of these, **845** have an indexed, explicit counterexample.
 
 [Browse counterexamples and the claims they refute](catalog/counterexamples/README.md) · [Latest page](catalog/counterexamples/page-0017.md)
 
 Each finding has a formal statement and a Lean proof. Each counterexample links to the same theorem from both its subject and the counterexample index.
 
-**5545 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/group-theory/dihedral-orbits-of-binary-words-01cbf838d86a8ec0/Finding.pdf).
+**5546 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/l-functions/numbertheory-lseries-primesinap-7474f386f0a7c24b/Finding.pdf).
 
 ## Browse by subject
 
@@ -50,7 +50,7 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | [Harmonic analysis on binary words](catalog/subjects/harmonic-analysis-on-binary-words/README.md) · [Latest page](catalog/subjects/harmonic-analysis-on-binary-words/page-0014.md) | 671 | 0 |
 | [Information theory](catalog/subjects/information-theory/README.md) | 10 | 0 |
 | [Inner product spaces](catalog/subjects/inner-product-spaces/README.md) | 5 | 0 |
-| [L-functions](catalog/subjects/l-functions/README.md) | 1 | 0 |
+| [L-functions](catalog/subjects/l-functions/README.md) | 2 | 0 |
 | [Lattice theory](catalog/subjects/lattice-theory/README.md) · [Latest page](catalog/subjects/lattice-theory/page-0003.md) | 143 | 143 |
 | [Linear algebra](catalog/subjects/linear-algebra/README.md) · [Latest page](catalog/subjects/linear-algebra/page-0006.md) | 290 | 0 |
 | [Locally convex spaces](catalog/subjects/locally-convex-spaces/README.md) | 2 | 0 |

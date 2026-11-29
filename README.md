@@ -1,19 +1,19 @@
 # Grand Architect — Lean-checked mathematical findings
 
-**5729 verified theorems** across **68 subjects**. Of these, **856** have an indexed, explicit counterexample.
+**5730 verified theorems** across **68 subjects**. Of these, **856** have an indexed, explicit counterexample.
 
 [Browse counterexamples and the claims they refute](catalog/counterexamples/README.md) · [Latest page](catalog/counterexamples/page-0018.md)
 
 Each finding has a formal statement and a Lean proof. Each counterexample links to the same theorem from both its subject and the counterexample index.
 
-**5729 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/theorems-and-reductions/general-theorem-unbounded-growth-2477d2f41ef34811/Finding.pdf).
+**5730 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/algebra/algebra-group-nat-even-c95cbf502a21dc50/Finding.pdf).
 
 ## Browse by subject
 
 | Subject | Theorems | Counterexamples |
 | --- | ---: | ---: |
 | [Additive number theory](catalog/subjects/additive-number-theory/README.md) | 42 | 0 |
-| [Algebra](catalog/subjects/algebra/README.md) | 24 | 0 |
+| [Algebra](catalog/subjects/algebra/README.md) | 25 | 0 |
 | [Algebraic geometry](catalog/subjects/algebraic-geometry/README.md) | 10 | 0 |
 | [Algebraic graph theory](catalog/subjects/algebraic-graph-theory/README.md) · [Latest page](catalog/subjects/algebraic-graph-theory/page-0009.md) | 421 | 0 |
 | [Algebraic number theory](catalog/subjects/algebraic-number-theory/README.md) | 1 | 0 |

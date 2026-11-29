@@ -2,7 +2,7 @@
 
 [Archive](../../../README.md)
 
-Page 1 · entries 1–7
+Page 1 · entries 1–8
 
 - [Analysis.InnerProductSpace.Basic](../../../theorems/inner-product-spaces/analysis-innerproductspace-basic-6f5711e61651b64e/README.md) · [Lean proof](../../../theorems/inner-product-spaces/analysis-innerproductspace-basic-6f5711e61651b64e/Witness.lean) · [PDF](../../../theorems/inner-product-spaces/analysis-innerproductspace-basic-6f5711e61651b64e/Finding.pdf)
 - [Analysis.InnerProductSpace.Affine](../../../theorems/inner-product-spaces/analysis-innerproductspace-affine-b5639f9a7d455367/README.md) · [Lean proof](../../../theorems/inner-product-spaces/analysis-innerproductspace-affine-b5639f9a7d455367/Witness.lean) · [PDF](../../../theorems/inner-product-spaces/analysis-innerproductspace-affine-b5639f9a7d455367/Finding.pdf)
@@ -11,3 +11,4 @@ Page 1 · entries 1–7
 - [Analysis.InnerProductSpace.EuclideanDist](../../../theorems/inner-product-spaces/analysis-innerproductspace-euclideandist-05719a2dc109102e/README.md) · [Lean proof](../../../theorems/inner-product-spaces/analysis-innerproductspace-euclideandist-05719a2dc109102e/Witness.lean) · [PDF](../../../theorems/inner-product-spaces/analysis-innerproductspace-euclideandist-05719a2dc109102e/Finding.pdf)
 - [Analysis.InnerProductSpace.GramSchmidtOrtho](../../../theorems/inner-product-spaces/analysis-innerproductspace-gramschmidtortho-a55f12003a57bf59/README.md) · [Lean proof](../../../theorems/inner-product-spaces/analysis-innerproductspace-gramschmidtortho-a55f12003a57bf59/Witness.lean) · [PDF](../../../theorems/inner-product-spaces/analysis-innerproductspace-gramschmidtortho-a55f12003a57bf59/Finding.pdf)
 - [Analysis.InnerProductSpace.Positive](../../../theorems/inner-product-spaces/analysis-innerproductspace-positive-4378636cf2b059fc/README.md) · [Lean proof](../../../theorems/inner-product-spaces/analysis-innerproductspace-positive-4378636cf2b059fc/Witness.lean) · [PDF](../../../theorems/inner-product-spaces/analysis-innerproductspace-positive-4378636cf2b059fc/Finding.pdf)
+- [Analysis.InnerProductSpace.Positive](../../../theorems/inner-product-spaces/analysis-innerproductspace-positive-3abf000070dd2883/README.md) · [Lean proof](../../../theorems/inner-product-spaces/analysis-innerproductspace-positive-3abf000070dd2883/Witness.lean) · [PDF](../../../theorems/inner-product-spaces/analysis-innerproductspace-positive-3abf000070dd2883/Finding.pdf)

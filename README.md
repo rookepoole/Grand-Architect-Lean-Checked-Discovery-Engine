@@ -1,18 +1,18 @@
 # Grand Architect — Lean-checked mathematical findings
 
-**5856 verified theorems** across **70 subjects**. Of these, **863** have an indexed, explicit counterexample.
+**5858 verified theorems** across **70 subjects**. Of these, **863** have an indexed, explicit counterexample.
 
 [Browse counterexamples and the claims they refute](catalog/counterexamples/README.md) · [Latest page](catalog/counterexamples/page-0018.md)
 
 Each finding has a formal statement and a Lean proof. Each counterexample links to the same theorem from both its subject and the counterexample index.
 
-**5856 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/game-theory/equalizing-mixed-strategies-in-finite-games-a346f0ae8a942414/Finding.pdf).
+**5858 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/inner-product-spaces/analysis-innerproductspace-positive-3abf000070dd2883/Finding.pdf).
 
 ## Browse by subject
 
 | Subject | Theorems | Counterexamples |
 | --- | ---: | ---: |
-| [Additive number theory](catalog/subjects/additive-number-theory/README.md) | 47 | 0 |
+| [Additive number theory](catalog/subjects/additive-number-theory/README.md) | 48 | 0 |
 | [Algebra](catalog/subjects/algebra/README.md) | 31 | 0 |
 | [Algebraic geometry](catalog/subjects/algebraic-geometry/README.md) | 13 | 0 |
 | [Algebraic graph theory](catalog/subjects/algebraic-graph-theory/README.md) · [Latest page](catalog/subjects/algebraic-graph-theory/page-0009.md) | 423 | 0 |
@@ -49,7 +49,7 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | [Harmonic analysis](catalog/subjects/harmonic-analysis/README.md) · [Latest page](catalog/subjects/harmonic-analysis/page-0003.md) | 145 | 145 |
 | [Harmonic analysis on binary words](catalog/subjects/harmonic-analysis-on-binary-words/README.md) · [Latest page](catalog/subjects/harmonic-analysis-on-binary-words/page-0014.md) | 689 | 0 |
 | [Information theory](catalog/subjects/information-theory/README.md) | 12 | 0 |
-| [Inner product spaces](catalog/subjects/inner-product-spaces/README.md) | 7 | 0 |
+| [Inner product spaces](catalog/subjects/inner-product-spaces/README.md) | 8 | 0 |
 | [L-functions](catalog/subjects/l-functions/README.md) | 2 | 0 |
 | [Lattice theory](catalog/subjects/lattice-theory/README.md) · [Latest page](catalog/subjects/lattice-theory/page-0003.md) | 146 | 146 |
 | [Lean infrastructure](catalog/subjects/lean-infrastructure/README.md) | 1 | 0 |

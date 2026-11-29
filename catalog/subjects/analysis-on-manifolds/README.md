@@ -2,7 +2,7 @@
 
 [Archive](../../../README.md)
 
-Page 1 · entries 1–11
+Page 1 · entries 1–12
 
 - [Geometry.Manifold.IsManifold.Basic](../../../theorems/analysis-on-manifolds/geometry-manifold-ismanifold-basic-90a2a0637aeb7694/README.md) · [Lean proof](../../../theorems/analysis-on-manifolds/geometry-manifold-ismanifold-basic-90a2a0637aeb7694/Witness.lean) · [PDF](../../../theorems/analysis-on-manifolds/geometry-manifold-ismanifold-basic-90a2a0637aeb7694/Finding.pdf)
 - [Geometry.Manifold.MFDeriv.Basic](../../../theorems/analysis-on-manifolds/geometry-manifold-mfderiv-basic-e0ac8729c9fc0cb0/README.md) · [Lean proof](../../../theorems/analysis-on-manifolds/geometry-manifold-mfderiv-basic-e0ac8729c9fc0cb0/Witness.lean) · [PDF](../../../theorems/analysis-on-manifolds/geometry-manifold-mfderiv-basic-e0ac8729c9fc0cb0/Finding.pdf)
@@ -15,3 +15,4 @@ Page 1 · entries 1–11
 - [Geometry.Manifold.VectorField.LieBracket](../../../theorems/analysis-on-manifolds/geometry-manifold-vectorfield-liebracket-45ad1d045f0ff32a/README.md) · [Lean proof](../../../theorems/analysis-on-manifolds/geometry-manifold-vectorfield-liebracket-45ad1d045f0ff32a/Witness.lean) · [PDF](../../../theorems/analysis-on-manifolds/geometry-manifold-vectorfield-liebracket-45ad1d045f0ff32a/Finding.pdf)
 - [Geometry.Manifold.ContMDiff.Defs](../../../theorems/analysis-on-manifolds/geometry-manifold-contmdiff-defs-80f79b2d292cc76e/README.md) · [Lean proof](../../../theorems/analysis-on-manifolds/geometry-manifold-contmdiff-defs-80f79b2d292cc76e/Witness.lean) · [PDF](../../../theorems/analysis-on-manifolds/geometry-manifold-contmdiff-defs-80f79b2d292cc76e/Finding.pdf)
 - [Geometry.Manifold.Riemannian.PathELength](../../../theorems/analysis-on-manifolds/geometry-manifold-riemannian-pathelength-b18b474a430e0cb1/README.md) · [Lean proof](../../../theorems/analysis-on-manifolds/geometry-manifold-riemannian-pathelength-b18b474a430e0cb1/Witness.lean) · [PDF](../../../theorems/analysis-on-manifolds/geometry-manifold-riemannian-pathelength-b18b474a430e0cb1/Finding.pdf)
+- [Geometry.Manifold.IsManifold.InteriorBoundary](../../../theorems/analysis-on-manifolds/geometry-manifold-ismanifold-interiorboundary-88966b7daf1677f5/README.md) · [Lean proof](../../../theorems/analysis-on-manifolds/geometry-manifold-ismanifold-interiorboundary-88966b7daf1677f5/Witness.lean) · [PDF](../../../theorems/analysis-on-manifolds/geometry-manifold-ismanifold-interiorboundary-88966b7daf1677f5/Finding.pdf)

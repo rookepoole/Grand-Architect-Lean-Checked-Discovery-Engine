@@ -1,12 +1,12 @@
 # Grand Architect — Lean-checked mathematical findings
 
-**5562 verified theorems** across **67 subjects**. Of these, **846** have an indexed, explicit counterexample.
+**5564 verified theorems** across **67 subjects**. Of these, **846** have an indexed, explicit counterexample.
 
 [Browse counterexamples and the claims they refute](catalog/counterexamples/README.md) · [Latest page](catalog/counterexamples/page-0017.md)
 
 Each finding has a formal statement and a Lean proof. Each counterexample links to the same theorem from both its subject and the counterexample index.
 
-**5562 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/combinatorics/combinatorics-simplegraph-bipartite-62008627b45a891f/Finding.pdf).
+**5564 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/theorems-and-reductions/reduction-order-comparison-constant6a-c6a-eq-half-e6e20c7ea3ddde5b/Finding.pdf).
 
 ## Browse by subject
 
@@ -58,7 +58,7 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | [Mathematical structures](catalog/subjects/mathematical-structures/README.md) | 16 | 0 |
 | [Matrix analysis](catalog/subjects/matrix-analysis/README.md) | 1 | 0 |
 | [Matroid theory](catalog/subjects/matroid-theory/README.md) | 5 | 0 |
-| [Measure theory](catalog/subjects/measure-theory/README.md) | 15 | 0 |
+| [Measure theory](catalog/subjects/measure-theory/README.md) | 16 | 0 |
 | [Meromorphic functions](catalog/subjects/meromorphic-functions/README.md) | 1 | 0 |
 | [Metric topology](catalog/subjects/metric-topology/README.md) | 1 | 0 |
 | [Model theory](catalog/subjects/model-theory/README.md) | 11 | 0 |
@@ -75,7 +75,7 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | [Set theory](catalog/subjects/set-theory/README.md) | 12 | 0 |
 | [Special functions](catalog/subjects/special-functions/README.md) | 3 | 0 |
 | [Spectral graph theory](catalog/subjects/spectral-graph-theory/README.md) · [Latest page](catalog/subjects/spectral-graph-theory/page-0003.md) | 143 | 143 |
-| [Theorems and reductions](catalog/subjects/theorems-and-reductions/README.md) · [Latest page](catalog/subjects/theorems-and-reductions/page-0002.md) | 73 | 0 |
+| [Theorems and reductions](catalog/subjects/theorems-and-reductions/README.md) · [Latest page](catalog/subjects/theorems-and-reductions/page-0002.md) | 74 | 0 |
 | [Topology](catalog/subjects/topology/README.md) | 16 | 0 |
 | [Universal algebra](catalog/subjects/universal-algebra/README.md) | 13 | 0 |
 | [p-adic numbers](catalog/subjects/p-adic-numbers/README.md) | 2 | 0 |

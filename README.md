@@ -1,12 +1,12 @@
 # Grand Architect — Lean-checked mathematical findings
 
-**5526 verified theorems** across **66 subjects**. Of these, **842** have an indexed, explicit counterexample.
+**5528 verified theorems** across **66 subjects**. Of these, **842** have an indexed, explicit counterexample.
 
 [Browse counterexamples and the claims they refute](catalog/counterexamples/README.md) · [Latest page](catalog/counterexamples/page-0017.md)
 
 Each finding has a formal statement and a Lean proof. Each counterexample links to the same theorem from both its subject and the counterexample index.
 
-**5526 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/category-theory/categorytheory-idempotents-functorcategories-d4e074707ea6f31c/Finding.pdf).
+**5528 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/information-theory/informationtheory-hamming-03de30d6db473062/Finding.pdf).
 
 ## Browse by subject
 
@@ -48,7 +48,7 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | [Group theory](catalog/subjects/group-theory/README.md) · [Latest page](catalog/subjects/group-theory/page-0004.md) | 154 | 0 |
 | [Harmonic analysis](catalog/subjects/harmonic-analysis/README.md) · [Latest page](catalog/subjects/harmonic-analysis/page-0003.md) | 142 | 142 |
 | [Harmonic analysis on binary words](catalog/subjects/harmonic-analysis-on-binary-words/README.md) · [Latest page](catalog/subjects/harmonic-analysis-on-binary-words/page-0014.md) | 669 | 0 |
-| [Information theory](catalog/subjects/information-theory/README.md) | 9 | 0 |
+| [Information theory](catalog/subjects/information-theory/README.md) | 10 | 0 |
 | [Inner product spaces](catalog/subjects/inner-product-spaces/README.md) | 5 | 0 |
 | [L-functions](catalog/subjects/l-functions/README.md) | 1 | 0 |
 | [Lattice theory](catalog/subjects/lattice-theory/README.md) · [Latest page](catalog/subjects/lattice-theory/page-0003.md) | 142 | 142 |
@@ -62,7 +62,7 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | [Metric topology](catalog/subjects/metric-topology/README.md) | 1 | 0 |
 | [Model theory](catalog/subjects/model-theory/README.md) | 11 | 0 |
 | [Nonassociative algebra](catalog/subjects/nonassociative-algebra/README.md) | 1 | 0 |
-| [Number theory](catalog/subjects/number-theory/README.md) · [Latest page](catalog/subjects/number-theory/page-0004.md) | 175 | 0 |
+| [Number theory](catalog/subjects/number-theory/README.md) · [Latest page](catalog/subjects/number-theory/page-0004.md) | 176 | 0 |
 | [Numerical analysis](catalog/subjects/numerical-analysis/README.md) · [Latest page](catalog/subjects/numerical-analysis/page-0002.md) | 89 | 0 |
 | [Order theory](catalog/subjects/order-theory/README.md) | 30 | 0 |
 | [Probability](catalog/subjects/probability/README.md) · [Latest page](catalog/subjects/probability/page-0005.md) | 224 | 0 |

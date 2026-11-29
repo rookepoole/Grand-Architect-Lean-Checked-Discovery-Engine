@@ -1,19 +1,19 @@
 # Grand Architect — Lean-checked mathematical findings
 
-**5554 verified theorems** across **67 subjects**. Of these, **846** have an indexed, explicit counterexample.
+**5556 verified theorems** across **67 subjects**. Of these, **846** have an indexed, explicit counterexample.
 
 [Browse counterexamples and the claims they refute](catalog/counterexamples/README.md) · [Latest page](catalog/counterexamples/page-0017.md)
 
 Each finding has a formal statement and a Lean proof. Each counterexample links to the same theorem from both its subject and the counterexample index.
 
-**5554 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/ring-theory/ringtheory-rootsofunity-basic-0e579503e964a46c/Finding.pdf).
+**5556 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/algebra/algebra-group-int-even-8489e68db87c0161/Finding.pdf).
 
 ## Browse by subject
 
 | Subject | Theorems | Counterexamples |
 | --- | ---: | ---: |
 | [Additive number theory](catalog/subjects/additive-number-theory/README.md) | 33 | 0 |
-| [Algebra](catalog/subjects/algebra/README.md) | 17 | 0 |
+| [Algebra](catalog/subjects/algebra/README.md) | 18 | 0 |
 | [Algebraic geometry](catalog/subjects/algebraic-geometry/README.md) | 10 | 0 |
 | [Algebraic graph theory](catalog/subjects/algebraic-graph-theory/README.md) · [Latest page](catalog/subjects/algebraic-graph-theory/page-0009.md) | 415 | 0 |
 | [Algebraic number theory](catalog/subjects/algebraic-number-theory/README.md) | 1 | 0 |
@@ -68,7 +68,7 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | [Order theory](catalog/subjects/order-theory/README.md) | 30 | 0 |
 | [Probability](catalog/subjects/probability/README.md) · [Latest page](catalog/subjects/probability/page-0005.md) | 226 | 0 |
 | [Probability kernels](catalog/subjects/probability-kernels/README.md) | 1 | 0 |
-| [Ramsey theory](catalog/subjects/ramsey-theory/README.md) · [Latest page](catalog/subjects/ramsey-theory/page-0004.md) | 183 | 0 |
+| [Ramsey theory](catalog/subjects/ramsey-theory/README.md) · [Latest page](catalog/subjects/ramsey-theory/page-0004.md) | 184 | 0 |
 | [Recurrence relations](catalog/subjects/recurrence-relations/README.md) | 12 | 0 |
 | [Representation theory](catalog/subjects/representation-theory/README.md) | 6 | 0 |
 | [Ring theory](catalog/subjects/ring-theory/README.md) | 18 | 0 |

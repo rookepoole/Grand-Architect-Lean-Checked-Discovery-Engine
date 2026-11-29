@@ -1,12 +1,12 @@
 # Grand Architect — Lean-checked mathematical findings
 
-**5779 verified theorems** across **69 subjects**. Of these, **858** have an indexed, explicit counterexample.
+**5782 verified theorems** across **69 subjects**. Of these, **858** have an indexed, explicit counterexample.
 
 [Browse counterexamples and the claims they refute](catalog/counterexamples/README.md) · [Latest page](catalog/counterexamples/page-0018.md)
 
 Each finding has a formal statement and a Lean proof. Each counterexample links to the same theorem from both its subject and the counterexample index.
 
-**5779 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/convex-geometry-and-analysis/analysis-convex-doublystochasticmatrix-4881ef62bc35ef12/Finding.pdf).
+**5782 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/analysis/analysis-real-pi-bounds-f539277c56e78247/Finding.pdf).
 
 ## Browse by subject
 
@@ -18,10 +18,10 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | [Algebraic graph theory](catalog/subjects/algebraic-graph-theory/README.md) · [Latest page](catalog/subjects/algebraic-graph-theory/page-0009.md) | 421 | 0 |
 | [Algebraic number theory](catalog/subjects/algebraic-number-theory/README.md) | 1 | 0 |
 | [Algebraic topology](catalog/subjects/algebraic-topology/README.md) · [Latest page](catalog/subjects/algebraic-topology/page-0003.md) | 148 | 145 |
-| [Analysis](catalog/subjects/analysis/README.md) | 34 | 0 |
+| [Analysis](catalog/subjects/analysis/README.md) | 35 | 0 |
 | [Analysis on manifolds](catalog/subjects/analysis-on-manifolds/README.md) | 9 | 0 |
 | [Category theory](catalog/subjects/category-theory/README.md) | 12 | 0 |
-| [Coding theory and inverse problems](catalog/subjects/coding-theory-and-inverse-problems/README.md) · [Latest page](catalog/subjects/coding-theory-and-inverse-problems/page-0005.md) | 204 | 0 |
+| [Coding theory and inverse problems](catalog/subjects/coding-theory-and-inverse-problems/README.md) · [Latest page](catalog/subjects/coding-theory-and-inverse-problems/page-0005.md) | 205 | 0 |
 | [Combinatorial design theory](catalog/subjects/combinatorial-design-theory/README.md) | 22 | 0 |
 | [Combinatorics](catalog/subjects/combinatorics/README.md) | 25 | 0 |
 | [Complex analysis](catalog/subjects/complex-analysis/README.md) | 7 | 0 |
@@ -68,7 +68,7 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | [Number theory](catalog/subjects/number-theory/README.md) · [Latest page](catalog/subjects/number-theory/page-0004.md) | 196 | 0 |
 | [Numerical analysis](catalog/subjects/numerical-analysis/README.md) · [Latest page](catalog/subjects/numerical-analysis/page-0002.md) | 89 | 0 |
 | [Order theory](catalog/subjects/order-theory/README.md) | 40 | 0 |
-| [Probability](catalog/subjects/probability/README.md) · [Latest page](catalog/subjects/probability/page-0005.md) | 229 | 0 |
+| [Probability](catalog/subjects/probability/README.md) · [Latest page](catalog/subjects/probability/page-0005.md) | 230 | 0 |
 | [Probability kernels](catalog/subjects/probability-kernels/README.md) | 1 | 0 |
 | [Ramsey theory](catalog/subjects/ramsey-theory/README.md) · [Latest page](catalog/subjects/ramsey-theory/page-0004.md) | 198 | 0 |
 | [Recurrence relations](catalog/subjects/recurrence-relations/README.md) | 12 | 0 |

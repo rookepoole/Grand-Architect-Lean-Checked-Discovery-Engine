@@ -2,7 +2,7 @@
 
 [Archive](../../../README.md)
 
-Page 1 · entries 1–24
+Page 1 · entries 1–25
 
 - [Computability.Ackermann](../../../theorems/computability/computability-ackermann-2f0cc44c38d93e51/README.md) · [Lean proof](../../../theorems/computability/computability-ackermann-2f0cc44c38d93e51/Witness.lean) · [PDF](../../../theorems/computability/computability-ackermann-2f0cc44c38d93e51/Finding.pdf)
 - [Computability.DFA](../../../theorems/computability/computability-dfa-ed3e0b8fff2c1c8c/README.md) · [Lean proof](../../../theorems/computability/computability-dfa-ed3e0b8fff2c1c8c/Witness.lean) · [PDF](../../../theorems/computability/computability-dfa-ed3e0b8fff2c1c8c/Finding.pdf)
@@ -28,3 +28,4 @@ Page 1 · entries 1–24
 - [Computability.ContextFreeGrammar](../../../theorems/computability/computability-contextfreegrammar-5588103761d47df7/README.md) · [Lean proof](../../../theorems/computability/computability-contextfreegrammar-5588103761d47df7/Witness.lean) · [PDF](../../../theorems/computability/computability-contextfreegrammar-5588103761d47df7/Finding.pdf)
 - [Computability.TuringMachine.Tape](../../../theorems/computability/computability-turingmachine-tape-26c77c34b8667088/README.md) · [Lean proof](../../../theorems/computability/computability-turingmachine-tape-26c77c34b8667088/Witness.lean) · [PDF](../../../theorems/computability/computability-turingmachine-tape-26c77c34b8667088/Finding.pdf)
 - [Computability.Language](../../../theorems/computability/computability-language-8cfce65344a0b670/README.md) · [Lean proof](../../../theorems/computability/computability-language-8cfce65344a0b670/Witness.lean) · [PDF](../../../theorems/computability/computability-language-8cfce65344a0b670/Finding.pdf)
+- [Computability.NFA](../../../theorems/computability/computability-nfa-e70441acf19db839/README.md) · [Lean proof](../../../theorems/computability/computability-nfa-e70441acf19db839/Witness.lean) · [PDF](../../../theorems/computability/computability-nfa-e70441acf19db839/Finding.pdf)

@@ -1,12 +1,12 @@
 # Grand Architect — Lean-checked mathematical findings
 
-**5647 verified theorems** across **67 subjects**. Of these, **852** have an indexed, explicit counterexample.
+**5648 verified theorems** across **67 subjects**. Of these, **852** have an indexed, explicit counterexample.
 
 [Browse counterexamples and the claims they refute](catalog/counterexamples/README.md) · [Latest page](catalog/counterexamples/page-0018.md)
 
 Each finding has a formal statement and a Lean proof. Each counterexample links to the same theorem from both its subject and the counterexample index.
 
-**5647 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/discrete-optimization/optimal-value-of-a-finite-knapsack-problem-5bfd73d3c2d179c9/Finding.pdf).
+**5648 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/discrete-dynamics/finite-collatz-first-hit-times-20dd2c08ee526576/Finding.pdf).
 
 ## Browse by subject
 
@@ -30,7 +30,7 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | [Convex geometry](catalog/subjects/convex-geometry/README.md) | 7 | 0 |
 | [Convex geometry and analysis](catalog/subjects/convex-geometry-and-analysis/README.md) | 6 | 0 |
 | [Diffeology](catalog/subjects/diffeology/README.md) | 1 | 0 |
-| [Discrete dynamics](catalog/subjects/discrete-dynamics/README.md) · [Latest page](catalog/subjects/discrete-dynamics/page-0007.md) | 305 | 0 |
+| [Discrete dynamics](catalog/subjects/discrete-dynamics/README.md) · [Latest page](catalog/subjects/discrete-dynamics/page-0007.md) | 306 | 0 |
 | [Discrete dynamics and probability](catalog/subjects/discrete-dynamics-and-probability/README.md) · [Latest page](catalog/subjects/discrete-dynamics-and-probability/page-0003.md) | 114 | 0 |
 | [Discrete geometry](catalog/subjects/discrete-geometry/README.md) · [Latest page](catalog/subjects/discrete-geometry/page-0004.md) | 195 | 0 |
 | [Discrete metric geometry](catalog/subjects/discrete-metric-geometry/README.md) · [Latest page](catalog/subjects/discrete-metric-geometry/page-0020.md) | 954 | 0 |

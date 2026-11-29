@@ -1,12 +1,12 @@
 # Grand Architect — Lean-checked mathematical findings
 
-**5533 verified theorems** across **67 subjects**. Of these, **843** have an indexed, explicit counterexample.
+**5534 verified theorems** across **67 subjects**. Of these, **843** have an indexed, explicit counterexample.
 
 [Browse counterexamples and the claims they refute](catalog/counterexamples/README.md) · [Latest page](catalog/counterexamples/page-0017.md)
 
 Each finding has a formal statement and a Lean proof. Each counterexample links to the same theorem from both its subject and the counterexample index.
 
-**5533 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/matrix-analysis/analysis-matrix-normed-bd5890958e257798/Finding.pdf).
+**5534 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/analysis/analysis-calculus-bumpfunction-normed-1f6f212489e51e4d/Finding.pdf).
 
 ## Browse by subject
 
@@ -18,7 +18,7 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | [Algebraic graph theory](catalog/subjects/algebraic-graph-theory/README.md) · [Latest page](catalog/subjects/algebraic-graph-theory/page-0009.md) | 414 | 0 |
 | [Algebraic number theory](catalog/subjects/algebraic-number-theory/README.md) | 1 | 0 |
 | [Algebraic topology](catalog/subjects/algebraic-topology/README.md) · [Latest page](catalog/subjects/algebraic-topology/page-0003.md) | 145 | 142 |
-| [Analysis](catalog/subjects/analysis/README.md) | 23 | 0 |
+| [Analysis](catalog/subjects/analysis/README.md) | 24 | 0 |
 | [Analysis on manifolds](catalog/subjects/analysis-on-manifolds/README.md) | 6 | 0 |
 | [Category theory](catalog/subjects/category-theory/README.md) | 12 | 0 |
 | [Coding theory and inverse problems](catalog/subjects/coding-theory-and-inverse-problems/README.md) · [Latest page](catalog/subjects/coding-theory-and-inverse-problems/page-0005.md) | 204 | 0 |

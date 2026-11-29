@@ -1,18 +1,18 @@
 # Grand Architect — Lean-checked mathematical findings
 
-**5607 verified theorems** across **67 subjects**. Of these, **847** have an indexed, explicit counterexample.
+**5608 verified theorems** across **67 subjects**. Of these, **847** have an indexed, explicit counterexample.
 
 [Browse counterexamples and the claims they refute](catalog/counterexamples/README.md) · [Latest page](catalog/counterexamples/page-0017.md)
 
 Each finding has a formal statement and a Lean proof. Each counterexample links to the same theorem from both its subject and the counterexample index.
 
-**5607 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/special-functions/analysis-specialfunctions-binaryentropy-75c62d9df4a70f7c/Finding.pdf).
+**5608 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/additive-number-theory/explicit-prime-decompositions-of-even-integers-204586035145df61/Finding.pdf).
 
 ## Browse by subject
 
 | Subject | Theorems | Counterexamples |
 | --- | ---: | ---: |
-| [Additive number theory](catalog/subjects/additive-number-theory/README.md) | 35 | 0 |
+| [Additive number theory](catalog/subjects/additive-number-theory/README.md) | 36 | 0 |
 | [Algebra](catalog/subjects/algebra/README.md) | 19 | 0 |
 | [Algebraic geometry](catalog/subjects/algebraic-geometry/README.md) | 10 | 0 |
 | [Algebraic graph theory](catalog/subjects/algebraic-graph-theory/README.md) · [Latest page](catalog/subjects/algebraic-graph-theory/page-0009.md) | 416 | 0 |

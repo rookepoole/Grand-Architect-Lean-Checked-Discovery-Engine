@@ -1,12 +1,12 @@
 # Grand Architect — Lean-checked mathematical findings
 
-**5558 verified theorems** across **67 subjects**. Of these, **846** have an indexed, explicit counterexample.
+**5559 verified theorems** across **67 subjects**. Of these, **846** have an indexed, explicit counterexample.
 
 [Browse counterexamples and the claims they refute](catalog/counterexamples/README.md) · [Latest page](catalog/counterexamples/page-0017.md)
 
 Each finding has a formal statement and a Lean proof. Each counterexample links to the same theorem from both its subject and the counterexample index.
 
-**5558 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/harmonic-analysis-on-binary-words/pairwise-hamming-distances-of-labelled-binary-words-c19892feb06ad972/Finding.pdf).
+**5559 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/special-functions/analysis-specialfunctions-bessel-7e919bd07cc5dabc/Finding.pdf).
 
 ## Browse by subject
 
@@ -73,7 +73,7 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | [Representation theory](catalog/subjects/representation-theory/README.md) | 6 | 0 |
 | [Ring theory](catalog/subjects/ring-theory/README.md) | 19 | 0 |
 | [Set theory](catalog/subjects/set-theory/README.md) | 12 | 0 |
-| [Special functions](catalog/subjects/special-functions/README.md) | 2 | 0 |
+| [Special functions](catalog/subjects/special-functions/README.md) | 3 | 0 |
 | [Spectral graph theory](catalog/subjects/spectral-graph-theory/README.md) · [Latest page](catalog/subjects/spectral-graph-theory/page-0003.md) | 143 | 143 |
 | [Theorems and reductions](catalog/subjects/theorems-and-reductions/README.md) · [Latest page](catalog/subjects/theorems-and-reductions/page-0002.md) | 73 | 0 |
 | [Topology](catalog/subjects/topology/README.md) | 16 | 0 |

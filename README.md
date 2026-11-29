@@ -1,12 +1,12 @@
 # Grand Architect — Lean-checked mathematical findings
 
-**5878 verified theorems** across **70 subjects**. Of these, **863** have an indexed, explicit counterexample.
+**5882 verified theorems** across **70 subjects**. Of these, **863** have an indexed, explicit counterexample.
 
 [Browse counterexamples and the claims they refute](catalog/counterexamples/README.md) · [Latest page](catalog/counterexamples/page-0018.md)
 
 Each finding has a formal statement and a Lean proof. Each counterexample links to the same theorem from both its subject and the counterexample index.
 
-**5878 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/additive-number-theory/explicit-prime-decompositions-of-even-integers-beb8f694ef49ec0a/Finding.pdf).
+**5882 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/combinatorics/combinatorics-simplegraph-acyclic-52e57f63232be330/Finding.pdf).
 
 ## Browse by subject
 
@@ -23,17 +23,17 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | [Category theory](catalog/subjects/category-theory/README.md) | 12 | 0 |
 | [Coding theory and inverse problems](catalog/subjects/coding-theory-and-inverse-problems/README.md) · [Latest page](catalog/subjects/coding-theory-and-inverse-problems/page-0005.md) | 207 | 0 |
 | [Combinatorial design theory](catalog/subjects/combinatorial-design-theory/README.md) | 22 | 0 |
-| [Combinatorics](catalog/subjects/combinatorics/README.md) | 26 | 0 |
+| [Combinatorics](catalog/subjects/combinatorics/README.md) | 27 | 0 |
 | [Complex analysis](catalog/subjects/complex-analysis/README.md) | 9 | 0 |
 | [Complex dynamics](catalog/subjects/complex-dynamics/README.md) · [Latest page](catalog/subjects/complex-dynamics/page-0003.md) | 113 | 0 |
 | [Computability](catalog/subjects/computability/README.md) | 30 | 0 |
 | [Convex geometry](catalog/subjects/convex-geometry/README.md) | 10 | 0 |
 | [Convex geometry and analysis](catalog/subjects/convex-geometry-and-analysis/README.md) | 7 | 0 |
 | [Diffeology](catalog/subjects/diffeology/README.md) | 1 | 0 |
-| [Discrete dynamics](catalog/subjects/discrete-dynamics/README.md) · [Latest page](catalog/subjects/discrete-dynamics/page-0007.md) | 321 | 0 |
+| [Discrete dynamics](catalog/subjects/discrete-dynamics/README.md) · [Latest page](catalog/subjects/discrete-dynamics/page-0007.md) | 322 | 0 |
 | [Discrete dynamics and probability](catalog/subjects/discrete-dynamics-and-probability/README.md) · [Latest page](catalog/subjects/discrete-dynamics-and-probability/page-0003.md) | 116 | 0 |
 | [Discrete geometry](catalog/subjects/discrete-geometry/README.md) · [Latest page](catalog/subjects/discrete-geometry/page-0004.md) | 198 | 0 |
-| [Discrete metric geometry](catalog/subjects/discrete-metric-geometry/README.md) · [Latest page](catalog/subjects/discrete-metric-geometry/page-0020.md) | 974 | 0 |
+| [Discrete metric geometry](catalog/subjects/discrete-metric-geometry/README.md) · [Latest page](catalog/subjects/discrete-metric-geometry/page-0020.md) | 975 | 0 |
 | [Discrete optimization](catalog/subjects/discrete-optimization/README.md) · [Latest page](catalog/subjects/discrete-optimization/page-0003.md) | 146 | 146 |
 | [Discrete tomography](catalog/subjects/discrete-tomography/README.md) · [Latest page](catalog/subjects/discrete-tomography/page-0003.md) | 134 | 134 |
 | [Dynamics](catalog/subjects/dynamics/README.md) | 11 | 0 |
@@ -71,7 +71,7 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | [Order theory](catalog/subjects/order-theory/README.md) | 41 | 0 |
 | [Probability](catalog/subjects/probability/README.md) · [Latest page](catalog/subjects/probability/page-0005.md) | 232 | 0 |
 | [Probability kernels](catalog/subjects/probability-kernels/README.md) | 1 | 0 |
-| [Ramsey theory](catalog/subjects/ramsey-theory/README.md) · [Latest page](catalog/subjects/ramsey-theory/page-0005.md) | 202 | 0 |
+| [Ramsey theory](catalog/subjects/ramsey-theory/README.md) · [Latest page](catalog/subjects/ramsey-theory/page-0005.md) | 203 | 0 |
 | [Recurrence relations](catalog/subjects/recurrence-relations/README.md) | 12 | 0 |
 | [Representation theory](catalog/subjects/representation-theory/README.md) | 6 | 0 |
 | [Ring theory](catalog/subjects/ring-theory/README.md) | 21 | 0 |

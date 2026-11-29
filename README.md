@@ -1,12 +1,12 @@
 # Grand Architect — Lean-checked mathematical findings
 
-**5712 verified theorems** across **68 subjects**. Of these, **855** have an indexed, explicit counterexample.
+**5713 verified theorems** across **68 subjects**. Of these, **855** have an indexed, explicit counterexample.
 
 [Browse counterexamples and the claims they refute](catalog/counterexamples/README.md) · [Latest page](catalog/counterexamples/page-0018.md)
 
 Each finding has a formal statement and a Lean proof. Each counterexample links to the same theorem from both its subject and the counterexample index.
 
-**5712 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/martingales/probability-martingale-upcrossing-35dd038a8a40b054/Finding.pdf).
+**5713 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/fourier-analysis/analysis-fourier-fouriertransform-ed5b9d3f2e3756cc/Finding.pdf).
 
 ## Browse by subject
 
@@ -40,7 +40,7 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | [Field theory](catalog/subjects/field-theory/README.md) | 5 | 0 |
 | [Formalized conjectures](catalog/subjects/formalized-conjectures/README.md) | 1 | 0 |
 | [Foundational mathematics](catalog/subjects/foundational-mathematics/README.md) | 17 | 0 |
-| [Fourier analysis](catalog/subjects/fourier-analysis/README.md) | 2 | 0 |
+| [Fourier analysis](catalog/subjects/fourier-analysis/README.md) | 3 | 0 |
 | [Function spaces](catalog/subjects/function-spaces/README.md) | 1 | 0 |
 | [Functional programming](catalog/subjects/functional-programming/README.md) | 1 | 0 |
 | [Game theory](catalog/subjects/game-theory/README.md) · [Latest page](catalog/subjects/game-theory/page-0003.md) | 144 | 0 |

@@ -1,12 +1,12 @@
 # Grand Architect — Lean-checked mathematical findings
 
-**5537 verified theorems** across **67 subjects**. Of these, **844** have an indexed, explicit counterexample.
+**5538 verified theorems** across **67 subjects**. Of these, **844** have an indexed, explicit counterexample.
 
 [Browse counterexamples and the claims they refute](catalog/counterexamples/README.md) · [Latest page](catalog/counterexamples/page-0017.md)
 
 Each finding has a formal statement and a Lean proof. Each counterexample links to the same theorem from both its subject and the counterexample index.
 
-**5537 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/discrete-dynamics/finite-collatz-first-hit-times-8ddf4a1eb1bec1b9/Finding.pdf).
+**5538 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/probability/probability-process-stopping-358b5733dfe1b476/Finding.pdf).
 
 ## Browse by subject
 
@@ -66,7 +66,7 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | [Number theory](catalog/subjects/number-theory/README.md) · [Latest page](catalog/subjects/number-theory/page-0004.md) | 176 | 0 |
 | [Numerical analysis](catalog/subjects/numerical-analysis/README.md) · [Latest page](catalog/subjects/numerical-analysis/page-0002.md) | 89 | 0 |
 | [Order theory](catalog/subjects/order-theory/README.md) | 30 | 0 |
-| [Probability](catalog/subjects/probability/README.md) · [Latest page](catalog/subjects/probability/page-0005.md) | 225 | 0 |
+| [Probability](catalog/subjects/probability/README.md) · [Latest page](catalog/subjects/probability/page-0005.md) | 226 | 0 |
 | [Probability kernels](catalog/subjects/probability-kernels/README.md) | 1 | 0 |
 | [Ramsey theory](catalog/subjects/ramsey-theory/README.md) · [Latest page](catalog/subjects/ramsey-theory/page-0004.md) | 182 | 0 |
 | [Recurrence relations](catalog/subjects/recurrence-relations/README.md) | 12 | 0 |

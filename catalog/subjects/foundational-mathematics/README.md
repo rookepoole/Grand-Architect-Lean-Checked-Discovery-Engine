@@ -2,7 +2,7 @@
 
 [Archive](../../../README.md)
 
-Page 1 · entries 1–16
+Page 1 · entries 1–17
 
 - [Basic.Denumerable](../../../theorems/foundational-mathematics/basic-denumerable-1e05ba8b36d0f5d3/README.md) · [Lean proof](../../../theorems/foundational-mathematics/basic-denumerable-1e05ba8b36d0f5d3/Witness.lean) · [PDF](../../../theorems/foundational-mathematics/basic-denumerable-1e05ba8b36d0f5d3/Finding.pdf)
 - [Basic.Complex.Basic](../../../theorems/foundational-mathematics/basic-complex-basic-53eee1ab70fc69db/README.md) · [Lean proof](../../../theorems/foundational-mathematics/basic-complex-basic-53eee1ab70fc69db/Witness.lean) · [PDF](../../../theorems/foundational-mathematics/basic-complex-basic-53eee1ab70fc69db/Finding.pdf)
@@ -20,3 +20,4 @@ Page 1 · entries 1–16
 - [Basic.Opposite](../../../theorems/foundational-mathematics/basic-opposite-7c820877a4239112/README.md) · [Lean proof](../../../theorems/foundational-mathematics/basic-opposite-7c820877a4239112/Witness.lean) · [PDF](../../../theorems/foundational-mathematics/basic-opposite-7c820877a4239112/Finding.pdf)
 - [Basic.Opposite](../../../theorems/foundational-mathematics/basic-opposite-0875961713bd43d2/README.md) · [Lean proof](../../../theorems/foundational-mathematics/basic-opposite-0875961713bd43d2/Witness.lean) · [PDF](../../../theorems/foundational-mathematics/basic-opposite-0875961713bd43d2/Finding.pdf)
 - [Basic.ENNReal.Inv](../../../theorems/foundational-mathematics/basic-ennreal-inv-b628c527a94fe5e4/README.md) · [Lean proof](../../../theorems/foundational-mathematics/basic-ennreal-inv-b628c527a94fe5e4/Witness.lean) · [PDF](../../../theorems/foundational-mathematics/basic-ennreal-inv-b628c527a94fe5e4/Finding.pdf)
+- [Basic.Finite.Defs](../../../theorems/foundational-mathematics/basic-finite-defs-a326889da747e517/README.md) · [Lean proof](../../../theorems/foundational-mathematics/basic-finite-defs-a326889da747e517/Witness.lean) · [PDF](../../../theorems/foundational-mathematics/basic-finite-defs-a326889da747e517/Finding.pdf)

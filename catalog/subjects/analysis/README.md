@@ -2,7 +2,7 @@
 
 [Archive](../../../README.md)
 
-Page 1 · entries 1–24
+Page 1 · entries 1–25
 
 - [Analysis.Asymptotics.Basic](../../../theorems/analysis/analysis-asymptotics-basic-a0271bc73ea995cc/README.md) · [Lean proof](../../../theorems/analysis/analysis-asymptotics-basic-a0271bc73ea995cc/Witness.lean) · [PDF](../../../theorems/analysis/analysis-asymptotics-basic-a0271bc73ea995cc/Finding.pdf)
 - [Analysis.RCLike.Basic](../../../theorems/analysis/analysis-rclike-basic-5c1230ff92adc385/README.md) · [Lean proof](../../../theorems/analysis/analysis-rclike-basic-5c1230ff92adc385/Witness.lean) · [PDF](../../../theorems/analysis/analysis-rclike-basic-5c1230ff92adc385/Finding.pdf)
@@ -28,3 +28,4 @@ Page 1 · entries 1–24
 - [Analysis.Analytic.ChangeOrigin](../../../theorems/analysis/analysis-analytic-changeorigin-6e95c0bef5b64527/README.md) · [Lean proof](../../../theorems/analysis/analysis-analytic-changeorigin-6e95c0bef5b64527/Witness.lean) · [PDF](../../../theorems/analysis/analysis-analytic-changeorigin-6e95c0bef5b64527/Finding.pdf)
 - [Analysis.Asymptotics.ExpGrowth](../../../theorems/analysis/analysis-asymptotics-expgrowth-5ea35226fe2ff172/README.md) · [Lean proof](../../../theorems/analysis/analysis-asymptotics-expgrowth-5ea35226fe2ff172/Witness.lean) · [PDF](../../../theorems/analysis/analysis-asymptotics-expgrowth-5ea35226fe2ff172/Finding.pdf)
 - [Analysis.Calculus.BumpFunction.Normed](../../../theorems/analysis/analysis-calculus-bumpfunction-normed-1f6f212489e51e4d/README.md) · [Lean proof](../../../theorems/analysis/analysis-calculus-bumpfunction-normed-1f6f212489e51e4d/Witness.lean) · [PDF](../../../theorems/analysis/analysis-calculus-bumpfunction-normed-1f6f212489e51e4d/Finding.pdf)
+- [Analysis.Polynomial.MahlerMeasure](../../../theorems/analysis/analysis-polynomial-mahlermeasure-f5e4281c798f51c1/README.md) · [Lean proof](../../../theorems/analysis/analysis-polynomial-mahlermeasure-f5e4281c798f51c1/Witness.lean) · [PDF](../../../theorems/analysis/analysis-polynomial-mahlermeasure-f5e4281c798f51c1/Finding.pdf)

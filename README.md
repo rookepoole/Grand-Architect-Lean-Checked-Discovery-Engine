@@ -1,12 +1,12 @@
 # Grand Architect — Lean-checked mathematical findings
 
-**5591 verified theorems** across **67 subjects**. Of these, **846** have an indexed, explicit counterexample.
+**5593 verified theorems** across **67 subjects**. Of these, **846** have an indexed, explicit counterexample.
 
 [Browse counterexamples and the claims they refute](catalog/counterexamples/README.md) · [Latest page](catalog/counterexamples/page-0017.md)
 
 Each finding has a formal statement and a Lean proof. Each counterexample links to the same theorem from both its subject and the counterexample index.
 
-**5591 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/combinatorics/combinatorics-simplegraph-degreesum-5083faf1435ffe93/Finding.pdf).
+**5593 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/combinatorics/combinatorics-simplegraph-degreesum-1dbe9562febe4b16/Finding.pdf).
 
 ## Browse by subject
 
@@ -18,12 +18,12 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | [Algebraic graph theory](catalog/subjects/algebraic-graph-theory/README.md) · [Latest page](catalog/subjects/algebraic-graph-theory/page-0009.md) | 416 | 0 |
 | [Algebraic number theory](catalog/subjects/algebraic-number-theory/README.md) | 1 | 0 |
 | [Algebraic topology](catalog/subjects/algebraic-topology/README.md) · [Latest page](catalog/subjects/algebraic-topology/page-0003.md) | 146 | 143 |
-| [Analysis](catalog/subjects/analysis/README.md) | 25 | 0 |
+| [Analysis](catalog/subjects/analysis/README.md) | 26 | 0 |
 | [Analysis on manifolds](catalog/subjects/analysis-on-manifolds/README.md) | 7 | 0 |
 | [Category theory](catalog/subjects/category-theory/README.md) | 12 | 0 |
 | [Coding theory and inverse problems](catalog/subjects/coding-theory-and-inverse-problems/README.md) · [Latest page](catalog/subjects/coding-theory-and-inverse-problems/page-0005.md) | 204 | 0 |
 | [Combinatorial design theory](catalog/subjects/combinatorial-design-theory/README.md) | 22 | 0 |
-| [Combinatorics](catalog/subjects/combinatorics/README.md) | 21 | 0 |
+| [Combinatorics](catalog/subjects/combinatorics/README.md) | 22 | 0 |
 | [Complex analysis](catalog/subjects/complex-analysis/README.md) | 7 | 0 |
 | [Complex dynamics](catalog/subjects/complex-dynamics/README.md) · [Latest page](catalog/subjects/complex-dynamics/page-0003.md) | 112 | 0 |
 | [Computability](catalog/subjects/computability/README.md) | 22 | 0 |

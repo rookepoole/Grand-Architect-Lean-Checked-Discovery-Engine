@@ -2,7 +2,7 @@
 
 [Archive](../../../README.md)
 
-Page 1 · entries 1–22
+Page 1 · entries 1–23
 
 - [Algebra.Algebra.Basic](../../../theorems/algebra/algebra-algebra-basic-73e3d8078378d29f/README.md) · [Lean proof](../../../theorems/algebra/algebra-algebra-basic-73e3d8078378d29f/Witness.lean) · [PDF](../../../theorems/algebra/algebra-algebra-basic-73e3d8078378d29f/Finding.pdf)
 - [Algebra.DirectSum.Basic](../../../theorems/algebra/algebra-directsum-basic-5631319160cd3e3b/README.md) · [Lean proof](../../../theorems/algebra/algebra-directsum-basic-5631319160cd3e3b/Witness.lean) · [PDF](../../../theorems/algebra/algebra-directsum-basic-5631319160cd3e3b/Finding.pdf)
@@ -26,3 +26,4 @@ Page 1 · entries 1–22
 - [Algebra.GCDMonoid.Finset](../../../theorems/algebra/algebra-gcdmonoid-finset-36ca6d388fbba276/README.md) · [Lean proof](../../../theorems/algebra/algebra-gcdmonoid-finset-36ca6d388fbba276/Witness.lean) · [PDF](../../../theorems/algebra/algebra-gcdmonoid-finset-36ca6d388fbba276/Finding.pdf)
 - [Algebra.GCDMonoid.Finset](../../../theorems/algebra/algebra-gcdmonoid-finset-e9cda7a7204cc78c/README.md) · [Lean proof](../../../theorems/algebra/algebra-gcdmonoid-finset-e9cda7a7204cc78c/Witness.lean) · [PDF](../../../theorems/algebra/algebra-gcdmonoid-finset-e9cda7a7204cc78c/Finding.pdf)
 - [Algebra.GCDMonoid.Finset](../../../theorems/algebra/algebra-gcdmonoid-finset-e8dbd8ab9ebd368f/README.md) · [Lean proof](../../../theorems/algebra/algebra-gcdmonoid-finset-e8dbd8ab9ebd368f/Witness.lean) · [PDF](../../../theorems/algebra/algebra-gcdmonoid-finset-e8dbd8ab9ebd368f/Finding.pdf)
+- [Algebra.Group.Action.Pointwise.Set.Basic](../../../theorems/algebra/algebra-group-action-pointwise-set-basic-e7cb26e44aaae287/README.md) · [Lean proof](../../../theorems/algebra/algebra-group-action-pointwise-set-basic-e7cb26e44aaae287/Witness.lean) · [PDF](../../../theorems/algebra/algebra-group-action-pointwise-set-basic-e7cb26e44aaae287/Finding.pdf)

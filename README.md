@@ -1,12 +1,12 @@
 # Grand Architect — Lean-checked mathematical findings
 
-**5784 verified theorems** across **69 subjects**. Of these, **858** have an indexed, explicit counterexample.
+**5785 verified theorems** across **69 subjects**. Of these, **858** have an indexed, explicit counterexample.
 
 [Browse counterexamples and the claims they refute](catalog/counterexamples/README.md) · [Latest page](catalog/counterexamples/page-0018.md)
 
 Each finding has a formal statement and a Lean proof. Each counterexample links to the same theorem from both its subject and the counterexample index.
 
-**5784 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/combinatorics/combinatorics-setfamily-shatter-8a70f55f0d2e2750/Finding.pdf).
+**5785 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/convex-geometry/geometry-convex-convexspace-defs-b00a17a96f40dd25/Finding.pdf).
 
 ## Browse by subject
 
@@ -27,7 +27,7 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | [Complex analysis](catalog/subjects/complex-analysis/README.md) | 7 | 0 |
 | [Complex dynamics](catalog/subjects/complex-dynamics/README.md) · [Latest page](catalog/subjects/complex-dynamics/page-0003.md) | 113 | 0 |
 | [Computability](catalog/subjects/computability/README.md) | 26 | 0 |
-| [Convex geometry](catalog/subjects/convex-geometry/README.md) | 7 | 0 |
+| [Convex geometry](catalog/subjects/convex-geometry/README.md) | 8 | 0 |
 | [Convex geometry and analysis](catalog/subjects/convex-geometry-and-analysis/README.md) | 7 | 0 |
 | [Diffeology](catalog/subjects/diffeology/README.md) | 1 | 0 |
 | [Discrete dynamics](catalog/subjects/discrete-dynamics/README.md) · [Latest page](catalog/subjects/discrete-dynamics/page-0007.md) | 315 | 0 |

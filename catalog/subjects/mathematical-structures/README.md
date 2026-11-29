@@ -2,7 +2,7 @@
 
 [Archive](../../../README.md)
 
-Page 1 · entries 1–18
+Page 1 · entries 1–19
 
 - [Data.Set.Function](../../../theorems/mathematical-structures/data-set-function-ea7b6cf45cca8e44/README.md) · [Lean proof](../../../theorems/mathematical-structures/data-set-function-ea7b6cf45cca8e44/Witness.lean) · [PDF](../../../theorems/mathematical-structures/data-set-function-ea7b6cf45cca8e44/Finding.pdf)
 - [Data.Bool.Basic](../../../theorems/mathematical-structures/data-bool-basic-e24a7f4e5ac771ca/README.md) · [Lean proof](../../../theorems/mathematical-structures/data-bool-basic-e24a7f4e5ac771ca/Witness.lean) · [PDF](../../../theorems/mathematical-structures/data-bool-basic-e24a7f4e5ac771ca/Finding.pdf)
@@ -22,3 +22,4 @@ Page 1 · entries 1–18
 - [Data.QPF.Multivariate.Basic](../../../theorems/mathematical-structures/data-qpf-multivariate-basic-6a53e487d8393868/README.md) · [Lean proof](../../../theorems/mathematical-structures/data-qpf-multivariate-basic-6a53e487d8393868/Witness.lean) · [PDF](../../../theorems/mathematical-structures/data-qpf-multivariate-basic-6a53e487d8393868/Finding.pdf)
 - [Data.Seq.Basic](../../../theorems/mathematical-structures/data-seq-basic-0d0d3080d8898786/README.md) · [Lean proof](../../../theorems/mathematical-structures/data-seq-basic-0d0d3080d8898786/Witness.lean) · [PDF](../../../theorems/mathematical-structures/data-seq-basic-0d0d3080d8898786/Finding.pdf)
 - [Data.Set.Basic](../../../theorems/mathematical-structures/data-set-basic-b7cca72915e8b568/README.md) · [Lean proof](../../../theorems/mathematical-structures/data-set-basic-b7cca72915e8b568/Witness.lean) · [PDF](../../../theorems/mathematical-structures/data-set-basic-b7cca72915e8b568/Finding.pdf)
+- [Data.Stream.Init](../../../theorems/mathematical-structures/data-stream-init-09dc53b35a695166/README.md) · [Lean proof](../../../theorems/mathematical-structures/data-stream-init-09dc53b35a695166/Witness.lean) · [PDF](../../../theorems/mathematical-structures/data-stream-init-09dc53b35a695166/Finding.pdf)

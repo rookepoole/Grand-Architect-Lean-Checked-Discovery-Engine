@@ -1,0 +1,13 @@
+# Pairwise Hamming distances of labelled binary words
+
+Harmonic analysis on binary words · Lean 4.21.0
+
+word length 7
+
+[Finding PDF](Finding.pdf) · [Lean proof](Witness.lean)
+
+## Theorem
+
+```lean
+Discovery.witness : wordsA = [103,78,60,89,18,37,106,85,42,84,9,51] ∧ wordsB = [35,71,47,127,94,28,56,81,34,100,72,17] ∧ tableLaw = true ∧ spectrum wordsA = [0,2,5,17,26,12,3,1] ∧ spectrum wordsB = [0,2,5,17,26,12,3,1]
+```

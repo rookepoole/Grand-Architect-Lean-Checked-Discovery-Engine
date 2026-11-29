@@ -1,12 +1,12 @@
 # Grand Architect — Lean-checked mathematical findings
 
-**5790 verified theorems** across **69 subjects**. Of these, **858** have an indexed, explicit counterexample.
+**5792 verified theorems** across **69 subjects**. Of these, **859** have an indexed, explicit counterexample.
 
 [Browse counterexamples and the claims they refute](catalog/counterexamples/README.md) · [Latest page](catalog/counterexamples/page-0018.md)
 
 Each finding has a formal statement and a Lean proof. Each counterexample links to the same theorem from both its subject and the counterexample index.
 
-**5790 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/theorems-and-reductions/reduction-induction-by-halving-alspachconjecture-alspach-con-84931f1928bc5d0c/Finding.pdf).
+**5792 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/linear-algebra/binary-ranks-of-two-incidence-matrices-c09e190b3da0eaee/Finding.pdf).
 
 ## Browse by subject
 
@@ -46,14 +46,14 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | [Game theory](catalog/subjects/game-theory/README.md) · [Latest page](catalog/subjects/game-theory/page-0003.md) | 145 | 0 |
 | [Geometry](catalog/subjects/geometry/README.md) | 6 | 0 |
 | [Group theory](catalog/subjects/group-theory/README.md) · [Latest page](catalog/subjects/group-theory/page-0004.md) | 160 | 0 |
-| [Harmonic analysis](catalog/subjects/harmonic-analysis/README.md) · [Latest page](catalog/subjects/harmonic-analysis/page-0003.md) | 144 | 144 |
+| [Harmonic analysis](catalog/subjects/harmonic-analysis/README.md) · [Latest page](catalog/subjects/harmonic-analysis/page-0003.md) | 145 | 145 |
 | [Harmonic analysis on binary words](catalog/subjects/harmonic-analysis-on-binary-words/README.md) · [Latest page](catalog/subjects/harmonic-analysis-on-binary-words/page-0014.md) | 687 | 0 |
 | [Information theory](catalog/subjects/information-theory/README.md) | 12 | 0 |
 | [Inner product spaces](catalog/subjects/inner-product-spaces/README.md) | 7 | 0 |
 | [L-functions](catalog/subjects/l-functions/README.md) | 2 | 0 |
 | [Lattice theory](catalog/subjects/lattice-theory/README.md) · [Latest page](catalog/subjects/lattice-theory/page-0003.md) | 145 | 145 |
 | [Lean tactics](catalog/subjects/lean-tactics/README.md) | 1 | 0 |
-| [Linear algebra](catalog/subjects/linear-algebra/README.md) · [Latest page](catalog/subjects/linear-algebra/page-0006.md) | 294 | 0 |
+| [Linear algebra](catalog/subjects/linear-algebra/README.md) · [Latest page](catalog/subjects/linear-algebra/page-0006.md) | 295 | 0 |
 | [Locally convex spaces](catalog/subjects/locally-convex-spaces/README.md) | 3 | 0 |
 | [Logic](catalog/subjects/logic/README.md) | 10 | 0 |
 | [Martingales](catalog/subjects/martingales/README.md) | 2 | 0 |

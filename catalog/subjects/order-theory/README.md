@@ -2,7 +2,7 @@
 
 [Archive](../../../README.md)
 
-Page 1 · entries 1–36
+Page 1 · entries 1–37
 
 - [Order.Basic](../../../theorems/order-theory/order-basic-f43a549304fb723d/README.md) · [Lean proof](../../../theorems/order-theory/order-basic-f43a549304fb723d/Witness.lean) · [PDF](../../../theorems/order-theory/order-basic-f43a549304fb723d/Finding.pdf)
 - [Order.Filter.Basic](../../../theorems/order-theory/order-filter-basic-98a15356b2d47398/README.md) · [Lean proof](../../../theorems/order-theory/order-filter-basic-98a15356b2d47398/Witness.lean) · [PDF](../../../theorems/order-theory/order-filter-basic-98a15356b2d47398/Finding.pdf)
@@ -40,3 +40,4 @@ Page 1 · entries 1–36
 - [Order.CompleteLattice.Finset](../../../theorems/order-theory/order-completelattice-finset-667be5f3b566704f/README.md) · [Lean proof](../../../theorems/order-theory/order-completelattice-finset-667be5f3b566704f/Witness.lean) · [PDF](../../../theorems/order-theory/order-completelattice-finset-667be5f3b566704f/Finding.pdf)
 - [Order.CompleteLattice.Finset](../../../theorems/order-theory/order-completelattice-finset-2ba15e41b8f1649e/README.md) · [Lean proof](../../../theorems/order-theory/order-completelattice-finset-2ba15e41b8f1649e/Witness.lean) · [PDF](../../../theorems/order-theory/order-completelattice-finset-2ba15e41b8f1649e/Finding.pdf)
 - [Order.CompleteLattice.Finset](../../../theorems/order-theory/order-completelattice-finset-d5cee158ea776297/README.md) · [Lean proof](../../../theorems/order-theory/order-completelattice-finset-d5cee158ea776297/Witness.lean) · [PDF](../../../theorems/order-theory/order-completelattice-finset-d5cee158ea776297/Finding.pdf)
+- [Order.Interval.Set.Basic](../../../theorems/order-theory/order-interval-set-basic-aee7ae4590425093/README.md) · [Lean proof](../../../theorems/order-theory/order-interval-set-basic-aee7ae4590425093/Witness.lean) · [PDF](../../../theorems/order-theory/order-interval-set-basic-aee7ae4590425093/Finding.pdf)

@@ -1,12 +1,12 @@
 # Grand Architect — Lean-checked mathematical findings
 
-**5786 verified theorems** across **69 subjects**. Of these, **858** have an indexed, explicit counterexample.
+**5788 verified theorems** across **69 subjects**. Of these, **858** have an indexed, explicit counterexample.
 
 [Browse counterexamples and the claims they refute](catalog/counterexamples/README.md) · [Latest page](catalog/counterexamples/page-0018.md)
 
 Each finding has a formal statement and a Lean proof. Each counterexample links to the same theorem from both its subject and the counterexample index.
 
-**5786 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/convex-geometry/geometry-convex-convexspace-defs-3f26920816b84134/Finding.pdf).
+**5788 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/convex-geometry/geometry-convex-convexspace-defs-3ab4410bd1f69652/Finding.pdf).
 
 ## Browse by subject
 
@@ -21,13 +21,13 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | [Analysis](catalog/subjects/analysis/README.md) | 35 | 0 |
 | [Analysis on manifolds](catalog/subjects/analysis-on-manifolds/README.md) | 9 | 0 |
 | [Category theory](catalog/subjects/category-theory/README.md) | 12 | 0 |
-| [Coding theory and inverse problems](catalog/subjects/coding-theory-and-inverse-problems/README.md) · [Latest page](catalog/subjects/coding-theory-and-inverse-problems/page-0005.md) | 205 | 0 |
+| [Coding theory and inverse problems](catalog/subjects/coding-theory-and-inverse-problems/README.md) · [Latest page](catalog/subjects/coding-theory-and-inverse-problems/page-0005.md) | 206 | 0 |
 | [Combinatorial design theory](catalog/subjects/combinatorial-design-theory/README.md) | 22 | 0 |
 | [Combinatorics](catalog/subjects/combinatorics/README.md) | 26 | 0 |
 | [Complex analysis](catalog/subjects/complex-analysis/README.md) | 7 | 0 |
 | [Complex dynamics](catalog/subjects/complex-dynamics/README.md) · [Latest page](catalog/subjects/complex-dynamics/page-0003.md) | 113 | 0 |
 | [Computability](catalog/subjects/computability/README.md) | 26 | 0 |
-| [Convex geometry](catalog/subjects/convex-geometry/README.md) | 9 | 0 |
+| [Convex geometry](catalog/subjects/convex-geometry/README.md) | 10 | 0 |
 | [Convex geometry and analysis](catalog/subjects/convex-geometry-and-analysis/README.md) | 7 | 0 |
 | [Diffeology](catalog/subjects/diffeology/README.md) | 1 | 0 |
 | [Discrete dynamics](catalog/subjects/discrete-dynamics/README.md) · [Latest page](catalog/subjects/discrete-dynamics/page-0007.md) | 315 | 0 |

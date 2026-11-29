@@ -1,12 +1,12 @@
 # Grand Architect — Lean-checked mathematical findings
 
-**5546 verified theorems** across **67 subjects**. Of these, **845** have an indexed, explicit counterexample.
+**5547 verified theorems** across **67 subjects**. Of these, **845** have an indexed, explicit counterexample.
 
 [Browse counterexamples and the claims they refute](catalog/counterexamples/README.md) · [Latest page](catalog/counterexamples/page-0017.md)
 
 Each finding has a formal statement and a Lean proof. Each counterexample links to the same theorem from both its subject and the counterexample index.
 
-**5546 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/l-functions/numbertheory-lseries-primesinap-7474f386f0a7c24b/Finding.pdf).
+**5547 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/group-theory/grouptheory-subgroup-centralizer-c59d395e682c8c2d/Finding.pdf).
 
 ## Browse by subject
 
@@ -45,7 +45,7 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | [Functional programming](catalog/subjects/functional-programming/README.md) | 1 | 0 |
 | [Game theory](catalog/subjects/game-theory/README.md) · [Latest page](catalog/subjects/game-theory/page-0003.md) | 142 | 0 |
 | [Geometry](catalog/subjects/geometry/README.md) | 5 | 0 |
-| [Group theory](catalog/subjects/group-theory/README.md) · [Latest page](catalog/subjects/group-theory/page-0004.md) | 155 | 0 |
+| [Group theory](catalog/subjects/group-theory/README.md) · [Latest page](catalog/subjects/group-theory/page-0004.md) | 156 | 0 |
 | [Harmonic analysis](catalog/subjects/harmonic-analysis/README.md) · [Latest page](catalog/subjects/harmonic-analysis/page-0003.md) | 142 | 142 |
 | [Harmonic analysis on binary words](catalog/subjects/harmonic-analysis-on-binary-words/README.md) · [Latest page](catalog/subjects/harmonic-analysis-on-binary-words/page-0014.md) | 671 | 0 |
 | [Information theory](catalog/subjects/information-theory/README.md) | 10 | 0 |

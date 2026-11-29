@@ -1,12 +1,12 @@
 # Grand Architect — Lean-checked mathematical findings
 
-**5719 verified theorems** across **68 subjects**. Of these, **856** have an indexed, explicit counterexample.
+**5720 verified theorems** across **68 subjects**. Of these, **856** have an indexed, explicit counterexample.
 
 [Browse counterexamples and the claims they refute](catalog/counterexamples/README.md) · [Latest page](catalog/counterexamples/page-0018.md)
 
 Each finding has a formal statement and a Lean proof. Each counterexample links to the same theorem from both its subject and the counterexample index.
 
-**5719 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/harmonic-analysis-on-binary-words/pairwise-hamming-distances-of-labelled-binary-words-223ccadca3b75418/Finding.pdf).
+**5720 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/theorems-and-reductions/generalized-finding-induction-by-halving-collatzconjecture-c-a800e1687c6b3c0d/Finding.pdf).
 
 ## Browse by subject
 
@@ -76,7 +76,7 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | [Set theory](catalog/subjects/set-theory/README.md) | 13 | 0 |
 | [Special functions](catalog/subjects/special-functions/README.md) | 4 | 0 |
 | [Spectral graph theory](catalog/subjects/spectral-graph-theory/README.md) · [Latest page](catalog/subjects/spectral-graph-theory/page-0003.md) | 145 | 145 |
-| [Theorems and reductions](catalog/subjects/theorems-and-reductions/README.md) · [Latest page](catalog/subjects/theorems-and-reductions/page-0002.md) | 80 | 0 |
+| [Theorems and reductions](catalog/subjects/theorems-and-reductions/README.md) · [Latest page](catalog/subjects/theorems-and-reductions/page-0002.md) | 81 | 0 |
 | [Topology](catalog/subjects/topology/README.md) | 20 | 0 |
 | [Universal algebra](catalog/subjects/universal-algebra/README.md) | 13 | 0 |
 | [p-adic numbers](catalog/subjects/p-adic-numbers/README.md) | 2 | 0 |

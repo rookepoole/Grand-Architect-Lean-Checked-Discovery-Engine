@@ -1,12 +1,12 @@
 # Grand Architect — Lean-checked mathematical findings
 
-**5882 verified theorems** across **70 subjects**. Of these, **863** have an indexed, explicit counterexample.
+**5884 verified theorems** across **70 subjects**. Of these, **864** have an indexed, explicit counterexample.
 
 [Browse counterexamples and the claims they refute](catalog/counterexamples/README.md) · [Latest page](catalog/counterexamples/page-0018.md)
 
 Each finding has a formal statement and a Lean proof. Each counterexample links to the same theorem from both its subject and the counterexample index.
 
-**5882 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/combinatorics/combinatorics-simplegraph-acyclic-52e57f63232be330/Finding.pdf).
+**5884 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/linear-algebra/binary-ranks-of-two-incidence-matrices-cd8fb400e62182cb/Finding.pdf).
 
 ## Browse by subject
 
@@ -35,7 +35,7 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | [Discrete geometry](catalog/subjects/discrete-geometry/README.md) · [Latest page](catalog/subjects/discrete-geometry/page-0004.md) | 198 | 0 |
 | [Discrete metric geometry](catalog/subjects/discrete-metric-geometry/README.md) · [Latest page](catalog/subjects/discrete-metric-geometry/page-0020.md) | 975 | 0 |
 | [Discrete optimization](catalog/subjects/discrete-optimization/README.md) · [Latest page](catalog/subjects/discrete-optimization/page-0003.md) | 146 | 146 |
-| [Discrete tomography](catalog/subjects/discrete-tomography/README.md) · [Latest page](catalog/subjects/discrete-tomography/page-0003.md) | 134 | 134 |
+| [Discrete tomography](catalog/subjects/discrete-tomography/README.md) · [Latest page](catalog/subjects/discrete-tomography/page-0003.md) | 135 | 135 |
 | [Dynamics](catalog/subjects/dynamics/README.md) | 11 | 0 |
 | [Field theory](catalog/subjects/field-theory/README.md) | 5 | 0 |
 | [Formalized conjectures](catalog/subjects/formalized-conjectures/README.md) | 1 | 0 |
@@ -54,7 +54,7 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | [Lattice theory](catalog/subjects/lattice-theory/README.md) · [Latest page](catalog/subjects/lattice-theory/page-0003.md) | 146 | 146 |
 | [Lean infrastructure](catalog/subjects/lean-infrastructure/README.md) | 1 | 0 |
 | [Lean tactics](catalog/subjects/lean-tactics/README.md) | 1 | 0 |
-| [Linear algebra](catalog/subjects/linear-algebra/README.md) · [Latest page](catalog/subjects/linear-algebra/page-0006.md) | 296 | 0 |
+| [Linear algebra](catalog/subjects/linear-algebra/README.md) · [Latest page](catalog/subjects/linear-algebra/page-0006.md) | 297 | 0 |
 | [Locally convex spaces](catalog/subjects/locally-convex-spaces/README.md) | 3 | 0 |
 | [Logic](catalog/subjects/logic/README.md) | 10 | 0 |
 | [Martingales](catalog/subjects/martingales/README.md) | 2 | 0 |

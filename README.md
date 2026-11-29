@@ -1,12 +1,12 @@
 # Grand Architect — Lean-checked mathematical findings
 
-**5579 verified theorems** across **67 subjects**. Of these, **846** have an indexed, explicit counterexample.
+**5580 verified theorems** across **67 subjects**. Of these, **846** have an indexed, explicit counterexample.
 
 [Browse counterexamples and the claims they refute](catalog/counterexamples/README.md) · [Latest page](catalog/counterexamples/page-0017.md)
 
 Each finding has a formal statement and a Lean proof. Each counterexample links to the same theorem from both its subject and the counterexample index.
 
-**5579 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/algebraic-graph-theory/rooted-closed-walks-in-two-incidence-graphs-c503bf37287a9f75/Finding.pdf).
+**5580 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/linear-algebra/linearalgebra-finitedimensional-lemmas-73c2e42004755d11/Finding.pdf).
 
 ## Browse by subject
 
@@ -52,7 +52,7 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | [Inner product spaces](catalog/subjects/inner-product-spaces/README.md) | 5 | 0 |
 | [L-functions](catalog/subjects/l-functions/README.md) | 2 | 0 |
 | [Lattice theory](catalog/subjects/lattice-theory/README.md) · [Latest page](catalog/subjects/lattice-theory/page-0003.md) | 143 | 143 |
-| [Linear algebra](catalog/subjects/linear-algebra/README.md) · [Latest page](catalog/subjects/linear-algebra/page-0006.md) | 290 | 0 |
+| [Linear algebra](catalog/subjects/linear-algebra/README.md) · [Latest page](catalog/subjects/linear-algebra/page-0006.md) | 291 | 0 |
 | [Locally convex spaces](catalog/subjects/locally-convex-spaces/README.md) | 2 | 0 |
 | [Logic](catalog/subjects/logic/README.md) | 10 | 0 |
 | [Mathematical structures](catalog/subjects/mathematical-structures/README.md) | 16 | 0 |

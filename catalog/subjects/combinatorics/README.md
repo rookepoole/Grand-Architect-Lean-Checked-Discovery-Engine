@@ -2,7 +2,7 @@
 
 [Archive](../../../README.md)
 
-Page 1 · entries 1–23
+Page 1 · entries 1–25
 
 - [Combinatorics.Colex](../../../theorems/combinatorics/combinatorics-colex-b541cc414a0ec5bf/README.md) · [Lean proof](../../../theorems/combinatorics/combinatorics-colex-b541cc414a0ec5bf/Witness.lean) · [PDF](../../../theorems/combinatorics/combinatorics-colex-b541cc414a0ec5bf/Finding.pdf)
 - [Combinatorics.SimpleGraph.Basic](../../../theorems/combinatorics/combinatorics-simplegraph-basic-c0815c88f6749f77/README.md) · [Lean proof](../../../theorems/combinatorics/combinatorics-simplegraph-basic-c0815c88f6749f77/Witness.lean) · [PDF](../../../theorems/combinatorics/combinatorics-simplegraph-basic-c0815c88f6749f77/Finding.pdf)
@@ -27,3 +27,5 @@ Page 1 · entries 1–23
 - [Combinatorics.SimpleGraph.DegreeSum](../../../theorems/combinatorics/combinatorics-simplegraph-degreesum-5083faf1435ffe93/README.md) · [Lean proof](../../../theorems/combinatorics/combinatorics-simplegraph-degreesum-5083faf1435ffe93/Witness.lean) · [PDF](../../../theorems/combinatorics/combinatorics-simplegraph-degreesum-5083faf1435ffe93/Finding.pdf)
 - [Combinatorics.SimpleGraph.DegreeSum](../../../theorems/combinatorics/combinatorics-simplegraph-degreesum-1dbe9562febe4b16/README.md) · [Lean proof](../../../theorems/combinatorics/combinatorics-simplegraph-degreesum-1dbe9562febe4b16/Witness.lean) · [PDF](../../../theorems/combinatorics/combinatorics-simplegraph-degreesum-1dbe9562febe4b16/Finding.pdf)
 - [Combinatorics.Enumerative.DoubleCounting](../../../theorems/combinatorics/combinatorics-enumerative-doublecounting-95ec9ca1bb41dc48/README.md) · [Lean proof](../../../theorems/combinatorics/combinatorics-enumerative-doublecounting-95ec9ca1bb41dc48/Witness.lean) · [PDF](../../../theorems/combinatorics/combinatorics-enumerative-doublecounting-95ec9ca1bb41dc48/Finding.pdf)
+- [Combinatorics.Enumerative.DoubleCounting](../../../theorems/combinatorics/combinatorics-enumerative-doublecounting-f0493282c3babdcf/README.md) · [Lean proof](../../../theorems/combinatorics/combinatorics-enumerative-doublecounting-f0493282c3babdcf/Witness.lean) · [PDF](../../../theorems/combinatorics/combinatorics-enumerative-doublecounting-f0493282c3babdcf/Finding.pdf)
+- [Combinatorics.Enumerative.DoubleCounting](../../../theorems/combinatorics/combinatorics-enumerative-doublecounting-e928d94912db0021/README.md) · [Lean proof](../../../theorems/combinatorics/combinatorics-enumerative-doublecounting-e928d94912db0021/Witness.lean) · [PDF](../../../theorems/combinatorics/combinatorics-enumerative-doublecounting-e928d94912db0021/Finding.pdf)

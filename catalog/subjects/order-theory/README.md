@@ -2,7 +2,7 @@
 
 [Archive](../../../README.md)
 
-Page 1 · entries 1–34
+Page 1 · entries 1–35
 
 - [Order.Basic](../../../theorems/order-theory/order-basic-f43a549304fb723d/README.md) · [Lean proof](../../../theorems/order-theory/order-basic-f43a549304fb723d/Witness.lean) · [PDF](../../../theorems/order-theory/order-basic-f43a549304fb723d/Finding.pdf)
 - [Order.Filter.Basic](../../../theorems/order-theory/order-filter-basic-98a15356b2d47398/README.md) · [Lean proof](../../../theorems/order-theory/order-filter-basic-98a15356b2d47398/Witness.lean) · [PDF](../../../theorems/order-theory/order-filter-basic-98a15356b2d47398/Finding.pdf)
@@ -38,3 +38,4 @@ Page 1 · entries 1–34
 - [Order.Antisymmetrization](../../../theorems/order-theory/order-antisymmetrization-574ac7e95cb19ec6/README.md) · [Lean proof](../../../theorems/order-theory/order-antisymmetrization-574ac7e95cb19ec6/Witness.lean) · [PDF](../../../theorems/order-theory/order-antisymmetrization-574ac7e95cb19ec6/Finding.pdf)
 - [Order.Antisymmetrization](../../../theorems/order-theory/order-antisymmetrization-7716cec31d2d841c/README.md) · [Lean proof](../../../theorems/order-theory/order-antisymmetrization-7716cec31d2d841c/Witness.lean) · [PDF](../../../theorems/order-theory/order-antisymmetrization-7716cec31d2d841c/Finding.pdf)
 - [Order.CompleteLattice.Finset](../../../theorems/order-theory/order-completelattice-finset-667be5f3b566704f/README.md) · [Lean proof](../../../theorems/order-theory/order-completelattice-finset-667be5f3b566704f/Witness.lean) · [PDF](../../../theorems/order-theory/order-completelattice-finset-667be5f3b566704f/Finding.pdf)
+- [Order.CompleteLattice.Finset](../../../theorems/order-theory/order-completelattice-finset-2ba15e41b8f1649e/README.md) · [Lean proof](../../../theorems/order-theory/order-completelattice-finset-2ba15e41b8f1649e/Witness.lean) · [PDF](../../../theorems/order-theory/order-completelattice-finset-2ba15e41b8f1649e/Finding.pdf)

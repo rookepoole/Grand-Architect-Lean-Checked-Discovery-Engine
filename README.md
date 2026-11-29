@@ -1,12 +1,12 @@
 # Grand Architect — Lean-checked mathematical findings
 
-**5795 verified theorems** across **69 subjects**. Of these, **859** have an indexed, explicit counterexample.
+**5796 verified theorems** across **69 subjects**. Of these, **859** have an indexed, explicit counterexample.
 
 [Browse counterexamples and the claims they refute](catalog/counterexamples/README.md) · [Latest page](catalog/counterexamples/page-0018.md)
 
 Each finding has a formal statement and a Lean proof. Each counterexample links to the same theorem from both its subject and the counterexample index.
 
-**5795 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/complex-analysis/analysis-complex-exponential-b591261665ce1b1f/Finding.pdf).
+**5796 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/algebraic-graph-theory/common-neighbor-counts-of-cyclic-incidence-graphs-738e559ebb5da9e0/Finding.pdf).
 
 ## Browse by subject
 
@@ -15,7 +15,7 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | [Additive number theory](catalog/subjects/additive-number-theory/README.md) | 45 | 0 |
 | [Algebra](catalog/subjects/algebra/README.md) | 25 | 0 |
 | [Algebraic geometry](catalog/subjects/algebraic-geometry/README.md) | 12 | 0 |
-| [Algebraic graph theory](catalog/subjects/algebraic-graph-theory/README.md) · [Latest page](catalog/subjects/algebraic-graph-theory/page-0009.md) | 421 | 0 |
+| [Algebraic graph theory](catalog/subjects/algebraic-graph-theory/README.md) · [Latest page](catalog/subjects/algebraic-graph-theory/page-0009.md) | 422 | 0 |
 | [Algebraic number theory](catalog/subjects/algebraic-number-theory/README.md) | 1 | 0 |
 | [Algebraic topology](catalog/subjects/algebraic-topology/README.md) · [Latest page](catalog/subjects/algebraic-topology/page-0003.md) | 148 | 145 |
 | [Analysis](catalog/subjects/analysis/README.md) | 35 | 0 |

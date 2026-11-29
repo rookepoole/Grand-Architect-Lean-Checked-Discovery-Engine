@@ -2,7 +2,7 @@
 
 [Archive](../../../README.md)
 
-Page 1 · entries 1–31
+Page 1 · entries 1–32
 
 - [Analysis.Asymptotics.Basic](../../../theorems/analysis/analysis-asymptotics-basic-a0271bc73ea995cc/README.md) · [Lean proof](../../../theorems/analysis/analysis-asymptotics-basic-a0271bc73ea995cc/Witness.lean) · [PDF](../../../theorems/analysis/analysis-asymptotics-basic-a0271bc73ea995cc/Finding.pdf)
 - [Analysis.RCLike.Basic](../../../theorems/analysis/analysis-rclike-basic-5c1230ff92adc385/README.md) · [Lean proof](../../../theorems/analysis/analysis-rclike-basic-5c1230ff92adc385/Witness.lean) · [PDF](../../../theorems/analysis/analysis-rclike-basic-5c1230ff92adc385/Finding.pdf)
@@ -35,3 +35,4 @@ Page 1 · entries 1–31
 - [Analysis.Real.Sqrt](../../../theorems/analysis/analysis-real-sqrt-49da105cb986f58a/README.md) · [Lean proof](../../../theorems/analysis/analysis-real-sqrt-49da105cb986f58a/Witness.lean) · [PDF](../../../theorems/analysis/analysis-real-sqrt-49da105cb986f58a/Finding.pdf)
 - [Analysis.Real.Sqrt](../../../theorems/analysis/analysis-real-sqrt-a9e3e14a7e175ac6/README.md) · [Lean proof](../../../theorems/analysis/analysis-real-sqrt-a9e3e14a7e175ac6/Witness.lean) · [PDF](../../../theorems/analysis/analysis-real-sqrt-a9e3e14a7e175ac6/Finding.pdf)
 - [Analysis.Real.Hyperreal](../../../theorems/analysis/analysis-real-hyperreal-c1ce4bd5bbe3a822/README.md) · [Lean proof](../../../theorems/analysis/analysis-real-hyperreal-c1ce4bd5bbe3a822/Witness.lean) · [PDF](../../../theorems/analysis/analysis-real-hyperreal-c1ce4bd5bbe3a822/Finding.pdf)
+- [Analysis.MeanInequalitiesPow](../../../theorems/analysis/analysis-meaninequalitiespow-2de6de2234ece365/README.md) · [Lean proof](../../../theorems/analysis/analysis-meaninequalitiespow-2de6de2234ece365/Witness.lean) · [PDF](../../../theorems/analysis/analysis-meaninequalitiespow-2de6de2234ece365/Finding.pdf)

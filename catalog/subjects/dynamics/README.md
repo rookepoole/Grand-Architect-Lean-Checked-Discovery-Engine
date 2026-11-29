@@ -2,7 +2,7 @@
 
 [Archive](../../../README.md)
 
-Page 1 · entries 1–10
+Page 1 · entries 1–11
 
 - [Dynamics.PeriodicPts.Defs](../../../theorems/dynamics/dynamics-periodicpts-defs-5d8f0453f36dde80/README.md) · [Lean proof](../../../theorems/dynamics/dynamics-periodicpts-defs-5d8f0453f36dde80/Witness.lean) · [PDF](../../../theorems/dynamics/dynamics-periodicpts-defs-5d8f0453f36dde80/Finding.pdf)
 - [Dynamics.TopologicalEntropy.DynamicalEntourage](../../../theorems/dynamics/dynamics-topologicalentropy-dynamicalentourage-4845682d9d08f8c3/README.md) · [Lean proof](../../../theorems/dynamics/dynamics-topologicalentropy-dynamicalentourage-4845682d9d08f8c3/Witness.lean) · [PDF](../../../theorems/dynamics/dynamics-topologicalentropy-dynamicalentourage-4845682d9d08f8c3/Finding.pdf)
@@ -14,3 +14,4 @@ Page 1 · entries 1–10
 - [Dynamics.TopologicalEntropy.NetEntropy](../../../theorems/dynamics/dynamics-topologicalentropy-netentropy-ed8a197a9d124c94/README.md) · [Lean proof](../../../theorems/dynamics/dynamics-topologicalentropy-netentropy-ed8a197a9d124c94/Witness.lean) · [PDF](../../../theorems/dynamics/dynamics-topologicalentropy-netentropy-ed8a197a9d124c94/Finding.pdf)
 - [Dynamics.TopologicalEntropy.NetEntropy](../../../theorems/dynamics/dynamics-topologicalentropy-netentropy-9d6b8d4463e3b2df/README.md) · [Lean proof](../../../theorems/dynamics/dynamics-topologicalentropy-netentropy-9d6b8d4463e3b2df/Witness.lean) · [PDF](../../../theorems/dynamics/dynamics-topologicalentropy-netentropy-9d6b8d4463e3b2df/Finding.pdf)
 - [Dynamics.TopologicalEntropy.CoverEntropy](../../../theorems/dynamics/dynamics-topologicalentropy-coverentropy-ec90b6cc69f7a146/README.md) · [Lean proof](../../../theorems/dynamics/dynamics-topologicalentropy-coverentropy-ec90b6cc69f7a146/Witness.lean) · [PDF](../../../theorems/dynamics/dynamics-topologicalentropy-coverentropy-ec90b6cc69f7a146/Finding.pdf)
+- [Dynamics.OmegaLimit](../../../theorems/dynamics/dynamics-omegalimit-79bd66356f7b1fda/README.md) · [Lean proof](../../../theorems/dynamics/dynamics-omegalimit-79bd66356f7b1fda/Witness.lean) · [PDF](../../../theorems/dynamics/dynamics-omegalimit-79bd66356f7b1fda/Finding.pdf)

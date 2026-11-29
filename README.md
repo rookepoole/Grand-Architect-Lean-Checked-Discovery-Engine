@@ -1,12 +1,12 @@
 # Grand Architect — Lean-checked mathematical findings
 
-**5873 verified theorems** across **70 subjects**. Of these, **863** have an indexed, explicit counterexample.
+**5874 verified theorems** across **70 subjects**. Of these, **863** have an indexed, explicit counterexample.
 
 [Browse counterexamples and the claims they refute](catalog/counterexamples/README.md) · [Latest page](catalog/counterexamples/page-0018.md)
 
 Each finding has a formal statement and a Lean proof. Each counterexample links to the same theorem from both its subject and the counterexample index.
 
-**5873 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/number-theory/explicit-primes-between-consecutive-squares-330a19837075cb65/Finding.pdf).
+**5874 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/dynamics/dynamics-omegalimit-79bd66356f7b1fda/Finding.pdf).
 
 ## Browse by subject
 
@@ -36,7 +36,7 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | [Discrete metric geometry](catalog/subjects/discrete-metric-geometry/README.md) · [Latest page](catalog/subjects/discrete-metric-geometry/page-0020.md) | 973 | 0 |
 | [Discrete optimization](catalog/subjects/discrete-optimization/README.md) · [Latest page](catalog/subjects/discrete-optimization/page-0003.md) | 146 | 146 |
 | [Discrete tomography](catalog/subjects/discrete-tomography/README.md) · [Latest page](catalog/subjects/discrete-tomography/page-0003.md) | 134 | 134 |
-| [Dynamics](catalog/subjects/dynamics/README.md) | 10 | 0 |
+| [Dynamics](catalog/subjects/dynamics/README.md) | 11 | 0 |
 | [Field theory](catalog/subjects/field-theory/README.md) | 5 | 0 |
 | [Formalized conjectures](catalog/subjects/formalized-conjectures/README.md) | 1 | 0 |
 | [Foundational mathematics](catalog/subjects/foundational-mathematics/README.md) | 18 | 0 |

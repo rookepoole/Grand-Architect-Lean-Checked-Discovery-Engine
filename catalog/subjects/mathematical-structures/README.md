@@ -2,7 +2,7 @@
 
 [Archive](../../../README.md)
 
-Page 1 · entries 1–19
+Page 1 · entries 1–20
 
 - [Data.Set.Function](../../../theorems/mathematical-structures/data-set-function-ea7b6cf45cca8e44/README.md) · [Lean proof](../../../theorems/mathematical-structures/data-set-function-ea7b6cf45cca8e44/Witness.lean) · [PDF](../../../theorems/mathematical-structures/data-set-function-ea7b6cf45cca8e44/Finding.pdf)
 - [Data.Bool.Basic](../../../theorems/mathematical-structures/data-bool-basic-e24a7f4e5ac771ca/README.md) · [Lean proof](../../../theorems/mathematical-structures/data-bool-basic-e24a7f4e5ac771ca/Witness.lean) · [PDF](../../../theorems/mathematical-structures/data-bool-basic-e24a7f4e5ac771ca/Finding.pdf)
@@ -23,3 +23,4 @@ Page 1 · entries 1–19
 - [Data.Seq.Basic](../../../theorems/mathematical-structures/data-seq-basic-0d0d3080d8898786/README.md) · [Lean proof](../../../theorems/mathematical-structures/data-seq-basic-0d0d3080d8898786/Witness.lean) · [PDF](../../../theorems/mathematical-structures/data-seq-basic-0d0d3080d8898786/Finding.pdf)
 - [Data.Set.Basic](../../../theorems/mathematical-structures/data-set-basic-b7cca72915e8b568/README.md) · [Lean proof](../../../theorems/mathematical-structures/data-set-basic-b7cca72915e8b568/Witness.lean) · [PDF](../../../theorems/mathematical-structures/data-set-basic-b7cca72915e8b568/Finding.pdf)
 - [Data.Stream.Init](../../../theorems/mathematical-structures/data-stream-init-09dc53b35a695166/README.md) · [Lean proof](../../../theorems/mathematical-structures/data-stream-init-09dc53b35a695166/Witness.lean) · [PDF](../../../theorems/mathematical-structures/data-stream-init-09dc53b35a695166/Finding.pdf)
+- [Data.String.Basic](../../../theorems/mathematical-structures/data-string-basic-7602425f94692407/README.md) · [Lean proof](../../../theorems/mathematical-structures/data-string-basic-7602425f94692407/Witness.lean) · [PDF](../../../theorems/mathematical-structures/data-string-basic-7602425f94692407/Finding.pdf)

@@ -1,12 +1,12 @@
 # Grand Architect — Lean-checked mathematical findings
 
-**5921 verified theorems** across **70 subjects**. Of these, **867** have an indexed, explicit counterexample.
+**5924 verified theorems** across **70 subjects**. Of these, **868** have an indexed, explicit counterexample.
 
 [Browse counterexamples and the claims they refute](catalog/counterexamples/README.md) · [Latest page](catalog/counterexamples/page-0018.md)
 
 Each finding has a formal statement and a Lean proof. Each counterexample links to the same theorem from both its subject and the counterexample index.
 
-**5921 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/theorems-and-reductions/reduction-order-comparison-complexitytheory-p-eq-bpp-5de7d63f1818ca4d/Finding.pdf).
+**5924 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/mathematical-structures/data-string-basic-7602425f94692407/Finding.pdf).
 
 ## Browse by subject
 
@@ -17,7 +17,7 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | [Algebraic geometry](catalog/subjects/algebraic-geometry/README.md) | 13 | 0 |
 | [Algebraic graph theory](catalog/subjects/algebraic-graph-theory/README.md) · [Latest page](catalog/subjects/algebraic-graph-theory/page-0009.md) | 426 | 0 |
 | [Algebraic number theory](catalog/subjects/algebraic-number-theory/README.md) | 1 | 0 |
-| [Algebraic topology](catalog/subjects/algebraic-topology/README.md) · [Latest page](catalog/subjects/algebraic-topology/page-0003.md) | 149 | 146 |
+| [Algebraic topology](catalog/subjects/algebraic-topology/README.md) · [Latest page](catalog/subjects/algebraic-topology/page-0003.md) | 150 | 147 |
 | [Analysis](catalog/subjects/analysis/README.md) | 41 | 0 |
 | [Analysis on manifolds](catalog/subjects/analysis-on-manifolds/README.md) | 15 | 0 |
 | [Category theory](catalog/subjects/category-theory/README.md) | 12 | 0 |
@@ -33,7 +33,7 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | [Discrete dynamics](catalog/subjects/discrete-dynamics/README.md) · [Latest page](catalog/subjects/discrete-dynamics/page-0007.md) | 323 | 0 |
 | [Discrete dynamics and probability](catalog/subjects/discrete-dynamics-and-probability/README.md) · [Latest page](catalog/subjects/discrete-dynamics-and-probability/page-0003.md) | 116 | 0 |
 | [Discrete geometry](catalog/subjects/discrete-geometry/README.md) · [Latest page](catalog/subjects/discrete-geometry/page-0004.md) | 199 | 0 |
-| [Discrete metric geometry](catalog/subjects/discrete-metric-geometry/README.md) · [Latest page](catalog/subjects/discrete-metric-geometry/page-0020.md) | 979 | 0 |
+| [Discrete metric geometry](catalog/subjects/discrete-metric-geometry/README.md) · [Latest page](catalog/subjects/discrete-metric-geometry/page-0020.md) | 980 | 0 |
 | [Discrete optimization](catalog/subjects/discrete-optimization/README.md) · [Latest page](catalog/subjects/discrete-optimization/page-0003.md) | 146 | 146 |
 | [Discrete tomography](catalog/subjects/discrete-tomography/README.md) · [Latest page](catalog/subjects/discrete-tomography/page-0003.md) | 135 | 135 |
 | [Dynamics](catalog/subjects/dynamics/README.md) | 11 | 0 |
@@ -58,7 +58,7 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | [Locally convex spaces](catalog/subjects/locally-convex-spaces/README.md) | 3 | 0 |
 | [Logic](catalog/subjects/logic/README.md) | 10 | 0 |
 | [Martingales](catalog/subjects/martingales/README.md) | 2 | 0 |
-| [Mathematical structures](catalog/subjects/mathematical-structures/README.md) | 19 | 0 |
+| [Mathematical structures](catalog/subjects/mathematical-structures/README.md) | 20 | 0 |
 | [Matrix analysis](catalog/subjects/matrix-analysis/README.md) | 2 | 0 |
 | [Matroid theory](catalog/subjects/matroid-theory/README.md) | 5 | 0 |
 | [Measure theory](catalog/subjects/measure-theory/README.md) | 19 | 0 |

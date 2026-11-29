@@ -1,12 +1,12 @@
 # Grand Architect — Lean-checked mathematical findings
 
-**5904 verified theorems** across **70 subjects**. Of these, **865** have an indexed, explicit counterexample.
+**5907 verified theorems** across **70 subjects**. Of these, **865** have an indexed, explicit counterexample.
 
 [Browse counterexamples and the claims they refute](catalog/counterexamples/README.md) · [Latest page](catalog/counterexamples/page-0018.md)
 
 Each finding has a formal statement and a Lean proof. Each counterexample links to the same theorem from both its subject and the counterexample index.
 
-**5904 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/algebraic-graph-theory/rooted-closed-walks-in-two-incidence-graphs-218b40957335fc3d/Finding.pdf).
+**5907 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/matrix-analysis/analysis-matrix-spectrum-c3e9e5684a7084b8/Finding.pdf).
 
 ## Browse by subject
 
@@ -59,9 +59,9 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | [Logic](catalog/subjects/logic/README.md) | 10 | 0 |
 | [Martingales](catalog/subjects/martingales/README.md) | 2 | 0 |
 | [Mathematical structures](catalog/subjects/mathematical-structures/README.md) | 18 | 0 |
-| [Matrix analysis](catalog/subjects/matrix-analysis/README.md) | 1 | 0 |
+| [Matrix analysis](catalog/subjects/matrix-analysis/README.md) | 2 | 0 |
 | [Matroid theory](catalog/subjects/matroid-theory/README.md) | 5 | 0 |
-| [Measure theory](catalog/subjects/measure-theory/README.md) | 18 | 0 |
+| [Measure theory](catalog/subjects/measure-theory/README.md) | 19 | 0 |
 | [Meromorphic functions](catalog/subjects/meromorphic-functions/README.md) | 2 | 0 |
 | [Metric topology](catalog/subjects/metric-topology/README.md) | 1 | 0 |
 | [Model theory](catalog/subjects/model-theory/README.md) | 11 | 0 |
@@ -71,7 +71,7 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | [Order theory](catalog/subjects/order-theory/README.md) | 41 | 0 |
 | [Probability](catalog/subjects/probability/README.md) · [Latest page](catalog/subjects/probability/page-0005.md) | 233 | 0 |
 | [Probability kernels](catalog/subjects/probability-kernels/README.md) | 1 | 0 |
-| [Ramsey theory](catalog/subjects/ramsey-theory/README.md) · [Latest page](catalog/subjects/ramsey-theory/page-0005.md) | 204 | 0 |
+| [Ramsey theory](catalog/subjects/ramsey-theory/README.md) · [Latest page](catalog/subjects/ramsey-theory/page-0005.md) | 205 | 0 |
 | [Recurrence relations](catalog/subjects/recurrence-relations/README.md) | 12 | 0 |
 | [Representation theory](catalog/subjects/representation-theory/README.md) | 6 | 0 |
 | [Ring theory](catalog/subjects/ring-theory/README.md) | 22 | 0 |

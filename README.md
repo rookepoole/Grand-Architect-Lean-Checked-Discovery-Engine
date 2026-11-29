@@ -1,12 +1,12 @@
 # Grand Architect — Lean-checked mathematical findings
 
-**5811 verified theorems** across **69 subjects**. Of these, **860** have an indexed, explicit counterexample.
+**5813 verified theorems** across **69 subjects**. Of these, **861** have an indexed, explicit counterexample.
 
 [Browse counterexamples and the claims they refute](catalog/counterexamples/README.md) · [Latest page](catalog/counterexamples/page-0018.md)
 
 Each finding has a formal statement and a Lean proof. Each counterexample links to the same theorem from both its subject and the counterexample index.
 
-**5811 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/algebra/algebra-ring-basic-a7db89a5d0951db7/Finding.pdf).
+**5813 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/spectral-graph-theory/edge-counts-and-fourth-spectral-moments-0767dd2263efb2d1/Finding.pdf).
 
 ## Browse by subject
 
@@ -33,7 +33,7 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | [Discrete dynamics](catalog/subjects/discrete-dynamics/README.md) · [Latest page](catalog/subjects/discrete-dynamics/page-0007.md) | 316 | 0 |
 | [Discrete dynamics and probability](catalog/subjects/discrete-dynamics-and-probability/README.md) · [Latest page](catalog/subjects/discrete-dynamics-and-probability/page-0003.md) | 115 | 0 |
 | [Discrete geometry](catalog/subjects/discrete-geometry/README.md) · [Latest page](catalog/subjects/discrete-geometry/page-0004.md) | 197 | 0 |
-| [Discrete metric geometry](catalog/subjects/discrete-metric-geometry/README.md) · [Latest page](catalog/subjects/discrete-metric-geometry/page-0020.md) | 968 | 0 |
+| [Discrete metric geometry](catalog/subjects/discrete-metric-geometry/README.md) · [Latest page](catalog/subjects/discrete-metric-geometry/page-0020.md) | 969 | 0 |
 | [Discrete optimization](catalog/subjects/discrete-optimization/README.md) · [Latest page](catalog/subjects/discrete-optimization/page-0003.md) | 145 | 145 |
 | [Discrete tomography](catalog/subjects/discrete-tomography/README.md) · [Latest page](catalog/subjects/discrete-tomography/page-0003.md) | 134 | 134 |
 | [Dynamics](catalog/subjects/dynamics/README.md) | 10 | 0 |
@@ -76,7 +76,7 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | [Ring theory](catalog/subjects/ring-theory/README.md) | 21 | 0 |
 | [Set theory](catalog/subjects/set-theory/README.md) | 14 | 0 |
 | [Special functions](catalog/subjects/special-functions/README.md) | 4 | 0 |
-| [Spectral graph theory](catalog/subjects/spectral-graph-theory/README.md) · [Latest page](catalog/subjects/spectral-graph-theory/page-0003.md) | 145 | 145 |
+| [Spectral graph theory](catalog/subjects/spectral-graph-theory/README.md) · [Latest page](catalog/subjects/spectral-graph-theory/page-0003.md) | 146 | 146 |
 | [Theorems and reductions](catalog/subjects/theorems-and-reductions/README.md) · [Latest page](catalog/subjects/theorems-and-reductions/page-0002.md) | 90 | 0 |
 | [Topology](catalog/subjects/topology/README.md) | 21 | 0 |
 | [Universal algebra](catalog/subjects/universal-algebra/README.md) | 13 | 0 |

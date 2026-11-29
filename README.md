@@ -1,12 +1,12 @@
 # Grand Architect — Lean-checked mathematical findings
 
-**5611 verified theorems** across **67 subjects**. Of these, **848** have an indexed, explicit counterexample.
+**5612 verified theorems** across **67 subjects**. Of these, **848** have an indexed, explicit counterexample.
 
 [Browse counterexamples and the claims they refute](catalog/counterexamples/README.md) · [Latest page](catalog/counterexamples/page-0017.md)
 
 Each finding has a formal statement and a Lean proof. Each counterexample links to the same theorem from both its subject and the counterexample index.
 
-**5611 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/harmonic-analysis/cyclic-pair-correlations-and-triple-intersections-40d0c74fa8367a4b/Finding.pdf).
+**5612 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/set-theory/settheory-cardinal-order-ab79bdaf3c14c7a6/Finding.pdf).
 
 ## Browse by subject
 
@@ -72,7 +72,7 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | [Recurrence relations](catalog/subjects/recurrence-relations/README.md) | 12 | 0 |
 | [Representation theory](catalog/subjects/representation-theory/README.md) | 6 | 0 |
 | [Ring theory](catalog/subjects/ring-theory/README.md) | 20 | 0 |
-| [Set theory](catalog/subjects/set-theory/README.md) | 12 | 0 |
+| [Set theory](catalog/subjects/set-theory/README.md) | 13 | 0 |
 | [Special functions](catalog/subjects/special-functions/README.md) | 4 | 0 |
 | [Spectral graph theory](catalog/subjects/spectral-graph-theory/README.md) · [Latest page](catalog/subjects/spectral-graph-theory/page-0003.md) | 143 | 143 |
 | [Theorems and reductions](catalog/subjects/theorems-and-reductions/README.md) · [Latest page](catalog/subjects/theorems-and-reductions/page-0002.md) | 75 | 0 |

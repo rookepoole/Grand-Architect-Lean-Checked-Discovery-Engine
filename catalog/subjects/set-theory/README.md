@@ -2,7 +2,7 @@
 
 [Archive](../../../README.md)
 
-Page 1 · entries 1–12
+Page 1 · entries 1–13
 
 - [SetTheory.Ordinal.Basic](../../../theorems/set-theory/settheory-ordinal-basic-8dd0f2203a673603/README.md) · [Lean proof](../../../theorems/set-theory/settheory-ordinal-basic-8dd0f2203a673603/Witness.lean) · [PDF](../../../theorems/set-theory/settheory-ordinal-basic-8dd0f2203a673603/Finding.pdf)
 - [SetTheory.Ordinal.Arithmetic](../../../theorems/set-theory/settheory-ordinal-arithmetic-440081ed946fa333/README.md) · [Lean proof](../../../theorems/set-theory/settheory-ordinal-arithmetic-440081ed946fa333/Witness.lean) · [PDF](../../../theorems/set-theory/settheory-ordinal-arithmetic-440081ed946fa333/Finding.pdf)
@@ -16,3 +16,4 @@ Page 1 · entries 1–12
 - [SetTheory.Ordinal.FixedPoint](../../../theorems/set-theory/settheory-ordinal-fixedpoint-7d0a32e4e0481c9c/README.md) · [Lean proof](../../../theorems/set-theory/settheory-ordinal-fixedpoint-7d0a32e4e0481c9c/Witness.lean) · [PDF](../../../theorems/set-theory/settheory-ordinal-fixedpoint-7d0a32e4e0481c9c/Finding.pdf)
 - [SetTheory.Ordinal.FixedPointApproximants](../../../theorems/set-theory/settheory-ordinal-fixedpointapproximants-54911f95e5d60796/README.md) · [Lean proof](../../../theorems/set-theory/settheory-ordinal-fixedpointapproximants-54911f95e5d60796/Witness.lean) · [PDF](../../../theorems/set-theory/settheory-ordinal-fixedpointapproximants-54911f95e5d60796/Finding.pdf)
 - [SetTheory.Ordinal.Univ](../../../theorems/set-theory/settheory-ordinal-univ-464bcfbdc0f12dbc/README.md) · [Lean proof](../../../theorems/set-theory/settheory-ordinal-univ-464bcfbdc0f12dbc/Witness.lean) · [PDF](../../../theorems/set-theory/settheory-ordinal-univ-464bcfbdc0f12dbc/Finding.pdf)
+- [SetTheory.Cardinal.Order](../../../theorems/set-theory/settheory-cardinal-order-ab79bdaf3c14c7a6/README.md) · [Lean proof](../../../theorems/set-theory/settheory-cardinal-order-ab79bdaf3c14c7a6/Witness.lean) · [PDF](../../../theorems/set-theory/settheory-cardinal-order-ab79bdaf3c14c7a6/Finding.pdf)

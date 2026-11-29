@@ -1,12 +1,12 @@
 # Grand Architect — Lean-checked mathematical findings
 
-**5818 verified theorems** across **70 subjects**. Of these, **861** have an indexed, explicit counterexample.
+**5820 verified theorems** across **70 subjects**. Of these, **862** have an indexed, explicit counterexample.
 
 [Browse counterexamples and the claims they refute](catalog/counterexamples/README.md) · [Latest page](catalog/counterexamples/page-0018.md)
 
 Each finding has a formal statement and a Lean proof. Each counterexample links to the same theorem from both its subject and the counterexample index.
 
-**5818 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/analysis/analysis-normed-operator-nnnorm-de94d281ae2f34fd/Finding.pdf).
+**5820 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/linear-algebra/binary-ranks-of-two-incidence-matrices-31ab33700c29d38b/Finding.pdf).
 
 ## Browse by subject
 
@@ -17,7 +17,7 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | [Algebraic geometry](catalog/subjects/algebraic-geometry/README.md) | 13 | 0 |
 | [Algebraic graph theory](catalog/subjects/algebraic-graph-theory/README.md) · [Latest page](catalog/subjects/algebraic-graph-theory/page-0009.md) | 422 | 0 |
 | [Algebraic number theory](catalog/subjects/algebraic-number-theory/README.md) | 1 | 0 |
-| [Algebraic topology](catalog/subjects/algebraic-topology/README.md) · [Latest page](catalog/subjects/algebraic-topology/page-0003.md) | 148 | 145 |
+| [Algebraic topology](catalog/subjects/algebraic-topology/README.md) · [Latest page](catalog/subjects/algebraic-topology/page-0003.md) | 149 | 146 |
 | [Analysis](catalog/subjects/analysis/README.md) | 36 | 0 |
 | [Analysis on manifolds](catalog/subjects/analysis-on-manifolds/README.md) | 11 | 0 |
 | [Category theory](catalog/subjects/category-theory/README.md) | 12 | 0 |
@@ -54,7 +54,7 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | [Lattice theory](catalog/subjects/lattice-theory/README.md) · [Latest page](catalog/subjects/lattice-theory/page-0003.md) | 146 | 146 |
 | [Lean infrastructure](catalog/subjects/lean-infrastructure/README.md) | 1 | 0 |
 | [Lean tactics](catalog/subjects/lean-tactics/README.md) | 1 | 0 |
-| [Linear algebra](catalog/subjects/linear-algebra/README.md) · [Latest page](catalog/subjects/linear-algebra/page-0006.md) | 295 | 0 |
+| [Linear algebra](catalog/subjects/linear-algebra/README.md) · [Latest page](catalog/subjects/linear-algebra/page-0006.md) | 296 | 0 |
 | [Locally convex spaces](catalog/subjects/locally-convex-spaces/README.md) | 3 | 0 |
 | [Logic](catalog/subjects/logic/README.md) | 10 | 0 |
 | [Martingales](catalog/subjects/martingales/README.md) | 2 | 0 |

@@ -1,12 +1,12 @@
 # Grand Architect — Lean-checked mathematical findings
 
-**5633 verified theorems** across **67 subjects**. Of these, **851** have an indexed, explicit counterexample.
+**5634 verified theorems** across **67 subjects**. Of these, **851** have an indexed, explicit counterexample.
 
 [Browse counterexamples and the claims they refute](catalog/counterexamples/README.md) · [Latest page](catalog/counterexamples/page-0018.md)
 
 Each finding has a formal statement and a Lean proof. Each counterexample links to the same theorem from both its subject and the counterexample index.
 
-**5633 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/foundational-mathematics/basic-opposite-7c820877a4239112/Finding.pdf).
+**5634 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/algebraic-graph-theory/rooted-closed-walks-in-two-incidence-graphs-2eec620e6aadaf4a/Finding.pdf).
 
 ## Browse by subject
 
@@ -15,7 +15,7 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | [Additive number theory](catalog/subjects/additive-number-theory/README.md) | 37 | 0 |
 | [Algebra](catalog/subjects/algebra/README.md) | 22 | 0 |
 | [Algebraic geometry](catalog/subjects/algebraic-geometry/README.md) | 10 | 0 |
-| [Algebraic graph theory](catalog/subjects/algebraic-graph-theory/README.md) · [Latest page](catalog/subjects/algebraic-graph-theory/page-0009.md) | 418 | 0 |
+| [Algebraic graph theory](catalog/subjects/algebraic-graph-theory/README.md) · [Latest page](catalog/subjects/algebraic-graph-theory/page-0009.md) | 419 | 0 |
 | [Algebraic number theory](catalog/subjects/algebraic-number-theory/README.md) | 1 | 0 |
 | [Algebraic topology](catalog/subjects/algebraic-topology/README.md) · [Latest page](catalog/subjects/algebraic-topology/page-0003.md) | 147 | 144 |
 | [Analysis](catalog/subjects/analysis/README.md) | 26 | 0 |

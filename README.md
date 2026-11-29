@@ -1,12 +1,12 @@
 # Grand Architect — Lean-checked mathematical findings
 
-**5799 verified theorems** across **69 subjects**. Of these, **859** have an indexed, explicit counterexample.
+**5800 verified theorems** across **69 subjects**. Of these, **859** have an indexed, explicit counterexample.
 
 [Browse counterexamples and the claims they refute](catalog/counterexamples/README.md) · [Latest page](catalog/counterexamples/page-0018.md)
 
 Each finding has a formal statement and a Lean proof. Each counterexample links to the same theorem from both its subject and the counterexample index.
 
-**5799 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/number-theory/explicit-primes-between-consecutive-squares-e2a4362e34762e73/Finding.pdf).
+**5800 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/analysis-on-manifolds/geometry-manifold-contmdiff-defs-80f79b2d292cc76e/Finding.pdf).
 
 ## Browse by subject
 
@@ -19,7 +19,7 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | [Algebraic number theory](catalog/subjects/algebraic-number-theory/README.md) | 1 | 0 |
 | [Algebraic topology](catalog/subjects/algebraic-topology/README.md) · [Latest page](catalog/subjects/algebraic-topology/page-0003.md) | 148 | 145 |
 | [Analysis](catalog/subjects/analysis/README.md) | 35 | 0 |
-| [Analysis on manifolds](catalog/subjects/analysis-on-manifolds/README.md) | 9 | 0 |
+| [Analysis on manifolds](catalog/subjects/analysis-on-manifolds/README.md) | 10 | 0 |
 | [Category theory](catalog/subjects/category-theory/README.md) | 12 | 0 |
 | [Coding theory and inverse problems](catalog/subjects/coding-theory-and-inverse-problems/README.md) · [Latest page](catalog/subjects/coding-theory-and-inverse-problems/page-0005.md) | 207 | 0 |
 | [Combinatorial design theory](catalog/subjects/combinatorial-design-theory/README.md) | 22 | 0 |

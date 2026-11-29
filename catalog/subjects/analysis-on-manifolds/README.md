@@ -2,7 +2,7 @@
 
 [Archive](../../../README.md)
 
-Page 1 · entries 1–9
+Page 1 · entries 1–10
 
 - [Geometry.Manifold.IsManifold.Basic](../../../theorems/analysis-on-manifolds/geometry-manifold-ismanifold-basic-90a2a0637aeb7694/README.md) · [Lean proof](../../../theorems/analysis-on-manifolds/geometry-manifold-ismanifold-basic-90a2a0637aeb7694/Witness.lean) · [PDF](../../../theorems/analysis-on-manifolds/geometry-manifold-ismanifold-basic-90a2a0637aeb7694/Finding.pdf)
 - [Geometry.Manifold.MFDeriv.Basic](../../../theorems/analysis-on-manifolds/geometry-manifold-mfderiv-basic-e0ac8729c9fc0cb0/README.md) · [Lean proof](../../../theorems/analysis-on-manifolds/geometry-manifold-mfderiv-basic-e0ac8729c9fc0cb0/Witness.lean) · [PDF](../../../theorems/analysis-on-manifolds/geometry-manifold-mfderiv-basic-e0ac8729c9fc0cb0/Finding.pdf)
@@ -13,3 +13,4 @@ Page 1 · entries 1–9
 - [Geometry.Manifold.PartitionOfUnity](../../../theorems/analysis-on-manifolds/geometry-manifold-partitionofunity-1367926dd4f0fe48/README.md) · [Lean proof](../../../theorems/analysis-on-manifolds/geometry-manifold-partitionofunity-1367926dd4f0fe48/Witness.lean) · [PDF](../../../theorems/analysis-on-manifolds/geometry-manifold-partitionofunity-1367926dd4f0fe48/Finding.pdf)
 - [Geometry.Manifold.Riemannian.PathELength](../../../theorems/analysis-on-manifolds/geometry-manifold-riemannian-pathelength-e681d6ffcc024e41/README.md) · [Lean proof](../../../theorems/analysis-on-manifolds/geometry-manifold-riemannian-pathelength-e681d6ffcc024e41/Witness.lean) · [PDF](../../../theorems/analysis-on-manifolds/geometry-manifold-riemannian-pathelength-e681d6ffcc024e41/Finding.pdf)
 - [Geometry.Manifold.VectorField.LieBracket](../../../theorems/analysis-on-manifolds/geometry-manifold-vectorfield-liebracket-45ad1d045f0ff32a/README.md) · [Lean proof](../../../theorems/analysis-on-manifolds/geometry-manifold-vectorfield-liebracket-45ad1d045f0ff32a/Witness.lean) · [PDF](../../../theorems/analysis-on-manifolds/geometry-manifold-vectorfield-liebracket-45ad1d045f0ff32a/Finding.pdf)
+- [Geometry.Manifold.ContMDiff.Defs](../../../theorems/analysis-on-manifolds/geometry-manifold-contmdiff-defs-80f79b2d292cc76e/README.md) · [Lean proof](../../../theorems/analysis-on-manifolds/geometry-manifold-contmdiff-defs-80f79b2d292cc76e/Witness.lean) · [PDF](../../../theorems/analysis-on-manifolds/geometry-manifold-contmdiff-defs-80f79b2d292cc76e/Finding.pdf)

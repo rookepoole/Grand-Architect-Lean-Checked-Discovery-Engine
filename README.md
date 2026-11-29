@@ -1,12 +1,12 @@
 # Grand Architect — Lean-checked mathematical findings
 
-**5557 verified theorems** across **67 subjects**. Of these, **846** have an indexed, explicit counterexample.
+**5558 verified theorems** across **67 subjects**. Of these, **846** have an indexed, explicit counterexample.
 
 [Browse counterexamples and the claims they refute](catalog/counterexamples/README.md) · [Latest page](catalog/counterexamples/page-0017.md)
 
 Each finding has a formal statement and a Lean proof. Each counterexample links to the same theorem from both its subject and the counterexample index.
 
-**5557 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/ring-theory/ringtheory-simplemodule-basic-e71af7721132cbd2/Finding.pdf).
+**5558 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/harmonic-analysis-on-binary-words/pairwise-hamming-distances-of-labelled-binary-words-c19892feb06ad972/Finding.pdf).
 
 ## Browse by subject
 
@@ -47,7 +47,7 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | [Geometry](catalog/subjects/geometry/README.md) | 5 | 0 |
 | [Group theory](catalog/subjects/group-theory/README.md) · [Latest page](catalog/subjects/group-theory/page-0004.md) | 156 | 0 |
 | [Harmonic analysis](catalog/subjects/harmonic-analysis/README.md) · [Latest page](catalog/subjects/harmonic-analysis/page-0003.md) | 142 | 142 |
-| [Harmonic analysis on binary words](catalog/subjects/harmonic-analysis-on-binary-words/README.md) · [Latest page](catalog/subjects/harmonic-analysis-on-binary-words/page-0014.md) | 672 | 0 |
+| [Harmonic analysis on binary words](catalog/subjects/harmonic-analysis-on-binary-words/README.md) · [Latest page](catalog/subjects/harmonic-analysis-on-binary-words/page-0014.md) | 673 | 0 |
 | [Information theory](catalog/subjects/information-theory/README.md) | 10 | 0 |
 | [Inner product spaces](catalog/subjects/inner-product-spaces/README.md) | 5 | 0 |
 | [L-functions](catalog/subjects/l-functions/README.md) | 2 | 0 |

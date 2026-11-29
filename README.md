@@ -1,12 +1,12 @@
 # Grand Architect — Lean-checked mathematical findings
 
-**5813 verified theorems** across **69 subjects**. Of these, **861** have an indexed, explicit counterexample.
+**5814 verified theorems** across **69 subjects**. Of these, **861** have an indexed, explicit counterexample.
 
 [Browse counterexamples and the claims they refute](catalog/counterexamples/README.md) · [Latest page](catalog/counterexamples/page-0018.md)
 
 Each finding has a formal statement and a Lean proof. Each counterexample links to the same theorem from both its subject and the counterexample index.
 
-**5813 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/spectral-graph-theory/edge-counts-and-fourth-spectral-moments-0767dd2263efb2d1/Finding.pdf).
+**5814 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/algebraic-geometry/algebraicgeometry-sites-fpqc-54934fb2661d754e/Finding.pdf).
 
 ## Browse by subject
 
@@ -14,7 +14,7 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | --- | ---: | ---: |
 | [Additive number theory](catalog/subjects/additive-number-theory/README.md) | 46 | 0 |
 | [Algebra](catalog/subjects/algebra/README.md) | 30 | 0 |
-| [Algebraic geometry](catalog/subjects/algebraic-geometry/README.md) | 12 | 0 |
+| [Algebraic geometry](catalog/subjects/algebraic-geometry/README.md) | 13 | 0 |
 | [Algebraic graph theory](catalog/subjects/algebraic-graph-theory/README.md) · [Latest page](catalog/subjects/algebraic-graph-theory/page-0009.md) | 422 | 0 |
 | [Algebraic number theory](catalog/subjects/algebraic-number-theory/README.md) | 1 | 0 |
 | [Algebraic topology](catalog/subjects/algebraic-topology/README.md) · [Latest page](catalog/subjects/algebraic-topology/page-0003.md) | 148 | 145 |

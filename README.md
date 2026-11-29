@@ -1,12 +1,12 @@
 # Grand Architect — Lean-checked mathematical findings
 
-**5800 verified theorems** across **69 subjects**. Of these, **859** have an indexed, explicit counterexample.
+**5803 verified theorems** across **69 subjects**. Of these, **860** have an indexed, explicit counterexample.
 
 [Browse counterexamples and the claims they refute](catalog/counterexamples/README.md) · [Latest page](catalog/counterexamples/page-0018.md)
 
 Each finding has a formal statement and a Lean proof. Each counterexample links to the same theorem from both its subject and the counterexample index.
 
-**5800 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/analysis-on-manifolds/geometry-manifold-contmdiff-defs-80f79b2d292cc76e/Finding.pdf).
+**5803 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/theorems-and-reductions/strengthened-reduction-induction-by-halving-alspachconjectur-6099c61f21c589c8/Finding.pdf).
 
 ## Browse by subject
 
@@ -33,7 +33,7 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | [Discrete dynamics](catalog/subjects/discrete-dynamics/README.md) · [Latest page](catalog/subjects/discrete-dynamics/page-0007.md) | 316 | 0 |
 | [Discrete dynamics and probability](catalog/subjects/discrete-dynamics-and-probability/README.md) · [Latest page](catalog/subjects/discrete-dynamics-and-probability/page-0003.md) | 115 | 0 |
 | [Discrete geometry](catalog/subjects/discrete-geometry/README.md) · [Latest page](catalog/subjects/discrete-geometry/page-0004.md) | 197 | 0 |
-| [Discrete metric geometry](catalog/subjects/discrete-metric-geometry/README.md) · [Latest page](catalog/subjects/discrete-metric-geometry/page-0020.md) | 967 | 0 |
+| [Discrete metric geometry](catalog/subjects/discrete-metric-geometry/README.md) · [Latest page](catalog/subjects/discrete-metric-geometry/page-0020.md) | 968 | 0 |
 | [Discrete optimization](catalog/subjects/discrete-optimization/README.md) · [Latest page](catalog/subjects/discrete-optimization/page-0003.md) | 145 | 145 |
 | [Discrete tomography](catalog/subjects/discrete-tomography/README.md) · [Latest page](catalog/subjects/discrete-tomography/page-0003.md) | 134 | 134 |
 | [Dynamics](catalog/subjects/dynamics/README.md) | 10 | 0 |
@@ -51,7 +51,7 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | [Information theory](catalog/subjects/information-theory/README.md) | 12 | 0 |
 | [Inner product spaces](catalog/subjects/inner-product-spaces/README.md) | 7 | 0 |
 | [L-functions](catalog/subjects/l-functions/README.md) | 2 | 0 |
-| [Lattice theory](catalog/subjects/lattice-theory/README.md) · [Latest page](catalog/subjects/lattice-theory/page-0003.md) | 145 | 145 |
+| [Lattice theory](catalog/subjects/lattice-theory/README.md) · [Latest page](catalog/subjects/lattice-theory/page-0003.md) | 146 | 146 |
 | [Lean tactics](catalog/subjects/lean-tactics/README.md) | 1 | 0 |
 | [Linear algebra](catalog/subjects/linear-algebra/README.md) · [Latest page](catalog/subjects/linear-algebra/page-0006.md) | 295 | 0 |
 | [Locally convex spaces](catalog/subjects/locally-convex-spaces/README.md) | 3 | 0 |
@@ -77,7 +77,7 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | [Set theory](catalog/subjects/set-theory/README.md) | 14 | 0 |
 | [Special functions](catalog/subjects/special-functions/README.md) | 4 | 0 |
 | [Spectral graph theory](catalog/subjects/spectral-graph-theory/README.md) · [Latest page](catalog/subjects/spectral-graph-theory/page-0003.md) | 145 | 145 |
-| [Theorems and reductions](catalog/subjects/theorems-and-reductions/README.md) · [Latest page](catalog/subjects/theorems-and-reductions/page-0002.md) | 89 | 0 |
+| [Theorems and reductions](catalog/subjects/theorems-and-reductions/README.md) · [Latest page](catalog/subjects/theorems-and-reductions/page-0002.md) | 90 | 0 |
 | [Topology](catalog/subjects/topology/README.md) | 20 | 0 |
 | [Universal algebra](catalog/subjects/universal-algebra/README.md) | 13 | 0 |
 | [p-adic numbers](catalog/subjects/p-adic-numbers/README.md) | 2 | 0 |

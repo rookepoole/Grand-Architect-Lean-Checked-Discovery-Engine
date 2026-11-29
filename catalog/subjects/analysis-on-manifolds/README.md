@@ -2,7 +2,7 @@
 
 [Archive](../../../README.md)
 
-Page 1 · entries 1–13
+Page 1 · entries 1–14
 
 - [Geometry.Manifold.IsManifold.Basic](../../../theorems/analysis-on-manifolds/geometry-manifold-ismanifold-basic-90a2a0637aeb7694/README.md) · [Lean proof](../../../theorems/analysis-on-manifolds/geometry-manifold-ismanifold-basic-90a2a0637aeb7694/Witness.lean) · [PDF](../../../theorems/analysis-on-manifolds/geometry-manifold-ismanifold-basic-90a2a0637aeb7694/Finding.pdf)
 - [Geometry.Manifold.MFDeriv.Basic](../../../theorems/analysis-on-manifolds/geometry-manifold-mfderiv-basic-e0ac8729c9fc0cb0/README.md) · [Lean proof](../../../theorems/analysis-on-manifolds/geometry-manifold-mfderiv-basic-e0ac8729c9fc0cb0/Witness.lean) · [PDF](../../../theorems/analysis-on-manifolds/geometry-manifold-mfderiv-basic-e0ac8729c9fc0cb0/Finding.pdf)
@@ -17,3 +17,4 @@ Page 1 · entries 1–13
 - [Geometry.Manifold.Riemannian.PathELength](../../../theorems/analysis-on-manifolds/geometry-manifold-riemannian-pathelength-b18b474a430e0cb1/README.md) · [Lean proof](../../../theorems/analysis-on-manifolds/geometry-manifold-riemannian-pathelength-b18b474a430e0cb1/Witness.lean) · [PDF](../../../theorems/analysis-on-manifolds/geometry-manifold-riemannian-pathelength-b18b474a430e0cb1/Finding.pdf)
 - [Geometry.Manifold.IsManifold.InteriorBoundary](../../../theorems/analysis-on-manifolds/geometry-manifold-ismanifold-interiorboundary-88966b7daf1677f5/README.md) · [Lean proof](../../../theorems/analysis-on-manifolds/geometry-manifold-ismanifold-interiorboundary-88966b7daf1677f5/Witness.lean) · [PDF](../../../theorems/analysis-on-manifolds/geometry-manifold-ismanifold-interiorboundary-88966b7daf1677f5/Finding.pdf)
 - [Geometry.Manifold.BumpFunction](../../../theorems/analysis-on-manifolds/geometry-manifold-bumpfunction-3bab0f808cbb8c88/README.md) · [Lean proof](../../../theorems/analysis-on-manifolds/geometry-manifold-bumpfunction-3bab0f808cbb8c88/Witness.lean) · [PDF](../../../theorems/analysis-on-manifolds/geometry-manifold-bumpfunction-3bab0f808cbb8c88/Finding.pdf)
+- [Geometry.Manifold.LocalInvariantProperties](../../../theorems/analysis-on-manifolds/geometry-manifold-localinvariantproperties-9b0e15426fbc1e86/README.md) · [Lean proof](../../../theorems/analysis-on-manifolds/geometry-manifold-localinvariantproperties-9b0e15426fbc1e86/Witness.lean) · [PDF](../../../theorems/analysis-on-manifolds/geometry-manifold-localinvariantproperties-9b0e15426fbc1e86/Finding.pdf)

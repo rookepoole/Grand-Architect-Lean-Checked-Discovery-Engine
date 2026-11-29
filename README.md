@@ -1,12 +1,12 @@
 # Grand Architect — Lean-checked mathematical findings
 
-**5896 verified theorems** across **70 subjects**. Of these, **864** have an indexed, explicit counterexample.
+**5899 verified theorems** across **70 subjects**. Of these, **865** have an indexed, explicit counterexample.
 
 [Browse counterexamples and the claims they refute](catalog/counterexamples/README.md) · [Latest page](catalog/counterexamples/page-0018.md)
 
 Each finding has a formal statement and a Lean proof. Each counterexample links to the same theorem from both its subject and the counterexample index.
 
-**5896 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/theorems-and-reductions/reduction-induction-by-halving-andrica-andrica-conjecture-2396be5f67e402e6/Finding.pdf).
+**5899 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/ring-theory/ringtheory-dedekinddomain-ideal-basic-15aef282a4c6891d/Finding.pdf).
 
 ## Browse by subject
 
@@ -32,7 +32,7 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | [Diffeology](catalog/subjects/diffeology/README.md) | 1 | 0 |
 | [Discrete dynamics](catalog/subjects/discrete-dynamics/README.md) · [Latest page](catalog/subjects/discrete-dynamics/page-0007.md) | 322 | 0 |
 | [Discrete dynamics and probability](catalog/subjects/discrete-dynamics-and-probability/README.md) · [Latest page](catalog/subjects/discrete-dynamics-and-probability/page-0003.md) | 116 | 0 |
-| [Discrete geometry](catalog/subjects/discrete-geometry/README.md) · [Latest page](catalog/subjects/discrete-geometry/page-0004.md) | 198 | 0 |
+| [Discrete geometry](catalog/subjects/discrete-geometry/README.md) · [Latest page](catalog/subjects/discrete-geometry/page-0004.md) | 199 | 0 |
 | [Discrete metric geometry](catalog/subjects/discrete-metric-geometry/README.md) · [Latest page](catalog/subjects/discrete-metric-geometry/page-0020.md) | 977 | 0 |
 | [Discrete optimization](catalog/subjects/discrete-optimization/README.md) · [Latest page](catalog/subjects/discrete-optimization/page-0003.md) | 146 | 146 |
 | [Discrete tomography](catalog/subjects/discrete-tomography/README.md) · [Latest page](catalog/subjects/discrete-tomography/page-0003.md) | 135 | 135 |
@@ -46,7 +46,7 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | [Game theory](catalog/subjects/game-theory/README.md) · [Latest page](catalog/subjects/game-theory/page-0003.md) | 146 | 0 |
 | [Geometry](catalog/subjects/geometry/README.md) | 6 | 0 |
 | [Group theory](catalog/subjects/group-theory/README.md) · [Latest page](catalog/subjects/group-theory/page-0004.md) | 164 | 0 |
-| [Harmonic analysis](catalog/subjects/harmonic-analysis/README.md) · [Latest page](catalog/subjects/harmonic-analysis/page-0003.md) | 145 | 145 |
+| [Harmonic analysis](catalog/subjects/harmonic-analysis/README.md) · [Latest page](catalog/subjects/harmonic-analysis/page-0003.md) | 146 | 146 |
 | [Harmonic analysis on binary words](catalog/subjects/harmonic-analysis-on-binary-words/README.md) · [Latest page](catalog/subjects/harmonic-analysis-on-binary-words/page-0014.md) | 689 | 0 |
 | [Information theory](catalog/subjects/information-theory/README.md) | 12 | 0 |
 | [Inner product spaces](catalog/subjects/inner-product-spaces/README.md) | 8 | 0 |
@@ -74,7 +74,7 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | [Ramsey theory](catalog/subjects/ramsey-theory/README.md) · [Latest page](catalog/subjects/ramsey-theory/page-0005.md) | 204 | 0 |
 | [Recurrence relations](catalog/subjects/recurrence-relations/README.md) | 12 | 0 |
 | [Representation theory](catalog/subjects/representation-theory/README.md) | 6 | 0 |
-| [Ring theory](catalog/subjects/ring-theory/README.md) | 21 | 0 |
+| [Ring theory](catalog/subjects/ring-theory/README.md) | 22 | 0 |
 | [Set theory](catalog/subjects/set-theory/README.md) | 14 | 0 |
 | [Special functions](catalog/subjects/special-functions/README.md) | 5 | 0 |
 | [Spectral graph theory](catalog/subjects/spectral-graph-theory/README.md) · [Latest page](catalog/subjects/spectral-graph-theory/page-0003.md) | 146 | 146 |

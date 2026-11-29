@@ -2,7 +2,7 @@
 
 [Archive](../../../README.md)
 
-Page 1 · entries 1–21
+Page 1 · entries 1–22
 
 - [RingTheory.Algebraic.Basic](../../../theorems/ring-theory/ringtheory-algebraic-basic-bf35e2b0b2afc933/README.md) · [Lean proof](../../../theorems/ring-theory/ringtheory-algebraic-basic-bf35e2b0b2afc933/Witness.lean) · [PDF](../../../theorems/ring-theory/ringtheory-algebraic-basic-bf35e2b0b2afc933/Finding.pdf)
 - [RingTheory.AlgebraicIndependent.Basic](../../../theorems/ring-theory/ringtheory-algebraicindependent-basic-09825f7def051671/README.md) · [Lean proof](../../../theorems/ring-theory/ringtheory-algebraicindependent-basic-09825f7def051671/Witness.lean) · [PDF](../../../theorems/ring-theory/ringtheory-algebraicindependent-basic-09825f7def051671/Finding.pdf)
@@ -25,3 +25,4 @@ Page 1 · entries 1–21
 - [RingTheory.SimpleModule.Basic](../../../theorems/ring-theory/ringtheory-simplemodule-basic-e71af7721132cbd2/README.md) · [Lean proof](../../../theorems/ring-theory/ringtheory-simplemodule-basic-e71af7721132cbd2/Witness.lean) · [PDF](../../../theorems/ring-theory/ringtheory-simplemodule-basic-e71af7721132cbd2/Finding.pdf)
 - [RingTheory.Smooth.Basic](../../../theorems/ring-theory/ringtheory-smooth-basic-6743a7147d9f084e/README.md) · [Lean proof](../../../theorems/ring-theory/ringtheory-smooth-basic-6743a7147d9f084e/Witness.lean) · [PDF](../../../theorems/ring-theory/ringtheory-smooth-basic-6743a7147d9f084e/Finding.pdf)
 - [RingTheory.Unramified.Basic](../../../theorems/ring-theory/ringtheory-unramified-basic-acf7ae0ec945037b/README.md) · [Lean proof](../../../theorems/ring-theory/ringtheory-unramified-basic-acf7ae0ec945037b/Witness.lean) · [PDF](../../../theorems/ring-theory/ringtheory-unramified-basic-acf7ae0ec945037b/Finding.pdf)
+- [RingTheory.DedekindDomain.Ideal.Basic](../../../theorems/ring-theory/ringtheory-dedekinddomain-ideal-basic-15aef282a4c6891d/README.md) · [Lean proof](../../../theorems/ring-theory/ringtheory-dedekinddomain-ideal-basic-15aef282a4c6891d/Witness.lean) · [PDF](../../../theorems/ring-theory/ringtheory-dedekinddomain-ideal-basic-15aef282a4c6891d/Finding.pdf)

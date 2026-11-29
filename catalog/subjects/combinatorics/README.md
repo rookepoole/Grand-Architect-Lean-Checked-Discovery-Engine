@@ -2,7 +2,7 @@
 
 [Archive](../../../README.md)
 
-Page 1 · entries 1–19
+Page 1 · entries 1–20
 
 - [Combinatorics.Colex](../../../theorems/combinatorics/combinatorics-colex-b541cc414a0ec5bf/README.md) · [Lean proof](../../../theorems/combinatorics/combinatorics-colex-b541cc414a0ec5bf/Witness.lean) · [PDF](../../../theorems/combinatorics/combinatorics-colex-b541cc414a0ec5bf/Finding.pdf)
 - [Combinatorics.SimpleGraph.Basic](../../../theorems/combinatorics/combinatorics-simplegraph-basic-c0815c88f6749f77/README.md) · [Lean proof](../../../theorems/combinatorics/combinatorics-simplegraph-basic-c0815c88f6749f77/Witness.lean) · [PDF](../../../theorems/combinatorics/combinatorics-simplegraph-basic-c0815c88f6749f77/Finding.pdf)
@@ -23,3 +23,4 @@ Page 1 · entries 1–19
 - [Combinatorics.SimpleGraph.Walk.Basic](../../../theorems/combinatorics/combinatorics-simplegraph-walk-basic-cd6e5a942fcad011/README.md) · [Lean proof](../../../theorems/combinatorics/combinatorics-simplegraph-walk-basic-cd6e5a942fcad011/Witness.lean) · [PDF](../../../theorems/combinatorics/combinatorics-simplegraph-walk-basic-cd6e5a942fcad011/Finding.pdf)
 - [Combinatorics.SimpleGraph.Walk.Basic](../../../theorems/combinatorics/combinatorics-simplegraph-walk-basic-feb062da0647709b/README.md) · [Lean proof](../../../theorems/combinatorics/combinatorics-simplegraph-walk-basic-feb062da0647709b/Witness.lean) · [PDF](../../../theorems/combinatorics/combinatorics-simplegraph-walk-basic-feb062da0647709b/Finding.pdf)
 - [Combinatorics.SimpleGraph.Bipartite](../../../theorems/combinatorics/combinatorics-simplegraph-bipartite-62008627b45a891f/README.md) · [Lean proof](../../../theorems/combinatorics/combinatorics-simplegraph-bipartite-62008627b45a891f/Witness.lean) · [PDF](../../../theorems/combinatorics/combinatorics-simplegraph-bipartite-62008627b45a891f/Finding.pdf)
+- [Combinatorics.Enumerative.Composition](../../../theorems/combinatorics/combinatorics-enumerative-composition-8e33a911a42f9c7c/README.md) · [Lean proof](../../../theorems/combinatorics/combinatorics-enumerative-composition-8e33a911a42f9c7c/Witness.lean) · [PDF](../../../theorems/combinatorics/combinatorics-enumerative-composition-8e33a911a42f9c7c/Finding.pdf)

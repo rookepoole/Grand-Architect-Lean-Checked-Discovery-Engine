@@ -1,12 +1,12 @@
 # Grand Architect — Lean-checked mathematical findings
 
-**5588 verified theorems** across **67 subjects**. Of these, **846** have an indexed, explicit counterexample.
+**5589 verified theorems** across **67 subjects**. Of these, **846** have an indexed, explicit counterexample.
 
 [Browse counterexamples and the claims they refute](catalog/counterexamples/README.md) · [Latest page](catalog/counterexamples/page-0017.md)
 
 Each finding has a formal statement and a Lean proof. Each counterexample links to the same theorem from both its subject and the counterexample index.
 
-**5588 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/discrete-dynamics/quadratic-forms-along-integer-orbits-6ea96d8d6d1c7772/Finding.pdf).
+**5589 PDF reports** are available alongside their Lean proofs. [Read the latest PDF](theorems/combinatorics/combinatorics-enumerative-composition-8e33a911a42f9c7c/Finding.pdf).
 
 ## Browse by subject
 
@@ -23,7 +23,7 @@ Each finding has a formal statement and a Lean proof. Each counterexample links 
 | [Category theory](catalog/subjects/category-theory/README.md) | 12 | 0 |
 | [Coding theory and inverse problems](catalog/subjects/coding-theory-and-inverse-problems/README.md) · [Latest page](catalog/subjects/coding-theory-and-inverse-problems/page-0005.md) | 204 | 0 |
 | [Combinatorial design theory](catalog/subjects/combinatorial-design-theory/README.md) | 22 | 0 |
-| [Combinatorics](catalog/subjects/combinatorics/README.md) | 19 | 0 |
+| [Combinatorics](catalog/subjects/combinatorics/README.md) | 20 | 0 |
 | [Complex analysis](catalog/subjects/complex-analysis/README.md) | 7 | 0 |
 | [Complex dynamics](catalog/subjects/complex-dynamics/README.md) · [Latest page](catalog/subjects/complex-dynamics/page-0003.md) | 112 | 0 |
 | [Computability](catalog/subjects/computability/README.md) | 22 | 0 |

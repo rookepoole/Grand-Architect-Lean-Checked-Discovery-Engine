@@ -2,7 +2,7 @@
 
 [Archive](../../../README.md)
 
-Page 1 · entries 1–19
+Page 1 · entries 1–20
 
 - [Topology.Maps.Basic](../../../theorems/topology/topology-maps-basic-09ddb9f2e51fd8a9/README.md) · [Lean proof](../../../theorems/topology/topology-maps-basic-09ddb9f2e51fd8a9/Witness.lean) · [PDF](../../../theorems/topology/topology-maps-basic-09ddb9f2e51fd8a9/Finding.pdf)
 - [Topology.Connected.Basic](../../../theorems/topology/topology-connected-basic-99d4f9dc9c81e17b/README.md) · [Lean proof](../../../theorems/topology/topology-connected-basic-99d4f9dc9c81e17b/Witness.lean) · [PDF](../../../theorems/topology/topology-connected-basic-99d4f9dc9c81e17b/Finding.pdf)
@@ -23,3 +23,4 @@ Page 1 · entries 1–19
 - [Topology.Maps.Strict.Basic](../../../theorems/topology/topology-maps-strict-basic-1baa1ab054c5291d/README.md) · [Lean proof](../../../theorems/topology/topology-maps-strict-basic-1baa1ab054c5291d/Witness.lean) · [PDF](../../../theorems/topology/topology-maps-strict-basic-1baa1ab054c5291d/Finding.pdf)
 - [Topology.Maps.Strict.Basic](../../../theorems/topology/topology-maps-strict-basic-3abd58eb216197a8/README.md) · [Lean proof](../../../theorems/topology/topology-maps-strict-basic-3abd58eb216197a8/Witness.lean) · [PDF](../../../theorems/topology/topology-maps-strict-basic-3abd58eb216197a8/Finding.pdf)
 - [Topology.Sets.Opens](../../../theorems/topology/topology-sets-opens-83abaf707ee26d45/README.md) · [Lean proof](../../../theorems/topology/topology-sets-opens-83abaf707ee26d45/Witness.lean) · [PDF](../../../theorems/topology/topology-sets-opens-83abaf707ee26d45/Finding.pdf)
+- [Topology.Algebra.Group.SubmonoidClosure](../../../theorems/topology/topology-algebra-group-submonoidclosure-5bd95089e256dc31/README.md) · [Lean proof](../../../theorems/topology/topology-algebra-group-submonoidclosure-5bd95089e256dc31/Witness.lean) · [PDF](../../../theorems/topology/topology-algebra-group-submonoidclosure-5bd95089e256dc31/Finding.pdf)
